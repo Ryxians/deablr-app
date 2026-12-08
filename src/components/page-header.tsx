@@ -10,6 +10,11 @@ const SEGMENT_ROUTES: Record<string, string> = {
   projects: "/projects",
   "about-me": "/about-me",
   admin: "/admin",
+  genealogy: "/genealogy",
+  // Person pages have no index of their own; "people" leads back to the tree.
+  people: "/genealogy",
+  sources: "/genealogy/sources",
+  research: "/genealogy/research",
 }
 
 /**

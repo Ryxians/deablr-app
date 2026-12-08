@@ -23,12 +23,16 @@ import { Route as AboutMeRouteImport } from './routes/about-me'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as WishlistIndexRouteImport } from './routes/wishlist/index'
 import { Route as RankingsIndexRouteImport } from './routes/rankings/index'
+import { Route as GenealogyIndexRouteImport } from './routes/genealogy/index'
 import { Route as WishlistNewRouteImport } from './routes/wishlist/new'
 import { Route as RankingsNewRouteImport } from './routes/rankings/new'
 import { Route as InviteTokenRouteImport } from './routes/invite.$token'
+import { Route as GenealogySourcesRouteImport } from './routes/genealogy/sources'
+import { Route as GenealogyResearchRouteImport } from './routes/genealogy/research'
 import { Route as RankingsReviewIdIndexRouteImport } from './routes/rankings/$reviewId/index'
 import { Route as WishlistItemIdEditRouteImport } from './routes/wishlist/$itemId/edit'
 import { Route as RankingsReviewIdEditRouteImport } from './routes/rankings/$reviewId/edit'
+import { Route as GenealogyPeoplePersonIdRouteImport } from './routes/genealogy/people/$personId'
 import { Route as ApiWishlistPhotoSplatRouteImport } from './routes/api/wishlist-photo/$'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
 import { Route as ApiArtSplatRouteImport } from './routes/api/art/$'
@@ -103,6 +107,11 @@ const RankingsIndexRoute = RankingsIndexRouteImport.update({
   path: '/rankings/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GenealogyIndexRoute = GenealogyIndexRouteImport.update({
+  id: '/genealogy/',
+  path: '/genealogy/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WishlistNewRoute = WishlistNewRouteImport.update({
   id: '/wishlist/new',
   path: '/wishlist/new',
@@ -118,6 +127,16 @@ const InviteTokenRoute = InviteTokenRouteImport.update({
   path: '/invite/$token',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GenealogySourcesRoute = GenealogySourcesRouteImport.update({
+  id: '/genealogy/sources',
+  path: '/genealogy/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GenealogyResearchRoute = GenealogyResearchRouteImport.update({
+  id: '/genealogy/research',
+  path: '/genealogy/research',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RankingsReviewIdIndexRoute = RankingsReviewIdIndexRouteImport.update({
   id: '/rankings/$reviewId/',
   path: '/rankings/$reviewId/',
@@ -131,6 +150,11 @@ const WishlistItemIdEditRoute = WishlistItemIdEditRouteImport.update({
 const RankingsReviewIdEditRoute = RankingsReviewIdEditRouteImport.update({
   id: '/rankings/$reviewId/edit',
   path: '/rankings/$reviewId/edit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GenealogyPeoplePersonIdRoute = GenealogyPeoplePersonIdRouteImport.update({
+  id: '/genealogy/people/$personId',
+  path: '/genealogy/people/$personId',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiWishlistPhotoSplatRoute = ApiWishlistPhotoSplatRouteImport.update({
@@ -162,14 +186,18 @@ export interface FileRoutesByFullPath {
   '/signup': typeof SignupRoute
   '/video-editor': typeof VideoEditorRoute
   '/wordle': typeof WordleRoute
+  '/genealogy/research': typeof GenealogyResearchRoute
+  '/genealogy/sources': typeof GenealogySourcesRoute
   '/invite/$token': typeof InviteTokenRoute
   '/rankings/new': typeof RankingsNewRoute
   '/wishlist/new': typeof WishlistNewRoute
+  '/genealogy/': typeof GenealogyIndexRoute
   '/rankings/': typeof RankingsIndexRoute
   '/wishlist/': typeof WishlistIndexRoute
   '/api/art/$': typeof ApiArtSplatRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/wishlist-photo/$': typeof ApiWishlistPhotoSplatRoute
+  '/genealogy/people/$personId': typeof GenealogyPeoplePersonIdRoute
   '/rankings/$reviewId/edit': typeof RankingsReviewIdEditRoute
   '/wishlist/$itemId/edit': typeof WishlistItemIdEditRoute
   '/rankings/$reviewId/': typeof RankingsReviewIdIndexRoute
@@ -187,14 +215,18 @@ export interface FileRoutesByTo {
   '/signup': typeof SignupRoute
   '/video-editor': typeof VideoEditorRoute
   '/wordle': typeof WordleRoute
+  '/genealogy/research': typeof GenealogyResearchRoute
+  '/genealogy/sources': typeof GenealogySourcesRoute
   '/invite/$token': typeof InviteTokenRoute
   '/rankings/new': typeof RankingsNewRoute
   '/wishlist/new': typeof WishlistNewRoute
+  '/genealogy': typeof GenealogyIndexRoute
   '/rankings': typeof RankingsIndexRoute
   '/wishlist': typeof WishlistIndexRoute
   '/api/art/$': typeof ApiArtSplatRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/wishlist-photo/$': typeof ApiWishlistPhotoSplatRoute
+  '/genealogy/people/$personId': typeof GenealogyPeoplePersonIdRoute
   '/rankings/$reviewId/edit': typeof RankingsReviewIdEditRoute
   '/wishlist/$itemId/edit': typeof WishlistItemIdEditRoute
   '/rankings/$reviewId': typeof RankingsReviewIdIndexRoute
@@ -213,14 +245,18 @@ export interface FileRoutesById {
   '/signup': typeof SignupRoute
   '/video-editor': typeof VideoEditorRoute
   '/wordle': typeof WordleRoute
+  '/genealogy/research': typeof GenealogyResearchRoute
+  '/genealogy/sources': typeof GenealogySourcesRoute
   '/invite/$token': typeof InviteTokenRoute
   '/rankings/new': typeof RankingsNewRoute
   '/wishlist/new': typeof WishlistNewRoute
+  '/genealogy/': typeof GenealogyIndexRoute
   '/rankings/': typeof RankingsIndexRoute
   '/wishlist/': typeof WishlistIndexRoute
   '/api/art/$': typeof ApiArtSplatRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/wishlist-photo/$': typeof ApiWishlistPhotoSplatRoute
+  '/genealogy/people/$personId': typeof GenealogyPeoplePersonIdRoute
   '/rankings/$reviewId/edit': typeof RankingsReviewIdEditRoute
   '/wishlist/$itemId/edit': typeof WishlistItemIdEditRoute
   '/rankings/$reviewId/': typeof RankingsReviewIdIndexRoute
@@ -240,14 +276,18 @@ export interface FileRouteTypes {
     | '/signup'
     | '/video-editor'
     | '/wordle'
+    | '/genealogy/research'
+    | '/genealogy/sources'
     | '/invite/$token'
     | '/rankings/new'
     | '/wishlist/new'
+    | '/genealogy/'
     | '/rankings/'
     | '/wishlist/'
     | '/api/art/$'
     | '/api/auth/$'
     | '/api/wishlist-photo/$'
+    | '/genealogy/people/$personId'
     | '/rankings/$reviewId/edit'
     | '/wishlist/$itemId/edit'
     | '/rankings/$reviewId/'
@@ -265,14 +305,18 @@ export interface FileRouteTypes {
     | '/signup'
     | '/video-editor'
     | '/wordle'
+    | '/genealogy/research'
+    | '/genealogy/sources'
     | '/invite/$token'
     | '/rankings/new'
     | '/wishlist/new'
+    | '/genealogy'
     | '/rankings'
     | '/wishlist'
     | '/api/art/$'
     | '/api/auth/$'
     | '/api/wishlist-photo/$'
+    | '/genealogy/people/$personId'
     | '/rankings/$reviewId/edit'
     | '/wishlist/$itemId/edit'
     | '/rankings/$reviewId'
@@ -290,14 +334,18 @@ export interface FileRouteTypes {
     | '/signup'
     | '/video-editor'
     | '/wordle'
+    | '/genealogy/research'
+    | '/genealogy/sources'
     | '/invite/$token'
     | '/rankings/new'
     | '/wishlist/new'
+    | '/genealogy/'
     | '/rankings/'
     | '/wishlist/'
     | '/api/art/$'
     | '/api/auth/$'
     | '/api/wishlist-photo/$'
+    | '/genealogy/people/$personId'
     | '/rankings/$reviewId/edit'
     | '/wishlist/$itemId/edit'
     | '/rankings/$reviewId/'
@@ -316,14 +364,18 @@ export interface RootRouteChildren {
   SignupRoute: typeof SignupRoute
   VideoEditorRoute: typeof VideoEditorRoute
   WordleRoute: typeof WordleRoute
+  GenealogyResearchRoute: typeof GenealogyResearchRoute
+  GenealogySourcesRoute: typeof GenealogySourcesRoute
   InviteTokenRoute: typeof InviteTokenRoute
   RankingsNewRoute: typeof RankingsNewRoute
   WishlistNewRoute: typeof WishlistNewRoute
+  GenealogyIndexRoute: typeof GenealogyIndexRoute
   RankingsIndexRoute: typeof RankingsIndexRoute
   WishlistIndexRoute: typeof WishlistIndexRoute
   ApiArtSplatRoute: typeof ApiArtSplatRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiWishlistPhotoSplatRoute: typeof ApiWishlistPhotoSplatRoute
+  GenealogyPeoplePersonIdRoute: typeof GenealogyPeoplePersonIdRoute
   RankingsReviewIdEditRoute: typeof RankingsReviewIdEditRoute
   WishlistItemIdEditRoute: typeof WishlistItemIdEditRoute
   RankingsReviewIdIndexRoute: typeof RankingsReviewIdIndexRoute
@@ -429,6 +481,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RankingsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/genealogy/': {
+      id: '/genealogy/'
+      path: '/genealogy'
+      fullPath: '/genealogy/'
+      preLoaderRoute: typeof GenealogyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/wishlist/new': {
       id: '/wishlist/new'
       path: '/wishlist/new'
@@ -450,6 +509,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InviteTokenRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/genealogy/sources': {
+      id: '/genealogy/sources'
+      path: '/genealogy/sources'
+      fullPath: '/genealogy/sources'
+      preLoaderRoute: typeof GenealogySourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/genealogy/research': {
+      id: '/genealogy/research'
+      path: '/genealogy/research'
+      fullPath: '/genealogy/research'
+      preLoaderRoute: typeof GenealogyResearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/rankings/$reviewId/': {
       id: '/rankings/$reviewId/'
       path: '/rankings/$reviewId'
@@ -469,6 +542,13 @@ declare module '@tanstack/react-router' {
       path: '/rankings/$reviewId/edit'
       fullPath: '/rankings/$reviewId/edit'
       preLoaderRoute: typeof RankingsReviewIdEditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/genealogy/people/$personId': {
+      id: '/genealogy/people/$personId'
+      path: '/genealogy/people/$personId'
+      fullPath: '/genealogy/people/$personId'
+      preLoaderRoute: typeof GenealogyPeoplePersonIdRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/wishlist-photo/$': {
@@ -508,14 +588,18 @@ const rootRouteChildren: RootRouteChildren = {
   SignupRoute: SignupRoute,
   VideoEditorRoute: VideoEditorRoute,
   WordleRoute: WordleRoute,
+  GenealogyResearchRoute: GenealogyResearchRoute,
+  GenealogySourcesRoute: GenealogySourcesRoute,
   InviteTokenRoute: InviteTokenRoute,
   RankingsNewRoute: RankingsNewRoute,
   WishlistNewRoute: WishlistNewRoute,
+  GenealogyIndexRoute: GenealogyIndexRoute,
   RankingsIndexRoute: RankingsIndexRoute,
   WishlistIndexRoute: WishlistIndexRoute,
   ApiArtSplatRoute: ApiArtSplatRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiWishlistPhotoSplatRoute: ApiWishlistPhotoSplatRoute,
+  GenealogyPeoplePersonIdRoute: GenealogyPeoplePersonIdRoute,
   RankingsReviewIdEditRoute: RankingsReviewIdEditRoute,
   WishlistItemIdEditRoute: WishlistItemIdEditRoute,
   RankingsReviewIdIndexRoute: RankingsReviewIdIndexRoute,
