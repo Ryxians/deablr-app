@@ -201,6 +201,12 @@ export interface TranscriptionEntry {
 
 export type QuestPriority = 1 | 2 | 3 | 4 | 5
 
+/** A direct link to the record, index or office a quest's steps point to. */
+export interface QuestLink {
+  label: string
+  url: string
+}
+
 export interface ResearchQuest {
   id: string
   title: string
@@ -213,7 +219,10 @@ export interface ResearchQuest {
   steps: Array<string>
   /** Who may order the record, cost, where. */
   access?: string
+  /** Where to go: the newspaper, index or office the steps send you to. */
+  links?: Array<QuestLink>
   personIds: Array<string>
+  /** Records already found that the quest builds on. */
   sourceIds?: Array<string>
 }
 

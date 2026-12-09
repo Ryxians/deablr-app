@@ -6,6 +6,7 @@ import type {
   EditorialCallout,
   QuestPriority,
   ResearchLogEntry,
+  ResearchQuest,
   SameNameWarning,
 } from "@/lib/genealogy"
 import {
@@ -13,6 +14,7 @@ import {
   EDITORIAL_CALLOUTS,
   IRISH_PARISH_COVERAGE,
   IRISH_PARISH_COVERAGE_NOTE,
+  ONLINE_SOURCES,
   RESEARCH_LOG,
   RESEARCH_QUESTS,
   SAME_NAME_WARNINGS,
@@ -113,6 +115,27 @@ const JUMP_LINKS = [
   ["warnings", "Warnings"],
   ["log", "Log"],
 ] as const
+
+const SOURCE_BY_ID = new Map(ONLINE_SOURCES.map((s) => [s.id, s]))
+
+interface OutLink {
+  label: string
+  url: string
+  site: string
+}
+
+const siteOf = (url: string) => new URL(url).hostname.replace(/^www\./, "")
+
+function sourceLinks(ids: Array<string> | undefined): Array<OutLink> {
+  return (ids ?? []).flatMap((id) => {
+    const s = SOURCE_BY_ID.get(id)
+    return s ? [{ label: s.title, url: s.url, site: s.domain }] : []
+  })
+}
+
+function questLinks(q: ResearchQuest): Array<OutLink> {
+  return (q.links ?? []).map((l) => ({ ...l, site: siteOf(l.url) }))
+}
 
 const QUEST_BRANCHES = branchesIn(RESEARCH_QUESTS)
 const WARNING_BRANCHES = branchesIn(SAME_NAME_WARNINGS)
@@ -291,6 +314,8 @@ function ResearchPage() {
                       {q.access}
                     </p>
                   )}
+                  <OutLinks label="Go to" links={questLinks(q)} />
+                  <OutLinks label="Sources" links={sourceLinks(q.sourceIds)} />
                   <p className="mt-2.5 font-mono text-xs text-muted-foreground">
                     <BranchTag
                       branch={q.branch}
@@ -577,9 +602,16 @@ function ResearchPage() {
                         className="text-muted-foreground"
                       />
                     </p>
-                    <p className="max-w-3xl text-[15px] leading-relaxed text-foreground/90">
-                      {e.text}
-                    </p>
+                    <div className="max-w-3xl min-w-0">
+                      <p className="text-[15px] leading-relaxed text-foreground/90">
+                        {e.text}
+                      </p>
+                      <OutLinks
+                        label="Sources"
+                        links={sourceLinks(e.sourceIds)}
+                        className="mt-1.5"
+                      />
+                    </div>
                   </li>
                 ))}
               </ol>
@@ -588,6 +620,76 @@ function ResearchPage() {
         </div>
       </section>
     </div>
+  )
+}
+
+/** External links under a quest or log entry, one per line with the site. */
+function OutLinks({
+  label,
+  links,
+  className,
+}: {
+  label: string
+  links: Array<OutLink>
+  className?: string
+}) {
+  if (links.length === 0) return null
+  // One site for the whole list: name it once in the heading.
+  const sharedSite =
+    links.length > 1 && links.every((l) => l.site === links[0].site)
+      ? links[0].site
+      : null
+  return (
+    <div className={cn("mt-2.5", className)}>
+      <p className="font-mono text-xs font-semibold text-foreground/80">
+        {label}
+        {sharedSite && (
+          <span className="font-normal text-muted-foreground">
+            {" "}
+            · {sharedSite}
+          </span>
+        )}
+      </p>
+      <ul className="mt-1 space-y-1">
+        {links.map((l) => (
+          <li key={l.url} className="text-sm leading-snug">
+            <a
+              href={l.url}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-sm font-semibold text-secondary underline-offset-4 outline-none hover:underline focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            >
+              <NoOrphanIcon text={l.label} />
+            </a>
+            {!sharedSite && (
+              <>
+                {" "}
+                <span className="font-mono text-xs whitespace-nowrap text-muted-foreground sm:ml-1">
+                  {l.site}
+                </span>
+              </>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+/** Link text with the external-link icon glued to its last word. */
+function NoOrphanIcon({ text }: { text: string }) {
+  const cut = text.lastIndexOf(" ") + 1
+  return (
+    <>
+      {text.slice(0, cut)}
+      <span className="whitespace-nowrap">
+        {text.slice(cut)}
+        <ExternalLink
+          aria-hidden
+          className="ml-1 inline size-3.5 align-[-1px]"
+        />
+      </span>
+    </>
   )
 }
 
