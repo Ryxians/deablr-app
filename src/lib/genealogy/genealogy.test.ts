@@ -178,15 +178,27 @@ describe("referential integrity", () => {
     }
   })
 
-  it("links the Andover News obituary quest to the paper's 1890s issues", () => {
-    const quest = RESEARCH_QUESTS.find(
-      (q) => q.id === "q-andover-news-obituaries"
+  it("records the Andover News obituaries and the county they lost", () => {
+    const quest = (id: string) => RESEARCH_QUESTS.find((q) => q.id === id)
+    const url = (id: string) => ONLINE_SOURCES.find((s) => s.id === id)?.url
+    expect(url("src-andover-news-1890-patrick-dean")).toBe(
+      "https://nyshistoricnewspapers.org/?a=d&d=andn18900212-01.1.3"
     )
-    const urls = quest?.links?.map((l) => l.url) ?? []
-    for (const month of ["1900.09", "1897.08", "1890.02"])
-      expect(urls).toContain(
-        `https://nyshistoricnewspapers.org/?a=cl&cl=CL2.${month}&sp=andn`
-      )
+    expect(url("src-andover-news-1897-bridget-dean")).toBe(
+      "https://nyshistoricnewspapers.org/?a=d&d=andn18970825-01.1.1"
+    )
+    expect(quest("q-andover-news-obituaries")?.status).toBe("done")
+    // The county is unreadable on the film, so it stays an open lead.
+    const county = quest("q-bridget-obituary-county")
+    expect(county?.status).toBe("open")
+    expect(county?.goal).toContain('"She was born in County"')
+    expect(quest("q-teresa-dean-obituary")?.status).toBe("open")
+    const bridget = getPersonById("bridget-omalley")
+    expect(bridget?.datesDisplay).toBe("c. 1815 – 21 Aug 1897")
+    expect(bridget?.bioNotes?.join(" ")).toContain("county name falls")
+    expect(getPersonById("patrick-dean")?.summary).toContain(
+      "Mrs. Rourke of Hornellsville"
+    )
   })
 
   it("ships every snapshot and the Streeter PDF in public/", () => {
@@ -889,8 +901,8 @@ describe("the Dean line", () => {
     for (const id of allDeans) {
       const p = getPersonById(id)
       expect(p, id).toBeDefined()
-      // Michael's sister Bridget rests only on the 1850 transcription.
-      expect(p?.status, id).toBe(id === "bridget-dean" ? "likely" : "proven")
+      // Patrick's 1890 death notice proves Bridget, Mrs. Rourke, too.
+      expect(p?.status, id).toBe("proven")
       expect(p?.branch, id).toBe("dean")
       expect(p?.isLiving, id).toBe(false)
       // No profile still says its place depends on a Likely George.
@@ -935,13 +947,13 @@ describe("the Dean line", () => {
       "that identification is Likely"
     )
     expect(getPersonById("ellen-dean")?.summary).toContain(
-      "Likely Ellen Dean Horan"
+      "She is Ellen Dean Horan, wife of Henry Horan"
     )
     expect(getPersonById("bartley-dean")?.summary).toContain(
       'Likely the "Bartholomew Dean, d. 10/29/1879'
     )
     expect(getPersonById("mary-dean")?.summary).toContain(
-      "that identification is unproven"
+      "that identification is Likely"
     )
     for (const id of DEAN_LINE) {
       expect(getPersonById(id)?.isAncestralCore, id).toBe(true)
@@ -985,8 +997,8 @@ describe("the Dean line", () => {
     expect(getPersonById("anthony-c-dean")?.relationToFocal).toBe(
       "4× Great-Uncle"
     )
-    // Bridget, the eldest, rests only on the 1850 transcription.
-    expect(link("patrick-dean", "bridget-dean")?.confidence).toBe("likely")
+    // Bridget, the eldest, is "Mrs. Rourke" in Patrick's 1890 death notice.
+    expect(link("patrick-dean", "bridget-dean")?.confidence).toBe("proven")
     expect(link("patrick-dean", "anthony-c-dean")?.confidence).toBe("proven")
     // George's first cousins are profile text on Mack, not tree nodes.
     const mack = getPersonById("mack-j-dean")?.bioNotes?.join(" ") ?? ""
@@ -1121,7 +1133,7 @@ describe("the Dean line", () => {
     }
     for (const id of [
       "q-dean-death-certificates",
-      "q-andover-news-obituaries",
+      "q-teresa-dean-obituary",
       "q-patrick-dean-origin",
       "q-dean-1850-census",
     ]) {
