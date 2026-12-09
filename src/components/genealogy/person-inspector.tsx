@@ -31,6 +31,8 @@ export function PersonInspector({
 }) {
   const family = getImmediateFamily(person.id)
   const snapshots = getSnapshotsForPerson(person.id)
+  const photos = snapshots.filter((s) => s.kind === "photo")
+  const records = snapshots.filter((s) => s.kind !== "photo")
   const sourceCount = getSourcesForPerson(person.id).length
   const warningCount = getSameNameWarningsForPerson(person.id).length
   const notes = person.bioNotes?.slice(0, 2) ?? []
@@ -43,7 +45,16 @@ export function PersonInspector({
         className
       )}
     >
-      <header className="flex items-start gap-2 border-b border-border/60 p-4 pb-3">
+      <header className="flex items-start gap-3 border-b border-border/60 p-4 pb-3">
+        {person.portrait && (
+          <img
+            src={person.portrait.src}
+            alt={`${person.name}, from a family photo`}
+            width={56}
+            height={56}
+            className="size-14 shrink-0 rounded-lg bg-well object-cover ring-1 ring-border/80"
+          />
+        )}
         <div className="min-w-0 flex-1">
           <h2 id="inspector-title" className="text-lg leading-tight font-bold">
             {person.name}
@@ -114,32 +125,8 @@ export function PersonInspector({
           />
         </div>
 
-        {snapshots.length > 0 && (
-          <div>
-            <h3 className="mb-2 font-mono text-xs text-muted-foreground">
-              Records
-            </h3>
-            <ul className="grid grid-cols-3 gap-2">
-              {snapshots.map((snap, i) => (
-                <li key={snap.id}>
-                  <button
-                    type="button"
-                    onClick={() => onOpenSnapshot(snapshots, i)}
-                    className="block aspect-[4/3] w-full cursor-zoom-in overflow-hidden rounded-md bg-well ring-1 ring-border outline-none hover:ring-secondary/70 focus-visible:ring-[3px] focus-visible:ring-ring/60"
-                    aria-label={`Open ${snap.title}`}
-                  >
-                    <img
-                      src={snap.src}
-                      alt=""
-                      loading="lazy"
-                      className="size-full object-cover object-top"
-                    />
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        <ThumbGrid title="Photos" items={photos} onOpen={onOpenSnapshot} />
+        <ThumbGrid title="Records" items={records} onOpen={onOpenSnapshot} />
 
         <p className="font-mono text-xs text-muted-foreground tabular-nums">
           {sourceCount} {sourceCount === 1 ? "source" : "sources"}
@@ -226,6 +213,42 @@ function RelativeGroup({
                   {note}
                 </span>
               )}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+function ThumbGrid({
+  title,
+  items,
+  onOpen,
+}: {
+  title: string
+  items: Array<SnapshotAsset>
+  onOpen: (items: Array<SnapshotAsset>, index: number) => void
+}) {
+  if (items.length === 0) return null
+  return (
+    <div>
+      <h3 className="mb-2 font-mono text-xs text-muted-foreground">{title}</h3>
+      <ul className="grid grid-cols-3 gap-2">
+        {items.map((snap, i) => (
+          <li key={snap.id}>
+            <button
+              type="button"
+              onClick={() => onOpen(items, i)}
+              className="block aspect-[4/3] w-full cursor-zoom-in overflow-hidden rounded-md bg-well ring-1 ring-border outline-none hover:ring-secondary/70 focus-visible:ring-[3px] focus-visible:ring-ring/60"
+              aria-label={`Open ${snap.title}`}
+            >
+              <img
+                src={snap.src}
+                alt=""
+                loading="lazy"
+                className="size-full object-cover object-top"
+              />
             </button>
           </li>
         ))}

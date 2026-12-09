@@ -40,6 +40,7 @@ import {
   isDirectAncestor,
   isHalfSibling,
   lifespanLabel,
+  portraitAllowance,
   searchPeople,
 } from "./index"
 import type { FamilyTreeLayout, LayoutNode, Person } from "./index"
@@ -199,6 +200,29 @@ describe("referential integrity", () => {
     expect(getPersonById("patrick-dean")?.summary).toContain(
       "Mrs. Rourke of Hornellsville"
     )
+  })
+
+  it("crops every tree portrait from a family photo of that person", () => {
+    const withPortrait = PEOPLE.filter((p) => p.portrait)
+    expect(withPortrait.length).toBeGreaterThan(0)
+    for (const p of withPortrait) {
+      const src = p.portrait?.src ?? ""
+      expect(src, p.id).toBe(`/genealogy/portraits/${p.id}.jpg`)
+      expect(existsSync(join(PUBLIC_DIR, src)), src).toBe(true)
+      const photo = SNAPSHOTS.find((s) => s.id === p.portrait?.snapshotId)
+      expect(photo?.kind, p.id).toBe("photo")
+      expect(photo?.personIds, p.id).toContain(p.id)
+    }
+    for (const photo of SNAPSHOTS.filter((s) => s.kind === "photo")) {
+      // Every family photo says where it came from.
+      expect(photo.credit, photo.id).toBeTruthy()
+      if (photo.sourceIds?.includes("src-maulucci-made-blog")) {
+        expect(photo.credit, photo.id).toContain("Nicholas Maulucci")
+        expect(photo.originalUrl, photo.id).toBe(
+          "https://rhapsodyinbluejeans.com/2016/04/30/maulucci-made/"
+        )
+      }
+    }
   })
 
   it("ships every snapshot and the Streeter PDF in public/", () => {
@@ -1476,9 +1500,10 @@ describe("card text", () => {
       const label = getCardLabel(p)
       const sub = lifespanLabel(p)
       expect(label.length, p.id).toBeLessThanOrEqual(CARD_LABEL_MAX_CHARS)
-      const width = estimateCardWidth(label, sub)
-      expect(width).toBeLessThan(LAYOUT_METRICS.cardMaxWidth)
-      const pad = 2 * LAYOUT_METRICS.cardPaddingX
+      const extra = portraitAllowance(p.portrait !== undefined)
+      const width = estimateCardWidth(label, sub, "", p.portrait !== undefined)
+      expect(width).toBeLessThan(LAYOUT_METRICS.cardMaxWidth + extra)
+      const pad = 2 * LAYOUT_METRICS.cardPaddingX + extra
       expect(
         label.length * LAYOUT_METRICS.labelCharWidth + pad
       ).toBeLessThanOrEqual(width)
@@ -1493,13 +1518,15 @@ describe("card text", () => {
     for (const includeExtended of [false, true]) {
       for (const n of computeFamilyTreeLayout({ includeExtended }).nodes) {
         const relation = n.person.relationToFocal
+        const extra = portraitAllowance(n.person.portrait !== undefined)
         expect(
           relation.length * m.relationCharWidth +
             m.relationIndent +
-            2 * m.cardPaddingX,
+            2 * m.cardPaddingX +
+            extra,
           n.id
         ).toBeLessThanOrEqual(n.width)
-        expect(n.width, n.id).toBeLessThan(m.cardMaxWidth)
+        expect(n.width, n.id).toBeLessThan(m.cardMaxWidth + extra)
       }
     }
   })

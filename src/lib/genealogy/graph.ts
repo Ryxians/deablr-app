@@ -450,6 +450,9 @@ export const LAYOUT_METRICS = {
   relationCharWidth: 6.3,
   /** Branch dot + gap ahead of the relation line. */
   relationIndent: 12,
+  /** Face crop on cards that have a portrait, and its gap to the text. */
+  portraitSize: 48,
+  portraitGap: 10,
   coupleGap: 24,
   siblingGap: 28,
   familyGap: 48,
@@ -472,20 +475,28 @@ export const LAYOUT_METRICS = {
   partnerWeight: 12,
 } as const
 
+/** Extra card width taken by a portrait, if the card has one. */
+export function portraitAllowance(withPortrait: boolean): number {
+  const m = LAYOUT_METRICS
+  return withPortrait ? m.portraitSize + m.portraitGap : 0
+}
+
 export function estimateCardWidth(
   label: string,
   subLabel: string,
-  relation = ""
+  relation = "",
+  withPortrait = false
 ): number {
   const m = LAYOUT_METRICS
+  const extra = portraitAllowance(withPortrait)
   const needed = Math.max(
     label.length * m.labelCharWidth,
     subLabel.length * m.subLabelCharWidth,
     relation ? relation.length * m.relationCharWidth + m.relationIndent : 0
   )
   return Math.min(
-    m.cardMaxWidth,
-    Math.max(m.cardMinWidth, Math.ceil(needed + 2 * m.cardPaddingX))
+    m.cardMaxWidth + extra,
+    Math.max(m.cardMinWidth, Math.ceil(needed + 2 * m.cardPaddingX + extra))
   )
 }
 
@@ -793,7 +804,12 @@ export function buildFamilyTreeLayout(
           person,
           label,
           subLabel,
-          width: estimateCardWidth(label, subLabel, person.relationToFocal),
+          width: estimateCardWidth(
+            label,
+            subLabel,
+            person.relationToFocal,
+            person.portrait !== undefined
+          ),
           row,
           order,
           cx: 0,

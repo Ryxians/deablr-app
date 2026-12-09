@@ -199,6 +199,7 @@ function TreeNode({
 }) {
   const { person } = node
   const focal = person.isFocal === true
+  const portrait = person.portrait
   return (
     <button
       type="button"
@@ -207,7 +208,7 @@ function TreeNode({
       aria-pressed={selected}
       aria-label={`${person.name}. ${person.relationToFocal}. ${node.subLabel}. ${person.status}.`}
       className={cn(
-        "absolute flex cursor-pointer flex-col justify-center overflow-hidden rounded-lg border bg-card px-3 text-left shadow-lift transition-[opacity,box-shadow,filter] duration-300 outline-none hover:brightness-110 focus-visible:ring-[3px] focus-visible:ring-ring/70",
+        "absolute flex cursor-pointer items-center gap-2.5 overflow-hidden rounded-lg border bg-card px-3 text-left shadow-lift transition-[opacity,box-shadow,filter] duration-300 outline-none hover:brightness-110 focus-visible:ring-[3px] focus-visible:ring-ring/70",
         person.status === "unknown"
           ? "border-dashed border-input bg-well/85 shadow-none"
           : "border-border/80",
@@ -251,15 +252,28 @@ function TreeNode({
           {person.status === "likely" ? "~" : "?"}
         </span>
       )}
-      <span className="relative text-[13px] leading-tight font-semibold whitespace-nowrap text-foreground">
-        {node.label}
-      </span>
-      <span className="relative mt-1 font-mono text-[11px] leading-tight whitespace-nowrap text-muted-foreground tabular-nums">
-        {node.subLabel}
-      </span>
-      <span className="relative mt-1 flex min-w-0 items-center gap-1.5 font-mono text-[10px] leading-tight text-muted-foreground lowercase">
-        <BranchDot branch={person.branch} className="size-2" />
-        <span className="truncate">{person.relationToFocal}</span>
+      {portrait && (
+        <img
+          src={portrait.src}
+          alt=""
+          width={48}
+          height={48}
+          decoding="async"
+          draggable={false}
+          className="relative size-12 shrink-0 rounded-md bg-well object-cover ring-1 ring-border/80"
+        />
+      )}
+      <span className="relative flex min-w-0 flex-col">
+        <span className="text-[13px] leading-tight font-semibold whitespace-nowrap text-foreground">
+          {node.label}
+        </span>
+        <span className="mt-1 font-mono text-[11px] leading-tight whitespace-nowrap text-muted-foreground tabular-nums">
+          {node.subLabel}
+        </span>
+        <span className="mt-1 flex min-w-0 items-center gap-1.5 font-mono text-[10px] leading-tight text-muted-foreground lowercase">
+          <BranchDot branch={person.branch} className="size-2" />
+          <span className="truncate">{person.relationToFocal}</span>
+        </span>
       </span>
     </button>
   )
