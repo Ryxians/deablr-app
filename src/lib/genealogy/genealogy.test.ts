@@ -165,6 +165,30 @@ describe("referential integrity", () => {
       expectAllKnown(c.personIds, personIds, c.id)
   })
 
+  it("gives every open quest somewhere to click through to", () => {
+    for (const q of RESEARCH_QUESTS.filter((x) => x.status !== "done")) {
+      const clickable = (q.links?.length ?? 0) + (q.sourceIds?.length ?? 0)
+      expect(clickable, q.id).toBeGreaterThan(0)
+      const urls = (q.links ?? []).map((l) => l.url)
+      expect(new Set(urls).size, `${q.id} duplicate links`).toBe(urls.length)
+      for (const l of q.links ?? []) {
+        expect(l.label.trim(), q.id).not.toBe("")
+        expect(l.url, `${q.id}: ${l.label}`).toMatch(/^https:\/\/[^/\s]+\//)
+      }
+    }
+  })
+
+  it("links the Andover News obituary quest to the paper's 1890s issues", () => {
+    const quest = RESEARCH_QUESTS.find(
+      (q) => q.id === "q-andover-news-obituaries"
+    )
+    const urls = quest?.links?.map((l) => l.url) ?? []
+    for (const month of ["1900.09", "1897.08", "1890.02"])
+      expect(urls).toContain(
+        `https://nyshistoricnewspapers.org/?a=cl&cl=CL2.${month}&sp=andn`
+      )
+  })
+
   it("ships every snapshot and the Streeter PDF in public/", () => {
     for (const asset of SNAPSHOTS) {
       const file = join(PUBLIC_DIR, asset.src)

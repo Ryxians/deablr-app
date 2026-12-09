@@ -149,6 +149,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Restricted to the person named or close family; NYS DOH fee applies.",
+    links: [
+      {
+        label: "NYS Department of Health: vital records",
+        url: "https://www.health.ny.gov/vital_records/",
+      },
+    ],
     personIds: ["linda-a-green", "lester-green", "margaret-teresa-kieff"],
     sourceIds: [
       "src-ny-birth-index-1918",
@@ -171,6 +177,16 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Bolton and Morristown town clerks; Vermont Department of Health Vital Records; VSARA.",
+    links: [
+      {
+        label: "Vermont Department of Health: vital records",
+        url: "https://www.healthvermont.gov/stats/vital-records",
+      },
+      {
+        label: "Vermont State Archives and Records Administration",
+        url: "https://sos.vermont.gov/vsara/",
+      },
+    ],
     personIds: ["lester-green"],
     sourceIds: [
       "src-ssa-death-lester",
@@ -192,6 +208,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Medical examiner reports are generally released to next of kin; Linda, as his daughter, is the natural requester. Expect to send a death certificate and proof of relationship.",
+    links: [
+      {
+        label: "Vermont Office of the Chief Medical Examiner",
+        url: "https://www.healthvermont.gov/systems/medical-examiner",
+      },
+    ],
     personIds: ["lester-green", "linda-a-green"],
     sourceIds: ["src-bfp-1998-08-25-p1", "src-vt-papers-1998-08-29-appeal"],
   },
@@ -211,6 +233,16 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Vermont Superior Court, Criminal Division (Lamoille or Chittenden Unit), or VSARA for archived files.",
+    links: [
+      {
+        label: "Vermont Judiciary",
+        url: "https://www.vtcourts.gov/",
+      },
+      {
+        label: "Vermont State Archives and Records Administration",
+        url: "https://sos.vermont.gov/vsara/",
+      },
+    ],
     personIds: ["lester-green"],
     sourceIds: [
       "src-bfp-1998-09-03-p1",
@@ -261,6 +293,16 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Next-of-kin requests through NPRC; the Denver library answers research queries by email.",
+    links: [
+      {
+        label: "National Archives: request military service records",
+        url: "https://www.archives.gov/veterans/military-service-records",
+      },
+      {
+        label: "Standard Form 180",
+        url: "https://www.archives.gov/veterans/military-service-records/standard-form-180",
+      },
+    ],
     personIds: ["lester-green"],
     sourceIds: [
       "src-wwii-enlistment-lester",
@@ -306,6 +348,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "NYS DOH genealogical copies of marriages over 50 years old (fee applies), or the Hornell City Clerk.",
+    links: [
+      {
+        label: "NYS Department of Health: genealogy records",
+        url: "https://www.health.ny.gov/vital_records/genealogy.htm",
+      },
+    ],
     personIds: [
       "george-dean",
       "kathryn-irene-davis",
@@ -333,6 +381,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Texas DSHS releases death records more than 25 years old; county clerks in Dallas and Collin counties also issue copies.",
+    links: [
+      {
+        label: "Texas DSHS: death records",
+        url: "https://www.dshs.texas.gov/vital-statistics/death-records",
+      },
+    ],
     personIds: ["george-dean", "david-phillip-dean"],
     sourceIds: ["src-ssa-death-george-d-dean", "src-andover-wwii-veterans"],
   },
@@ -349,6 +403,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "If George is not with them, search for him alone, starting with his parents Frank B. and Margaret Dean in Andover Township, Allegany Co.",
     ],
     access: "Free with a FamilySearch login.",
+    links: [
+      {
+        label: "FamilySearch: United States Census, 1940",
+        url: "https://www.familysearch.org/search/collection/2000219",
+      },
+    ],
     personIds: [
       "george-dean",
       "kathryn-irene-davis",
@@ -383,6 +443,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "NYS DOH genealogical copies of births over 75 years old; fee applies.",
+    links: [
+      {
+        label: "NYS Department of Health: genealogy records",
+        url: "https://www.health.ny.gov/vital_records/genealogy.htm",
+      },
+    ],
     personIds: [
       "kathryn-irene-davis",
       "kathryn-davis",
@@ -403,6 +469,16 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "SSA Freedom of Information request (fee applies); NPRC for WWII service records.",
+    links: [
+      {
+        label: "National Archives: request military service records",
+        url: "https://www.archives.gov/veterans/military-service-records",
+      },
+      {
+        label: "Standard Form 180",
+        url: "https://www.archives.gov/veterans/military-service-records/standard-form-180",
+      },
+    ],
     personIds: ["george-dean"],
     sourceIds: [
       "src-ssa-death-george-d-dean",
@@ -422,6 +498,16 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "Ask Hayhurst Funeral Home or the Muskogee VA for the DD-214 used for his memorial.",
     ],
     access: "Next of kin; no fee for most veterans' records.",
+    links: [
+      {
+        label: "National Archives: request military service records",
+        url: "https://www.archives.gov/veterans/military-service-records",
+      },
+      {
+        label: "Standard Form 180",
+        url: "https://www.archives.gov/veterans/military-service-records/standard-form-180",
+      },
+    ],
     personIds: ["david-phillip-dean", "george-dean", "brian-david-dean"],
     sourceIds: ["src-hayhurst-david-dean", "src-va-gravesite-locator"],
   },
@@ -437,6 +523,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Restricted to the couple, their children, or with a court order; genealogical copies after 50 years.",
+    links: [
+      {
+        label: "NYS Department of Health: genealogy records",
+        url: "https://www.health.ny.gov/vital_records/genealogy.htm",
+      },
+    ],
     personIds: [
       "david-phillip-dean",
       "linda-a-green",
@@ -460,6 +552,20 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "Order Charles W. Kemp's 1937 death certificate (NY cert. 30511) for his wife's name and his age.",
       "Find the 1930 and 1940 censuses for Orchard Park for a Kemp household with Lois, born about 1909–10.",
       "Order Lois Murdough's 1990 Buffalo News obituary (Buffalo & Erie County Public Library).",
+    ],
+    links: [
+      {
+        label: "Brockport Republic and Brockport Democrat, Nov 1939",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1939.11&sp=bra",
+      },
+      {
+        label: "Brockport Republic and Brockport Democrat, Jun 1938",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1938.06&sp=bra",
+      },
+      {
+        label: "NYS Department of Health: genealogy records",
+        url: "https://www.health.ny.gov/vital_records/genealogy.htm",
+      },
     ],
     personIds: ["lois-m-kemp", "father-of-lois-kemp", "mother-of-lois-kemp"],
     sourceIds: [
@@ -573,6 +679,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "NYS DOH genealogical copies of deaths over 50 years old; fee applies.",
+    links: [
+      {
+        label: "NYS Department of Health: genealogy records",
+        url: "https://www.health.ny.gov/vital_records/genealogy.htm",
+      },
+    ],
     personIds: [
       "frank-b-dean",
       "margaret-shine",
@@ -596,11 +708,33 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     status: "open",
     goal: "Obituaries of this period often give maiden names, birthplaces and, for Irish-born people, the home county. They would test McCormick and O'Malley and might name Patrick and Bridget's Irish home.",
     steps: [
-      "On NYS Historic Newspapers, browse the Andover News for late September 1900 (Teresa Dean, died 27 Sep 1900) and late August 1897 (Bridget Dean, died 23 Aug 1897).",
+      "On NYS Historic Newspapers, browse the Andover News for late September and early October 1900 (Teresa Dean, died 27 Sep 1900) and late August and early September 1897 (Bridget Dean, died 23 Aug 1897). It was a weekly, so a death late in the week may only appear the following week.",
       "While there, browse February 1890 for Patrick Dean (died 9 Feb 1890).",
     ],
     access:
       "NYS Historic Newspapers is free to browse by hand; it blocks automated searching.",
+    links: [
+      {
+        label: "Andover News, Sep 1900",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1900.09&sp=andn",
+      },
+      {
+        label: "Andover News, Oct 1900",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1900.10&sp=andn",
+      },
+      {
+        label: "Andover News, Aug 1897",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1897.08&sp=andn",
+      },
+      {
+        label: "Andover News, Sep 1897",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1897.09&sp=andn",
+      },
+      {
+        label: "Andover News, Feb 1890",
+        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1890.02&sp=andn",
+      },
+    ],
     personIds: [
       "teresa-m-mccormick",
       "bridget-omalley",
@@ -643,6 +777,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       'Compare it with the transcription: Patrick, 40; Briget, 35; Briget, 11; and the "Burt" children Emeline 7, Michael 5, Mary A 6 and Anthony 3.',
     ],
     access: "Free with a FamilySearch login.",
+    links: [
+      {
+        label: "FamilySearch: United States Census, 1850",
+        url: "https://www.familysearch.org/search/collection/1401638",
+      },
+    ],
     personIds: [
       "patrick-dean",
       "bridget-omalley",
@@ -691,6 +831,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "Buffalo newspapers, August–September 1943, for a casualty notice naming his parents.",
       "1930 and 1940 censuses for Paul and Bridget's household.",
     ],
+    links: [
+      {
+        label: "National Archives: WWII Army enlistment records",
+        url: "https://aad.archives.gov/aad/series-description.jsp?s=3360",
+      },
+    ],
     personIds: ["donald-paul-maulucci", "paul-maulucci", "bridget-pelosi"],
   },
   {
@@ -703,6 +849,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     steps: [
       "Ellis Island passenger search for Paolo Maulucci (b. 1888) and Brigida Pelosi (b. 1894).",
       "Erie County naturalization indexes for Paul Maulucci and Donato Pelosi.",
+    ],
+    links: [
+      {
+        label: "Ellis Island arrival search",
+        url: "https://www.statueofliberty.org/arrival-search/",
+      },
     ],
     personIds: [
       "paul-maulucci",
@@ -725,6 +877,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Vermont Public Records Act requests to the Vermont State Police (Department of Public Safety) or the Morrisville Police Department.",
+    links: [
+      {
+        label: "Vermont State Police: record requests",
+        url: "https://vsp.vermont.gov/public/recordrequests",
+      },
+    ],
     personIds: ["lester-green"],
     sourceIds: ["src-bfp-1998-09-04-p1", "src-vsp-earl-greene"],
   },
@@ -741,6 +899,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "Next of kin of a deceased veteran, through the VA Medical Center's release-of-information office.",
+    links: [
+      {
+        label: "VA White River Junction: medical records office",
+        url: "https://www.va.gov/white-river-junction-health-care/medical-records-office/",
+      },
+    ],
     personIds: ["lester-green", "linda-a-green"],
     sourceIds: ["src-va-gravesite-lester", "src-vt-papers-1998-08-29-appeal"],
   },
@@ -872,6 +1036,20 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     ],
     access:
       "See the diocese policy table: written requests, usually limited to the person or next of kin for recent records.",
+    links: [
+      {
+        label: "Our Lady of the Valley Parish, Hornell",
+        url: "https://www.olv14843.org/",
+      },
+      {
+        label: "St. Raphael Parish, Eldred",
+        url: "https://straphaeleldred.org/",
+      },
+      {
+        label: "FamilySearch catalog (Zimmerman and Ogdensburg microfilms)",
+        url: "https://www.familysearch.org/search/catalog",
+      },
+    ],
     personIds: [
       "kathryn-irene-davis",
       "legouri-michael-kieff",
