@@ -79,7 +79,9 @@ function PersonProfile({ person }: { person: Person }) {
   const documents = getDocumentsForPerson(person.id)
   const transcriptions = getTranscriptionsForPerson(person.id)
   const warnings = getSameNameWarningsForPerson(person.id)
-  const quests = getQuestsForPerson(person.id)
+  const quests = getQuestsForPerson(person.id).filter(
+    (q) => q.status !== "done"
+  )
   const generation = GENERATION_META.find(
     (g) => g.generation === person.generation
   )

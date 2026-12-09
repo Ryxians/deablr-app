@@ -183,6 +183,166 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
     alt: "Close-up of the typed marriage index entry with spouse code GREE.",
   },
   {
+    id: "snap-1937-marriage-index-dean-davis",
+    fileName:
+      "1937_NY_marriage_index_p486_p493_Kathryn_I_Davis_and_George_Dean.jpg",
+    src: snap(
+      "1937_NY_marriage_index_p486_p493_Kathryn_I_Davis_and_George_Dean.jpg"
+    ),
+    title: "1937 NY Marriage Index: George Dean and Kathryn I. Davis",
+    caption:
+      'NY State Marriage Index 1937. Top, bride page p. 486 (leaf n494), under "Davis": Kathryn I., 17 Apr, Hornell, certificate 15490. Bottom, groom page p. 493 (leaf n501), under "Dean": George, 17 Apr, Hornell, certificate 15490. The 1937 volume has no spouse column, so the matching certificate, date and place pair the two. Each column heading is shown above its entry; the grey lines mark where rows between were cut.',
+    kind: "marriage-index",
+    year: 1937,
+    branch: "dean",
+    personIds: ["george-dean", "kathryn-irene-davis"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Marriage_Index_1937/page/n501/mode/1up",
+    sourceIds: [
+      "src-ny-marriage-index-1937-brides",
+      "src-ny-marriage-index-1937-grooms",
+    ],
+    alt: "Typed 1937 marriage index entries: Davis, Kathryn I., 17 Apr, Hornell, 15490, and Dean, George, 17 Apr, Hornell, 15490.",
+  },
+  {
+    id: "snap-1909-birth-index-george-dean",
+    fileName: "1909_NY_birth_index_p253_George_Dean.jpg",
+    src: snap("1909_NY_birth_index_p253_George_Dean.jpg"),
+    title: "1909 NY Birth Index, p. 253: George Dean",
+    caption:
+      'New York State Birth Index 1909, p. 253 (leaf n257), "Dean" column: George, 17 Nov, Andover, certificate 53958 (the OCR text misreads it as 53366). The next entry, George F., 20 Jul, Centervillage, 63369, is the only other George Dean born in New York in 1909. The grey line marks where rows between the heading and the entry were cut.',
+    kind: "birth-index",
+    year: 1909,
+    branch: "dean",
+    personIds: ["george-dean"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Birth_Index_1909/page/n257/mode/1up",
+    sourceIds: ["src-ny-birth-index-1909"],
+    alt: "Typed index lines under Dean reading George, 17 Nov, Andover, 53958, and George F, 20 Jul, Centervillage, 63369.",
+  },
+  {
+    id: "snap-1910-census-frank-b-dean",
+    fileName: "1910_census_Andover_ED10_sheet5B_Frank_B_Dean_household.jpg",
+    src: snap("1910_census_Andover_ED10_sheet5B_Frank_B_Dean_household.jpg"),
+    title: "1910 census, Andover: Frank B., Margaret G. and George D. Dean",
+    caption:
+      "Andover Township (part of), Allegany Co., NY, SD 20, ED 10, sheet 5B (2–4 May 1910), dwelling 103, family 109, lines 83–85: Dean, Frank B., head, 27, married once, 2 years, born NY; Margaret G., wife, 24, mother of 1 child, 1 living, born NY, her parents born Ireland; George D., son, 4/12 [four months], born NY. Header above, household rows below.",
+    kind: "census",
+    year: 1910,
+    branch: "dean",
+    personIds: ["frank-b-dean", "margaret-shine", "george-dean"],
+    originalUrl:
+      "https://archive.org/details/13thcensus1910po923unit/page/n755/mode/1up",
+    sourceIds: ["src-1910-census-andover-frank"],
+    alt: "Handwritten 1910 census rows listing Dean, Frank B., head; Margaret G., wife; and George D., son, aged 4/12, at Andover.",
+  },
+  {
+    id: "snap-1900-census-michael-dean",
+    fileName: "1900_census_Andover_ED6_sheet14A_Michael_Dean_household.jpg",
+    src: snap("1900_census_Andover_ED6_sheet14A_Michael_Dean_household.jpg"),
+    title: "1900 census, Andover: Michael Dean's household",
+    caption:
+      "Andover Township, Allegany Co., NY, SD 16, ED 6, sheet 14A (15 Jun 1900), dwelling 329, family 345, lines 19–23: Dean, Michael, head, born July 1842, 57, married 32 years; Teresa M., wife, born May 1847, 53, mother of 8, 6 living; Frank D. [B.], son, born June 1881; Mack J., son, born Aug 1884; Annie, daughter, born May 1880. Michael and Teresa were born in New York to Irish-born parents. Header above, household rows below.",
+    kind: "census",
+    year: 1900,
+    branch: "dean",
+    personIds: [
+      "michael-dean",
+      "teresa-m-mccormick",
+      "frank-b-dean",
+      "mack-j-dean",
+      "anna-dean",
+    ],
+    originalUrl:
+      "https://archive.org/details/12thcensusofpopu1008unit/page/n177/mode/1up",
+    sourceIds: ["src-1900-census-andover"],
+    alt: "Handwritten 1900 census rows listing Dean, Michael, head, born July 1842, with Teresa M., Frank, Mack J. and Annie.",
+  },
+  {
+    id: "snap-1880-census-patrick-michael-dean",
+    fileName: "1880_census_Andover_ED6_p34_Patrick_and_Michael_Dean.jpg",
+    src: snap("1880_census_Andover_ED6_p34_Patrick_and_Michael_Dean.jpg"),
+    title: "1880 census, Andover, p. 34: Patrick and Michael Dean",
+    caption:
+      "Andover, Allegany Co., NY, SD 9, ED 6, page 34 (24 Jun 1880). Dwelling 342, family 374, lines 8–12: Dean, Patrick, 65, farmer, born Ireland; Bridget, 64, wife, born Ireland; Mary, 35, daughter; Anthony, 32, son; Rourke, Maggie, 9, granddaughter. Dwelling 346, family 378, lines 25–30: Dean, Michel, 37, farmer; Teresa, 33, wife; Mary E., 10; Hattie, 5; James, 3; Anna, 1. Between them: Tulis, and the families of Anthony Dean, 54, and Patrick A. Dean, 34, a parallel Dean line with no proven kinship.",
+    kind: "census",
+    year: 1880,
+    branch: "dean",
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "mary-dean",
+      "anthony-c-dean",
+      "michael-dean",
+      "teresa-m-mccormick",
+      "mary-e-dean",
+      "harriet-t-dean",
+      "james-p-dean",
+      "anna-dean",
+    ],
+    originalUrl:
+      "https://archive.org/details/10thcensus0809unit/page/n183/mode/1up",
+    sourceIds: ["src-1880-census-andover"],
+    alt: "Handwritten 1880 census page 34 for Andover, listing Patrick and Bridget Dean's household and, four dwellings on, Michel and Teresa Dean's.",
+  },
+  {
+    id: "snap-1865-ny-census-patrick-dean",
+    fileName: "1865_NY_census_Andover_p34_Patrick_Dean_household.jpg",
+    src: snap("1865_NY_census_Andover_p34_Patrick_Dean_household.jpg"),
+    title: "1865 NY State census, Andover, p. 34: Patrick Dean's household",
+    caption:
+      "Census of the Inhabitants of the Town of Andover, Allegany Co., NY, page 34, taken 23 Jun 1865 by John Seaman. Dwelling 242 (log, $10), family 250, lines 21–28: Patrick Dean, 56, born Ireland, farmer; Bridget Dean, 35 [sic], wife, born Ireland, mother of 6; Mike Dean, 21, son, born Allegany; Anthony Dean, 17, son; Mary Dean, 19, daughter; Edward Dean, 14, son; Ellen Dean, 12, daughter; Bartley Dean, 8, son. Image: Allegany County Clerk, hosted by the Allegany County Historical Society.",
+    kind: "census",
+    year: 1865,
+    branch: "dean",
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "michael-dean",
+      "anthony-c-dean",
+      "mary-dean",
+      "edward-dean",
+      "ellen-dean",
+      "bartley-dean",
+    ],
+    originalUrl:
+      "https://gallery2.alleganyhistory.org/gallery/Census%20Pages/1865%20Census/1865%20Census-Towns%20A-E/Andover/Andover0378.jpg",
+    sourceIds: ["src-1865-ny-census-andover"],
+    alt: "Handwritten 1865 New York State census rows listing Patrick Dean, 56, Bridget Dean, and their children Mike, Anthony, Mary, Edward, Ellen and Bartley.",
+  },
+  {
+    id: "snap-1918-birth-index-lester-l-green",
+    fileName: "1918_NY_birth_index_p644_Lester_L_Green.jpg",
+    src: snap("1918_NY_birth_index_p644_Lester_L_Green.jpg"),
+    title: "1918 NY Birth Index, p. 644: Lester L. Green",
+    caption:
+      "New York State Birth Index 1918, p. 644, Green column: Lester L., 28 May, Independence, certificate 37260. Hallsport, the birthplace on his 1939 Social Security application, is a hamlet on the Independence–Willing town line just south of Andover, Allegany Co.",
+    kind: "birth-index",
+    year: 1918,
+    branch: "green-kieff",
+    personIds: ["lester-green"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Birth_Index_1918/page/n654",
+    sourceIds: ["src-ny-birth-index-1918"],
+    alt: "Typed index lines reading Lester L., 28 May, Independence, 37260.",
+  },
+  {
+    id: "snap-1922-birth-index-montrose-c-green",
+    fileName: "1922_NY_birth_index_p635_Montrose_C_Green.jpg",
+    src: snap("1922_NY_birth_index_p635_Montrose_C_Green.jpg"),
+    title: "1922 NY Birth Index, p. 635: Montrose C. Green",
+    caption:
+      "New York State Birth Index 1922, p. 635, Green column: Montrose C., 14 Apr, Andover, certificate 27213. Lester's younger brother.",
+    kind: "birth-index",
+    year: 1922,
+    branch: "green-kieff",
+    personIds: ["montrose-clinton-greene"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Birth_Index_1922/page/n645",
+    sourceIds: ["src-ny-birth-index-1922"],
+    alt: "Typed index lines reading Montrose C., 14 Apr, Andover, 27213.",
+  },
+  {
     id: "snap-1944-marriage-index-lester-p-green",
     fileName: "1944_NY_marriage_index_grooms_p294_Lester_P_Green.jpg",
     src: snap("1944_NY_marriage_index_grooms_p294_Lester_P_Green.jpg"),
@@ -326,6 +486,10 @@ export const TRANSCRIPTIONS: Array<TranscriptionEntry> = [
 /* Online sources                                                      */
 /* ------------------------------------------------------------------ */
 
+/** Access note for newspaper pages found through newspapers.com's index. */
+const NEWSPAPER_ACCESS =
+  "Cited by headline. The full text needs a newspapers.com subscription or library microfilm; the page was found through newspapers.com's public search index, and the article itself has not been read."
+
 export const ONLINE_SOURCES: Array<SourceEntry> = [
   /* ---------------- Shared indexes ---------------- */
   {
@@ -338,7 +502,7 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     usedFor:
       "Death dates and certificate numbers across every New York line, read from the page scans.",
     detail:
-      "Certificates cited include Irene Dean 060145 (1992), George R. Dean 45767 (1952), Margaret T. Cleveland 072122, Vic I. Cleveland 056149, Legouri M. Kieff 13806, Mary Kieff 62873, Michael O'Kieff 59968, Mary O'Kieff 27062, Robert C. Murdough 043063, Lois M. Murdough 053434, Roy B. Murdough Jr. 001753, Charles W. Kemp 30511, Paul Maulucci 001906, Bridget Maulucci 028874, Donato Pelosi 46762, Margaret Pelosi 71163, Donato Maulucci 50457, Daniel R. Maulucci 008082, Jean Maulucci 015879, John Cislo 67120 and Stella Cislo 67642. A 1946–2017 scan found no Lester L. Greene death.",
+      "Certificates cited include Irene Dean 060145 (1992), George R. Dean 45767 (1952), Margaret T. Cleveland 072122, Vic I. Cleveland 056149, Legouri M. Kieff 13806, Mary Kieff 62873, Michael O'Kieff 59968, Mary O'Kieff 27062, Robert C. Murdough 043063, Lois M. Murdough 053434, Roy B. Murdough Jr. 001753, Charles W. Kemp 30511, Paul Maulucci 001906, Bridget Maulucci 028874, Donato Pelosi 46762, Margaret Pelosi 71163, Donato Maulucci 50457, Daniel R. Maulucci 008082, Jean Maulucci 015879, John Cislo 67120 and Stella Cislo 67642. A 1946–2017 scan found no Lester L. Greene death; he died in Vermont in 1998.",
     personIds: [
       "kathryn-irene-davis",
       "george-dean",
@@ -373,9 +537,9 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     branch: "unknown",
     recordType: "marriage-index",
     usedFor:
-      "Free index images cover 1881–1964 only. Used for the 1939 Murdough–Kemp marriage and the 1944–45 search for Lester Green(e).",
+      "Free index images cover 1881–1964 only. Used for the 1939 Murdough–Kemp marriage and the 1938–45 search for Lester Green(e).",
     detail:
-      "1939: Robert C. Murdough and Lois M. Kemp, Orchard Park, 24 Nov 1939, cert. 39796 (pp. 971 and 709). 1944–45: every Green/Greene groom and Kieff bride read by eye; no Lester Green(e)–Margaret Kieff marriage.",
+      "1939: Robert C. Murdough and Lois M. Kemp, Orchard Park, 24 Nov 1939, cert. 39796 (pp. 971 and 709). 1938–45: every Green/Greene groom and Kieff bride read by eye; no Lester Green(e)–Margaret Kieff marriage.",
     personIds: ["robert-c-murdough", "lois-m-kemp", "lester-green"],
   },
   {
@@ -694,18 +858,391 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     branch: "dean",
     recordType: "finding-aid",
     usedFor:
-      "About 100 Steuben Deans, including Irene Dean (1992). Order copies to look for George Dean.",
-    personIds: ["kathryn-irene-davis", "george-dean"],
+      "About 100 Steuben Deans, including Irene (\"DEAN KATHRYN 82 1910 1992 Fremont St Marys Cemetery\") and George D. Dean's first cousins Francis E. (1906–1979, St. Ann's Cemetery, Hornellsville) and Charles D. (1911–1995, Hornellsville).",
+    detail:
+      'Re-read Dec 2026 (104-page PDF dated 08/25/2023). The only George Dean is "GEORGE … 1904 PRATTSBURGH", not him. No Kathryn or Katherine Davis born about 1884–85 is buried at Hornell or Fremont; the nearest is "DAVIS KATHERINE 95 1880 1975 Erwin Fairview Cemetery", unproven.',
+    personIds: [
+      "kathryn-irene-davis",
+      "george-dean",
+      "kathryn-davis",
+      "mack-j-dean",
+    ],
   },
   {
     id: "src-gate-of-heaven-andover",
-    title: "Gate of Heaven Catholic Cemetery, Andover, NY (Painted Hills)",
-    domain: "paintedhills.org",
-    url: "https://www.paintedhills.org/ALLEGANY/GatesofHeaven.html",
+    title:
+      "Gate of Heaven Catholic Cemetery, Andover, NY (Painted Hills, Wayback Machine copy of 30 Aug 2025)",
+    domain: "web.archive.org",
+    url: "https://web.archive.org/web/20250830185959/http://www.paintedhills.org/ALLEGANY/GatesofHeaven.html",
     branch: "dean",
     recordType: "cemetery",
     usedFor:
-      "George Donald Dean, 17 Nov 1909 – 7 Aug 1992: an unproven candidate for David's father.",
+      '"DEAN, George Donald. Born 11/17/1909, died 8/7/1992"; "DEAN, Frank. Spouse of Margaret S. Born 1881, died 1968"; "DEAN, Margaret S. Spouse of Frank. Born 1887, died 1971"; and "MCANDREW, Teresa Ann (Dean) … Dau of Frank B. and Margaret G. (Shine) Dean. Wed 9-12-1940".',
+    detail:
+      "The live paintedhills.org page refused connections in Dec 2026, so the archived copy is cited. Its death day for George, 7 Aug 1992, is a typo: Social Security and the ACHS veterans list give 17 Aug 1992.",
+    personIds: [
+      "george-dean",
+      "frank-b-dean",
+      "margaret-shine",
+      "teresa-ann-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1937-brides",
+    title: "NY State Marriage Index, 1937, p. 486 (leaf n494): Davis",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1937/page/n494/mode/1up",
+    branch: "dean",
+    recordType: "marriage-index",
+    usedFor:
+      'The bride: "Davis | Kathryn I. | 17 Apr | Hornell | 15490", right-hand column, read from the page scan.',
+    detail:
+      "Page image: archive.org/download/New_York_State_Marriage_Index_1937/page/n494.jpg. The 1937 volume has no spouse column; the certificate number pairs her with the groom on p. 493.",
+    personIds: ["kathryn-irene-davis", "george-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1937-grooms",
+    title: "NY State Marriage Index, 1937, p. 493 (leaf n501): Dean",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1937/page/n501/mode/1up",
+    branch: "dean",
+    recordType: "marriage-index",
+    usedFor:
+      'The groom: "Dean | George | 17 Apr | Hornell | 15490", left-hand column. Same date, place and certificate as Kathryn I. Davis, so the two are one marriage.',
+    detail:
+      'The groom has no middle initial. The next entry, "George B., 9 Oct, Rch., 53954", is a different man.',
+    personIds: ["george-dean", "kathryn-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-birth-index-1909",
+    title: "New York State Birth Index, 1909, p. 253 (leaf n257)",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Birth_Index_1909/page/n257/mode/1up",
+    branch: "dean",
+    recordType: "vital-index",
+    usedFor:
+      "George D. Dean's birth: \"Dean | George | 17 Nov | Andover | 53958\", read from the page scan (the OCR text's 53366 is wrong).",
+    detail:
+      'The only other George Dean born in New York in 1909 follows directly: "George F | 20 Jul | Centervillage | 63369".',
+    personIds: ["george-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-birth-index-1910",
+    title: "New York State Birth Index, 1910 (leaf n269)",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Birth_Index_1910/page/n269/mode/1up",
+    branch: "dean",
+    recordType: "vital-index",
+    usedFor:
+      'Irene\'s likely birth: "Davis | Katherine I | 16 Jul | Hornell | 38271".',
+    detail:
+      "Printed page about 266 (the corner number is trimmed). The index names no parents, so it stays Likely until birth certificate 38271 is read.",
+    personIds: ["kathryn-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-1910-census-andover-frank",
+    title:
+      "1910 US census, Andover Township, Allegany Co., ED 10, sheet 5B (leaf n755)",
+    domain: "archive.org",
+    url: "https://archive.org/details/13thcensus1910po923unit/page/n755/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 103, family 109, lines 83–85: "Dean, Frank B.", head, 27, farmer; "Margaret G.", wife, 24, mother of 1 child, 1 living; "George D.", son, 4/12.',
+    detail:
+      'SD 20, enumerated 2–4 May 1910 by Lloyd R. Watson. "4/12" is four months, which fits a 17 Nov 1909 birth.',
+    personIds: ["frank-b-dean", "margaret-shine", "george-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-1910-census-andover-michael",
+    title:
+      "1910 US census, Andover Township, Allegany Co., ED 10, sheet 5A (leaf n754)",
+    domain: "archive.org",
+    url: "https://archive.org/details/13thcensus1910po923unit/page/n754/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Lines 43–48: "Dean, Michael", head, 65, widowed, own income; "Broderick, George T.", son-in-law, 34, traveling fruit salesman; "Hattie T.", daughter, 34, married 9 years, no children. Next dwelling: "Dean, Mac J.", head, 25, farmer, married 4 years; Margaret, wife, 25; Francis, son, 3, born District of Columbia.',
+    detail: "Frank B. Dean's household (sheet 5B) is ten dwellings further on.",
+    personIds: ["michael-dean", "harriet-t-dean", "mack-j-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-1920-census-andover",
+    title:
+      "1920 US census, Andover Township, Allegany Co., ED 10, sheet 1A (leaf n714)",
+    domain: "archive.org",
+    url: "https://archive.org/details/14thcensusofpopu1084unit/page/n714/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 2, family 2, lines 6–10: "Dean, Frank B.", head, 37, farmer, owner; "Marguerite", wife, 31; "George D.", son, 10; "Teresa", daughter, 5; "Rita", daughter, 1 6/12.',
+    detail:
+      "SD 22, enumerated 2–3 Jan 1920 by Clifford T. Burdick. This census alone gives Frank's father's birthplace as Ireland; every other record says New York.",
+    personIds: [
+      "frank-b-dean",
+      "margaret-shine",
+      "george-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1930-census-andover",
+    title:
+      "1930 US census, Andover Township, Allegany Co., ED 2-10, sheet 1A (leaf n987)",
+    domain: "archive.org",
+    url: "https://archive.org/details/newyorkcensus00reel1405/page/n987/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 10, family 10, lines 36–40: "Dean, Frank B.", head, 46, owner, farmer, 25 at first marriage; "Margaret S.", wife, 40, 19 at first marriage, her parents born in the Irish Free State; "George D.", son, 20, single, unpaid worker on the farm; "Teresa A.", daughter, 16; "Reta L.", daughter, 11.',
+    detail:
+      'SD 12, enumerator Charles Hammond. The "Wellsville Road" margin label runs beside lines 40–49, just below this family.',
+    personIds: [
+      "frank-b-dean",
+      "margaret-shine",
+      "george-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1950-census-andover-dean",
+    title: "1950 US census, Andover Township, Allegany Co., ED 2-12, sheet 3",
+    domain: "1950census.archives.gov",
+    url: "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-173053%2F43290879-New_York-173053-0004.jpg/full/2400,/0/default.jpg",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Lines 25–26: "Dean, Frank B.", head, 68, farmer; Margaret, wife, 63. George is not with them. Lines 21–24: Dean, Charles, head, carpenter\'s helper at the state university, with Lillian, 38, Harriet, 10, and Charlotte, 7.',
+    detail: "Enumerated 3 Apr 1950 by Blaine Benedict.",
+    personIds: ["frank-b-dean", "margaret-shine", "george-dean", "mack-j-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-1900-census-andover",
+    title:
+      "1900 US census, Andover Township, Allegany Co., ED 6, sheet 14A (leaf n177)",
+    domain: "archive.org",
+    url: "https://archive.org/details/12thcensusofpopu1008unit/page/n177/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 329, family 345, lines 19–23: "Dean, Michael", head, born July 1842, farmer, married 32 years; "Teresa M.", wife, born May 1847, mother of 8, 6 living; "Frank D." [B.], son, born June 1881; "Mack J.", son, born Aug 1884; "Annie", daughter, born May 1880, saleswoman (dry goods).',
+    detail:
+      "SD 16, enumerated 15 Jun 1900 by Herbert P. Bundy. The William, Patrick A. and John Dean households on sheets 13B–14A belong to Anthony P. Dean's family, not Michael's brothers.",
+    personIds: [
+      "michael-dean",
+      "teresa-m-mccormick",
+      "frank-b-dean",
+      "mack-j-dean",
+      "anna-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1880-census-andover",
+    title: "1880 US census, Andover, Allegany Co., ED 6, page 34 (leaf n183)",
+    domain: "archive.org",
+    url: "https://archive.org/details/10thcensus0809unit/page/n183/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 342: "Dean, Patrick", 65, farmer, born Ireland; Bridget, 64, wife; Mary, 35, daughter; Anthony, 32, son; "Rourke, Maggie", 9, granddaughter. Dwelling 346: "Dean, Michel", 37, farmer; Teresa, 33, wife; Mary E., 10; Hattie, 5; James, 3; Anna, 1.',
+    detail:
+      'SD 9, enumerated 24 Jun 1880. Between the two: Tulis (343), "Dean, Anthony", 54 (344) and "Dean, Patrick A.", 34 (345).',
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "mary-dean",
+      "anthony-c-dean",
+      "bridget-dean",
+      "michael-dean",
+      "teresa-m-mccormick",
+      "mary-e-dean",
+      "harriet-t-dean",
+      "james-p-dean",
+      "anna-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1865-ny-census-andover",
+    title:
+      "1865 New York State census, Andover, Allegany Co., page 34 (ACHS image Andover0378.jpg)",
+    domain: "gallery2.alleganyhistory.org",
+    url: "https://gallery2.alleganyhistory.org/gallery/Census%20Pages/1865%20Census/1865%20Census-Towns%20A-E/Andover/Andover0378.jpg",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 242 (log, $10), family 250, lines 21–28: "Patrick Dean", 56, born Ireland, farmer, naturalized voter, landowner; "Bridget Dean", wife, born Ireland, 6 children; "Mike Dean", 21, son, born Allegany; Anthony, 17, son; Mary, 19, daughter; Edward, 14, son; Ellen, 12, daughter; Bartley, 8, son.',
+    detail:
+      'Enumerated 23 Jun 1865 by John Seaman; Allegany County Clerk copy hosted by ACHS. Bridget\'s age is written 35, a slip. Page 12 (Andover0356.jpg) has the other Irish-born Dean household, Anthony Dean, 48, whose son "Mike Dean", 12, was born about 1853 and is not our Michael.',
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "michael-dean",
+      "anthony-c-dean",
+      "mary-dean",
+      "edward-dean",
+      "ellen-dean",
+      "bartley-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1865-andover-index",
+    title: "1865 New York State census, Andover: name index (ACHS, PDF)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/images/stories/Research/Research_Pdf/Census_Pdf/andover_index_1865.pdf",
+    branch: "dean",
+    recordType: "finding-aid",
+    usedFor:
+      "Finding aid for the 1865 Andover census pages, used to locate Patrick Dean's household on page 34.",
+    personIds: ["patrick-dean", "michael-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-achs-1850-andover",
+    title:
+      "1850 Andover census, part 4 (ACHS transcription by Mary Rhodes, 2007)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/census/1850-census/andover1/3034-1850-andover-census-part-4",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Page 23, house 170, family 176: "Dean, Patrick | 40 | m | Farmer | Ireland"; "Dean, Briget | 35 | f | Ireland"; "Dean, Briget | 11 | f | NY".',
+    detail:
+      'Supporting only: the transcription starts page 24 with "171 176 Burt, Walter…" and lists under Burt the children Emeline 7, Michael 5, Mary A 6 and Anthony 3, probably Deans split across the page break. The 1850 image was not found free online.',
+    personIds: ["patrick-dean", "bridget-omalley", "bridget-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-michael-dean-obituary-1913",
+    title:
+      "Michael Dean obituary, Andover News, 1 Aug 1913 (ACHS transcription)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/obituaries/allegany-county-obituaries/c-d103/3425-dean-michael",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Michael Dean was born in Andover seventy-one years ago, the 18th of last July … He leaves six children, Mrs. Mary Gallagher of Washington D.C., Mrs. George Broderick of Hornell, Mrs. J. E. Cannon of Andover, James P., Frank and Mack Dean of Andover."',
+    detail:
+      'Found dead in a chair on his front porch on a Friday morning by his son Mack, "who lives in a house in the same yard". "Mr. Dean\'s wife died some thirteen years ago." Rev. Charles Maxwell of Attica, "a nephew of Mrs. Dean", assisted; interment in St. John\'s Catholic cemetery.',
+    personIds: [
+      "michael-dean",
+      "teresa-m-mccormick",
+      "mary-e-dean",
+      "harriet-t-dean",
+      "anna-dean",
+      "james-p-dean",
+      "frank-b-dean",
+      "mack-j-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-achs-st-johns-andover",
+    title: "St. John's Cemetery (Lever Hill), Andover (ACHS list)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/cemeteries/a-e241/andover220/1428-st-johns",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      '"Dean, Patrick (hus.of Bridget O\'Malley) | 0/0/1812 | 2/9/1890 85yrs."; "Dean, Bridget O\'Malley (wife of Patrick) | 0/0/1815 | 8/23/1897 82yrs."; "Dean, Michael (hus of Theresa McCormick) | 7/18/1843 | 7/24/1913"; "Dean, Theresa McCormick (wife of Michael) | 4/23/1845 | 9/27/1900"; "Dean, Anthony C. (son of Patrick & Bridget) | 11/15/1846 | 9/1/1905 58yrs.6mo."',
+    detail:
+      "The only source for the maiden names O'Malley and McCormick, which therefore stay Likely. Also Bartholomew Dean, d. 29 Oct 1879, 22 yrs, and Bridget Dean O'Rourke, wife of Timothy.",
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "michael-dean",
+      "teresa-m-mccormick",
+      "anthony-c-dean",
+      "bartley-dean",
+      "bridget-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-achs-gate-of-heaven",
+    title:
+      "Gate of Heaven Cemetery, Andover, A–H (ACHS list, compiled by William A. Greene)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/cemeteries/a-e241/andover220/1429-gate-of-heaven",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      '"Dean, George D. (son of Frank & Margaret) WWII | 11/17/1909 | 8/17/1991"; "Dean, Frank B. (hus of Margaret Shine) | 0/0/1881 | 8/24/1968"; "Dean, Margaret Shine (wife of Frank B.) | 0/0/1887 | 3/22/1971".',
+    detail:
+      'Updated 31 Jan 2017. George\'s death year, 1991, is a typo: Social Security and the ACHS WWII veterans list give 1992. Also lists Hattie Broderick (d. 3 Jul 1946) as "dau of Michael & Teresa".',
+    personIds: [
+      "george-dean",
+      "frank-b-dean",
+      "margaret-shine",
+      "harriet-t-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-achs-andover-all-veterans",
+    title: "All veterans buried in Andover (ACHS)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/veterans-of-allegany-county-ny/veterans-a-e/andover-veterans/1883-all-veterans-buried-in-andover",
+    branch: "dean",
+    recordType: "military",
+    usedFor: '"Dean, George D. | WWII | Gate of Heaven".',
+    personIds: ["george-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-death-george-d-dean",
+    title:
+      "Social Security death record (NUMIDENT), George D. Dean, 1992 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3401&mtch=7&cat=all&tf=F&sc=31405,31421,31423,31392,31393,31394,31395,31412,31413,31414&bc=sl,fd&txt_31421=GEORGE&op_31421=0&nfo_31421=V,16,1900&txt_31423=DEAN&op_31423=0&nfo_31423=V,21,1900&txt_31394=1909&op_31394=3&nfo_31394=N,4,1900&rpp=10&pg=1&rid=4617792&rlst=4454369,4472782,4484764,4536198,4553360,4617792,4786764",
+    branch: "dean",
+    recordType: "vital-index",
+    usedFor:
+      "GEORGE D DEAN, born 17 Nov 1909, died 17 Aug 1992; last residence ZIP 75080, Richardson, Texas. A New York-issued number.",
+    detail:
+      "NUMIDENT death files, last names C–D. The Texas residence matches the family's memory that David moved George to Texas and George died there, which makes this record part of the proof of his identity. No SS-5 application for him is in NARA's online application file.",
+    personIds: ["george-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-claim-george-d-dean",
+    title:
+      "Social Security claim record (NUMIDENT), George D. Dean, 1972 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3441&mtch=6&cat=all&tf=F&sc=31558,31521,31539,31541,31512,31511,31517,31537&bc=sl,fd&txt_31521=GEORGE&op_31521=0&nfo_31521=V,15,1900&txt_31539=DEAN&op_31539=0&nfo_31539=V,20,1900&txt_31511=1909&op_31511=3&nfo_31511=N,4,1900&rpp=10&pg=1&rid=316956&rlst=315355,315654,316956,317360,317511,317956",
+    branch: "dean",
+    recordType: "vital-index",
+    usedFor:
+      "Life claim filed 14 Oct 1972 at the San Bernardino, California field office by George D. Dean, born 17 Nov 1909.",
+    detail: "Both parents' name fields are blank.",
+    personIds: ["george-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-death-index-1952",
+    title: "New York State Death Index, 1952, p. 380 (leaf n385)",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Death_Index_1952/page/n385/mode/1up",
+    branch: "dean",
+    recordType: "vital-index",
+    usedFor:
+      "George R. Dean, died 27 Jul 1952 at Bath, age 52 or 53 (the second digit is faint), certificate 45767: once a weak candidate for Irene's husband, now ruled out.",
+    detail:
+      "The 1952 index has a numeric cause-of-death column; his code, 540, is ulcer of the stomach in ICD-6. Nothing else on the line describes the death.",
     personIds: ["george-dean"],
     isNew: true,
   },
@@ -753,6 +1290,146 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
 
   /* ---------------- Green & Kieff line ---------------- */
   {
+    id: "src-ny-birth-index-1918",
+    title: "New York State Birth Index, 1918, p. 644",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Birth_Index_1918/page/n654",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor: "Lester's birth date, town and certificate number.",
+    detail:
+      "Green | Lester L. | 28 May | Independence | 37260 (read from the page scan, leaf n654). The Green and Greene pages for 1915, 1920, 1922 and 1923 show no other Lester L. Green(e) born in Allegany or Steuben County.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-birth-index-1922",
+    title: "New York State Birth Index, 1922, p. 635",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Birth_Index_1922/page/n645",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor: "Montrose C. Green(e)'s birth at Andover.",
+    detail:
+      "Green | Montrose C. | 14 Apr | Andover | 27213 (read from the page scan, leaf n645).",
+    personIds: ["montrose-clinton-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-application-lester",
+    title:
+      "Social Security application (SS-5), Lester Lavern Greene, 1939 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=1&cat=all&tf=F&rid=6782506",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Proves his full name and parents: Lester Lavern Greene, born 28 May 1918 at Hallsport, NY; father Elmer R. Greene; mother Edythe C. Wheaton.",
+    detail:
+      "Original application, March 1939, signed by Lester himself. A later application signed by someone else (record 6782507) repeats the same birth and parents as Lester L. Greene, mother Edyth C. Wheaton.",
+    personIds: ["lester-green", "elmer-r-greene", "edythe-cora-wheaton"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-application-montrose",
+    title:
+      "Social Security application (SS-5), Montrose Clinton Greene, 1940 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=1&cat=all&tf=F&rid=6799183",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Montrose Clinton Greene, born 14 Apr 1922 at Andover, NY; father Elmer R. Greene; mother Edythe C. Wheaton: Lester's full brother.",
+    detail: "Filed April 1940.",
+    personIds: [
+      "montrose-clinton-greene",
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-application-edythe",
+    title:
+      "Social Security application (SS-5), Edythe Cora Greene, 1947 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=1&cat=all&tf=F&rid=6776307",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Edythe Cora Greene, born 25 Jul 1899 at West Bingham, PA; father Clinton A. Wheaton; mother Susan E. Hawley.",
+    detail: "Filed December 1947, signed by Edythe herself.",
+    personIds: ["edythe-cora-wheaton"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-death-lester",
+    title: "Social Security death record, Lester L. Greene, 1998 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3402&mtch=1&cat=all&tf=F&rid=4859837",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Died 23 Aug 1998 (proof of death verified); last residence and death-payment ZIP 05086, West Topsham, Orange Co., Vermont.",
+    detail:
+      "Born 28 May 1918; death reported 3 Nov 1998. The VA gravesite record and his headstone give 22 Aug 1998; the 1998 news coverage indicates he died on 22 Aug and was found on 23 Aug. In 1998 he lived at Morrisville, VT, so ZIP 05086 was probably an older benefits address.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-death-edythe",
+    title: "Social Security death record, Edythe C. Greene, 1997 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3402&mtch=1&cat=all&tf=F&rid=4504526",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Born 25 Jul 1899; died 14 Jul 1997 (proof of death verified); last residence ZIP 14895, Wellsville, Allegany Co., NY.",
+    personIds: ["edythe-cora-wheaton"],
+    isNew: true,
+  },
+  {
+    id: "src-ssa-death-montrose",
+    title: "Social Security death record, Montrose Greene, 2006 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=3402&mtch=1&cat=all&tf=F&rid=4397533",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Born 14 Apr 1922; died 7 Dec 2006; last residence ZIP 19063, Media, Delaware Co., Pennsylvania.",
+    personIds: ["montrose-clinton-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-wwii-enlistment-lester",
+    title:
+      "WWII Army enlistment record, Lester L. Greene, ASN 32282417 (NARA AAD)",
+    domain: "aad.archives.gov",
+    url: "https://aad.archives.gov/aad/record-detail.jsp?dt=893&mtch=1&cat=WR26&tf=F&q=32282417&bc=sl&rpp=10&pg=1&rid=2922065",
+    branch: "green-kieff",
+    recordType: "military",
+    usedFor:
+      "Pvt. Lester L. Greene, inducted 1 May 1942 at Buffalo; resident of Allegany Co., NY; born New York, 1918; married; grammar school; semiskilled construction worker.",
+    detail:
+      "Selectee, enlisted for the duration of the war plus six months. Proves he was already married by 1 May 1942. No other NARA AAD series lists his serial number.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-va-gravesite-lester",
+    title: "VA Nationwide Gravesite Locator: Lester L. Greene",
+    domain: "gravelocator.cem.va.gov",
+    url: "https://gravelocator.cem.va.gov/ngl/index.jsp",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      "GREENE, LESTER L, US Army, World War II, 05/28/1918 – 08/22/1998, East Orange Cemetery, 4261 East Orange Rd, West Topsham, VT.",
+    detail:
+      "Search last name Greene, first name Lester, born 1918, died 1998. The Social Security death record gives 23 Aug 1998.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
     id: "src-andover-purple-heart",
     title: "Andover Purple Heart Winners (Allegany County Historical Society)",
     domain: "alleganyhistory.org",
@@ -768,11 +1445,14 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     id: "src-andover-wwii-veterans",
     title: "Andover, NY WWII veterans list",
     domain: "alleganyhistory.org",
-    url: "https://www.alleganyhistory.org/research/veterans-of-allegany-county-ny/veterans-a-e/andover-veterans/1877-world-war-ii-veterans",
+    url: "https://www.alleganyhistory.org/index.php/research/veterans-of-allegany-county-ny/veterans-a-e/andover-veterans/1877-world-war-ii-veterans",
     branch: "green-kieff",
     recordType: "military",
-    usedFor: '"Greene, Lester", with death date and place left blank.',
-    personIds: ["lester-green"],
+    usedFor:
+      '"Greene, Lester" and, next to him, his brother "Greene, Montrose C.", both with death date and place left blank.',
+    detail:
+      'Also "Dean, George D. | 11/17/1909 | 8/17/1992 | Gate of Heaven, Andover", which confirms George D. Dean\'s death date as 17 Aug 1992.',
+    personIds: ["lester-green", "montrose-clinton-greene", "george-dean"],
   },
   {
     id: "src-denver-10th-mountain-index",
@@ -962,6 +1642,61 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     personIds: ["lester-green"],
   },
   {
+    id: "src-ny-marriage-index-1938-1943",
+    title: "NY State Marriage Indexes, 1938–1943: Green and Greene pages",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1942/page/n900",
+    branch: "green-kieff",
+    recordType: "marriage-index",
+    usedFor:
+      "Negative search: no Lester Green(e)–Kieff marriage in New York State outside NYC from 1938 through 1943. With the 1944–45 search, 1938–1945 is clear.",
+    detail:
+      "Read by eye, contrast-enhanced where faint: 1938 leaves n551 and n553; 1939 n541 and n543; 1940 n820 (p. 807, Soundex G650); 1941 n917–n918 (pp. 901–902); 1942 n900 (p. 886); 1943 n700–n701 (pp. 796–797). The only Lester is the 1941 Rochester groom, a different man.",
+    personIds: ["lester-green", "margaret-teresa-kieff"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1941-rochester",
+    title: "NY State Marriage Index, 1941, pp. 901–902 (Soundex G650)",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1941/page/n917",
+    branch: "green-kieff",
+    recordType: "marriage-index",
+    usedFor:
+      "GREENE LESTER, Rochester, 30 May 1941: Lester Greene of Rochester (born 14 Jan 1918), not Lester L. Greene of Andover.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-1950-census-andover-greene",
+    title: "1950 US census, Andover Village, Allegany Co., ED 2-11, sheet 16",
+    domain: "nara-1950-census.s3.amazonaws.com",
+    url: "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-New_York/43290879-New_York-173052/43290879-New_York-173052-0017.jpg",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'Rochambeau Ave., dwelling 156, lines 29–30: "Greene, Elmo R." [Elmer], head, 54, married, born NY, gauging gas for the Empire Gas Co.; "Greene, Edythe C.", wife, 50, born Pennsylvania, keeping house.',
+    detail:
+      "The census index reads her cursive first name as Edilla or Clylla. Lester is not in the household.",
+    personIds: ["elmer-r-greene", "edythe-cora-wheaton"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-death-index-open-data",
+    title:
+      "NY State Genealogical Research Death Index, beginning 1957 (NYS DOH open data)",
+    domain: "health.data.ny.gov",
+    url: "https://health.data.ny.gov/resource/vafa-pf2s.json?data_year=1960&stfileno=37467",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      "Likely Elmer R. Greene's death: ELMER GREEN, 64, died 26 May 1960, residence code 222 (Andover Village), state file 37467.",
+    detail:
+      "Residence code 0222 was checked against other Andover Village deaths in the same dataset. The age follows exactly from his 54 in April 1950.",
+    personIds: ["elmer-r-greene"],
+    isNew: true,
+  },
+  {
     id: "src-steuben-obit-index-g",
     title: "Steuben County Historian obituary index, G",
     domain: "steubencountyny.gov",
@@ -1051,10 +1786,190 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     branch: "green-kieff",
     recordType: "reference",
     usedFor:
-      "Same-surname Vermont case checked while searching for Lester; first name does not match.",
+      "Same-surname Vermont case checked while searching for Lester; first name does not match. Lester's 1998 death is not on the unsolved list: it was charged in September 1998.",
     personIds: ["lester-green"],
   },
 
+  {
+    id: "src-findagrave-lester",
+    title:
+      "Find a Grave: Lester Lavern Greene (1918–1998), East Orange Cemetery",
+    domain: "findagrave.com",
+    url: "https://www.findagrave.com/memorial/136919000/lester-lavern-greene",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      'Born 28 May 1918, Willing, Allegany Co., NY; died 22 Aug 1998, Bolton, Chittenden Co., VT; buried East Orange Cemetery, East Orange, Orange Co., VT; inscription "US ARMY / WORLD WAR II"; parents Elmer R. Greene and Edythe Cora Wheaton Greene; spouse Thelma A. "Dolly" Temple Greene.',
+    detail:
+      "A compiled memorial created in 2014. It cites no source for the Bolton death place, which is where his body was recovered.",
+    personIds: ["lester-green", "thelma-temple-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-findagrave-lester-headstone",
+    title: "Find a Grave headstone photo: Lester L. Greene (2014)",
+    domain: "images.findagrave.com",
+    url: "https://images.findagrave.com/photos/2014/279/136919000_1412675536.jpg",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      'A flat granite government marker with a cross, reading "LESTER L GREENE / US ARMY / WORLD WAR II / MAY 28 1918 AUG 22 1998".',
+    detail:
+      "Photographed by a Find a Grave volunteer in August 2014. Linked here, not copied.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-findagrave-thelma",
+    title:
+      'Find a Grave: Thelma A. "Dolly" Greene (1909–1983), East Orange Cemetery',
+    domain: "findagrave.com",
+    url: "https://www.findagrave.com/memorial/136919007/thelma_a-greene",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      'Thelma A. "Dolly" Temple Greene, born 29 Jan 1909, Smithville Flats, Chenango Co., NY; died 15 Jun 1983, Orange, Orange Co., VT; buried East Orange Cemetery. Linked as Lester L. Greene\'s spouse.',
+    detail:
+      'Her first husband: John D. Johnson Sr. (1903–1945). Three Johnson children are listed; none is an Elizabeth Fadden. A duplicate memorial lists her as Thelma A. "Dolly" Temple Johnson.',
+    personIds: ["thelma-temple-greene", "lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-bfp-1998-08-25-p1",
+    title:
+      "Burlington Free Press, 25 Aug 1998, p. 1: an unidentified body in the Winooski River at Bolton",
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/202637532/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "No headline read. The page's indexed text includes Bolton, Winooski River, body and knee replacement: the first report of the unidentified man, two days after he was found.",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-vt-papers-1998-08-29-appeal",
+    title:
+      "Burlington Free Press, 29 Aug 1998, p. 13, and parallel pages, 29–31 Aug 1998: the police appeal",
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/202656721/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      'Before he was identified. Each page\'s indexed text includes Bolton, Winooski and "artificial knee", consistent with a police appeal describing the unidentified man.',
+    detail: `Parallel pages: Bennington Banner and Brattleboro Reformer, 29 Aug 1998, p. 3; Valley News, 30 Aug 1998, p. 13; Rutland Herald, 31 Aug 1998, p. 10. ${NEWSPAPER_ACCESS}`,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-bfp-1998-09-03-p1",
+    title:
+      'Burlington Free Press, 3 Sep 1998, p. 1: "Elderly stepdaughter accused in killing" / "Police identify body from river"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/202562806/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "The front page that named him. The headline and subhead are legible; the page's indexed text also includes Elizabeth Fadden, stepdaughter, Morrisville, knee, fingerprints, medical records, accessory and Thomas Carver.",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-bfp-1998-09-03-p10",
+    title:
+      'Burlington Free Press, 3 Sep 1998, p. 10: "BODY: Elderly stepdaughter to be charged in killing"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/202563134/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor: "The continuation of the front-page story.",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-bennington-banner-1998-09-03-p3",
+    title: 'Bennington Banner, 3 Sep 1998, p. 3: "Police ID murder victim"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/546736808/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor: "A short wire-style report of the identification.",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-bfp-1998-09-04-p1",
+    title:
+      'Burlington Free Press, 4 Sep 1998, p. 1: "Police piece together Morrisville death" / "Investigation focuses on stepdaughter"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/202565709/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor: "Places the death at Morrisville, Lamoille Co., where he lived.",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-valley-news-1998-09-05-p1",
+    title:
+      'Valley News (West Lebanon, NH), 5 Sep 1998, p. 1: "Dead Man, Accused Killer Had Lived In Area"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/834147243/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "The page's indexed text mentions the 10th Mountain Division, tying the man in the news to this Lester. The headline suggests he had once lived in the Upper Valley (unproven).",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-news-and-citizen-1998-09-10-p1",
+    title:
+      'News and Citizen (Morrisville, VT), 10 Sep 1998, p. 1: "Suspect Free Pending Arraignment"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/845825980/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "The Morrisville weekly's front-page report. The page's indexed text also includes accessory, fingerprints and medical records.",
+    detail: NEWSPAPER_ACCESS,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-rutland-herald-1999-06-16-p14",
+    title: 'Rutland Herald, 16 Jun 1999, p. 14: "Suspect Dies Before Trial"',
+    domain: "newspapers.com",
+    url: "https://www.newspapers.com/image/535409370/",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "The accused stepdaughter, Elizabeth Fadden, died before trial, so the case against her ended without a trial or verdict.",
+    detail: `Parallel reports: Burlington Free Press, 16 Jun 1999, p. 15; News and Citizen, 17 Jun 1999, p. 1; Brattleboro Reformer, 17 Jun 1999, p. 3; Valley News, 18 Jun 1999, p. 7. ${NEWSPAPER_ACCESS}`,
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-cap-vermont-reports",
+    title:
+      "Harvard Caselaw Access Project: Vermont Reports, vols. 167–203 (1997–2018)",
+    domain: "static.case.law",
+    url: "https://static.case.law/vt/",
+    branch: "green-kieff",
+    recordType: "reference",
+    usedFor:
+      "A negative search: every published Vermont Supreme Court opinion from 1997 to 2018 was searched for Lester Greene, Fadden, Carver and the case's details. No opinion concerns the case, which fits a prosecution that ended before trial, with no appeal.",
+    detail:
+      "The New Hampshire Reports for 1998–2007 have no matching case either. Vermont trial-court files from 1998–99 are not online.",
+    personIds: ["lester-green"],
+    isNew: true,
+  },
   /* ---------------- Murdough & Kemp line ---------------- */
   {
     id: "src-buffalo-directory-1934",

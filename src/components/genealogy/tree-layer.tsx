@@ -333,6 +333,23 @@ export function TreeLegend() {
           Divorced
         </li>
         <li className={item}>
+          <svg width="24" height="12" aria-hidden>
+            <path
+              d="M 1 6 H 23"
+              stroke="var(--foreground)"
+              strokeOpacity={0.75}
+              strokeWidth={3}
+            />
+            <path
+              d="M 10 11 L 14 1"
+              stroke="var(--destructive)"
+              strokeWidth={2}
+              strokeLinecap="round"
+            />
+          </svg>
+          Separated
+        </li>
+        <li className={item}>
           <LegendLine stroke="var(--foreground)" width={3} dash={DASH.dotted} />
           Step
         </li>
