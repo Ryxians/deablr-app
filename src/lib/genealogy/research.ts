@@ -705,35 +705,12 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "Read Teresa's 1900 and Bridget's 1897 obituaries in the Andover News",
     priority: 3,
     branch: "dean",
-    status: "open",
+    status: "done",
     goal: "Obituaries of this period often give maiden names, birthplaces and, for Irish-born people, the home county. They would test McCormick and O'Malley and might name Patrick and Bridget's Irish home.",
     steps: [
-      "On NYS Historic Newspapers, browse the Andover News for late September and early October 1900 (Teresa Dean, died 27 Sep 1900) and late August and early September 1897 (Bridget Dean, died 23 Aug 1897). It was a weekly, so a death late in the week may only appear the following week.",
-      "While there, browse February 1890 for Patrick Dean (died 9 Feb 1890).",
-    ],
-    access:
-      "NYS Historic Newspapers is free to browse by hand; it blocks automated searching.",
-    links: [
-      {
-        label: "Andover News, Sep 1900",
-        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1900.09&sp=andn",
-      },
-      {
-        label: "Andover News, Oct 1900",
-        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1900.10&sp=andn",
-      },
-      {
-        label: "Andover News, Aug 1897",
-        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1897.08&sp=andn",
-      },
-      {
-        label: "Andover News, Sep 1897",
-        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1897.09&sp=andn",
-      },
-      {
-        label: "Andover News, Feb 1890",
-        url: "https://nyshistoricnewspapers.org/?a=cl&cl=CL2.1890.02&sp=andn",
-      },
+      "Done (9 Dec 2026): Patrick's death notice, Andover News, 12 Feb 1890, p. 3. It confirms 9 Feb 1890 and names his children Michael, Edward and Anthony, of Andover, and Mrs. Rourke of Hornellsville.",
+      'Done (9 Dec 2026): Bridget\'s obituary, Andover News, 25 Aug 1897. It gives her death on 21 Aug 1897 and her six surviving children in order of birth, and says "She was born in County", but the county name is lost in a damaged band on the microfilm. Recovering it is now its own quest.',
+      "Not online: NYS Historic Newspapers has no Andover News issues for the fall of 1900, so Teresa's obituary is now its own quest.",
     ],
     personIds: [
       "teresa-m-mccormick",
@@ -741,6 +718,102 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "patrick-dean",
       "michael-dean",
     ],
+    sourceIds: [
+      "src-andover-news-1890-patrick-dean",
+      "src-andover-news-1897-bridget-dean",
+      "src-achs-st-johns-andover",
+    ],
+  },
+  {
+    id: "q-bridget-obituary-county",
+    title: "Recover the Irish county in Bridget Dean's 1897 obituary",
+    priority: 2,
+    branch: "dean",
+    status: "open",
+    goal: 'Her obituary in the Andover News of 25 Aug 1897, p. 1, says "She was born in County", but the county name sits in a dark, damaged band on the microfilm. That one word is the best lead yet to where the Deans came from in Ireland.',
+    steps: [
+      "Done (9 Dec 2026): the full page from NYS Historic Newspapers is a black-and-white (1-bit) scan, so the dark band is solid black and no contrast or enhancement can recover the county from it. A different copy of the paper is needed.",
+      'Ask the Andover Free Library whether it has the 1897 paper itself, or a clearer copy, and read the line "She was born in County".',
+      "Other film copies of the Andover News are held by the New York State Library, Cornell and Alfred State (see the NYS Library holdings list). A different copy may be legible where this one is dark.",
+      "Done (9 Dec 2026): the Hornellsville Weekly Tribune, the only Hornellsville paper on NYS Historic Newspapers for 1897, has no notice of her in the 27 Aug issue (all eight pages) or on the local pages (5 and 6) of the 3 Sep issue.",
+      "Still to try: the daily Hornellsville Tribune for 23–25 Aug 1897, which is not on NYS Historic Newspapers; ask the Hornell Public Library whether it holds it on film. Also the other Allegany County weeklies for late August 1897.",
+    ],
+    access:
+      "Andover Free Library, 40 Main St, Andover, NY 14806, (607) 478-8442.",
+    links: [
+      {
+        label: "Andover News, 25 Aug 1897, p. 1",
+        url: "https://nyshistoricnewspapers.org/?a=d&d=andn18970825-01.1.1",
+      },
+      {
+        label: "Andover Free Library",
+        url: "https://www.andoverfreelibrary.org/",
+      },
+      {
+        label: "NYS Library: Allegany County newspaper holdings",
+        url: "https://nysl.nysed.gov/nysnp/all/402",
+      },
+    ],
+    personIds: ["bridget-omalley", "patrick-dean", "bridget-dean"],
+    sourceIds: ["src-andover-news-1897-bridget-dean"],
+  },
+  {
+    id: "q-patrick-bridget-death-certificates",
+    title: "Get Patrick's 1890 and Bridget's 1897 death certificates",
+    priority: 2,
+    branch: "dean",
+    status: "in-progress",
+    goal: "New York death certificates of this period usually have spaces for the father's and mother's names and birthplaces. They could name Patrick's and Bridget's parents, born in the 1700s, test her maiden name O'Malley, and perhaps give an Irish county. For people in their eighties the informant may have left those spaces blank, so the result is not guaranteed.",
+    steps: [
+      "Requested (9 Dec 2026): emailed the Town of Andover clerk for a genealogy copy of Patrick Dean's death certificate (died Sunday 9 Feb 1890, Andover, age about 85, farmer, born Ireland).",
+      "Next: request Bridget Dean's the same way (died 21 Aug 1897, Andover, age about 85, widow of Patrick).",
+      "If the town has no record, apply to the NYS Department of Health with the genealogy application, form DOH-4384: $22 per record for a three-year search; processing takes eight months or longer.",
+      "Read the parents' names and birthplaces, the informant, the physician and the burial place.",
+    ],
+    access:
+      "Town of Andover Town Clerk, 22 E Greenwood St, PO Box 777, Andover, NY 14806, (607) 478-8446 (Tuesday and Thursday evenings); or NYS DOH Vital Records, P.O. Box 2602, Albany, NY 12220-2602.",
+    links: [
+      {
+        label: "Town of Andover: Town Clerk",
+        url: "https://www.townofandoverny.com/town-clerk.html",
+      },
+      {
+        label: "NYS Department of Health: genealogy application (DOH-4384)",
+        url: "https://www.health.ny.gov/forms/doh-4384.pdf",
+      },
+    ],
+    personIds: ["patrick-dean", "bridget-omalley"],
+    sourceIds: [
+      "src-andover-news-1890-patrick-dean",
+      "src-andover-news-1897-bridget-dean",
+      "src-ny-death-index",
+    ],
+  },
+  {
+    id: "q-teresa-dean-obituary",
+    title: "Find Teresa Dean's 1900 obituary",
+    priority: 3,
+    branch: "dean",
+    status: "open",
+    goal: "Teresa M. Dean died on 27 Sep 1900. Her obituary may give her maiden name (McCormick is Likely) and her parents. NYS Historic Newspapers has no Andover News issues for the fall of 1900.",
+    steps: [
+      "Ask the Andover Free Library whether it holds the Andover News for late September and October 1900, in print or on film.",
+      "Ask the New York State Library, Cornell or Alfred State whether their Andover News film includes those weeks; the online copy may have been made from a film with gaps.",
+      "Try the Hornellsville and Wellsville papers for late September and early October 1900.",
+    ],
+    access:
+      "Andover Free Library, 40 Main St, Andover, NY 14806, (607) 478-8442.",
+    links: [
+      {
+        label: "Andover Free Library",
+        url: "https://www.andoverfreelibrary.org/",
+      },
+      {
+        label: "NYS Library: Allegany County newspaper holdings",
+        url: "https://nysl.nysed.gov/nysnp/all/402",
+      },
+    ],
+    personIds: ["teresa-m-mccormick", "michael-dean"],
     sourceIds: ["src-achs-st-johns-andover", "src-michael-dean-obituary-1913"],
   },
   {
@@ -749,8 +822,9 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     priority: 3,
     branch: "dean",
     status: "open",
-    goal: "No record yet names Patrick and Bridget's county or parish in Ireland, or Patrick's parents. A county or parish is needed before Irish registers can be searched.",
+    goal: "Only one record found so far names an Irish county: Bridget's 1897 obituary, and there the name is lost to film damage. No record names Patrick's parents. A county or parish is needed before Irish registers can be searched.",
     steps: [
+      'First, recover the county in Bridget\'s 1897 obituary (see that quest): it says "She was born in County", and the name is lost only to film damage.',
       "Ask the Allegany County Clerk (Belmont) for Patrick Dean's naturalization papers; he was a naturalized voter by 1865. Papers before 1906 seldom give a county, but may give his arrival.",
       'Visit or photograph the Dean stones at St. John\'s (Lever Hill), Andover, for "native of Co. ___" wording.',
       "Read the Andover Catholic baptisms of about 1839–1857 for the Dean children: sponsors often came from the same Irish parish.",
@@ -1608,6 +1682,66 @@ const LESTER_REPORT = "2026-12-09"
 const DEAN_REPORT = "2026-12-09"
 
 export const RESEARCH_LOG: Array<ResearchLogEntry> = [
+  /* Andover News obituaries, read by hand */
+  {
+    id: "log-dean-patrick-death-notice",
+    branch: "dean",
+    kind: "found",
+    date: "2026-12-09",
+    text: 'Patrick Dean\'s death notice, Andover News, 12 Feb 1890, p. 3, found by hand on NYS Historic Newspapers: "In Andover, Sunday, Feb. 9, 1890, Patrick Dean. He was the father of Michael, Edward and Anthony Dean, of Andover, and Mrs. Rourke of Hornellsville. The funeral was held on Tuesday." It confirms his death date and proves Mrs. Rourke, the eldest daughter Bridget, as his child; she moves from Likely to Proven.',
+    personIds: [
+      "patrick-dean",
+      "michael-dean",
+      "edward-dean",
+      "anthony-c-dean",
+      "bridget-dean",
+    ],
+    sourceIds: ["src-andover-news-1890-patrick-dean"],
+  },
+  {
+    id: "log-dean-bridget-obituary",
+    branch: "dean",
+    kind: "found",
+    date: "2026-12-09",
+    text: "Bridget Dean's obituary, Andover News, 25 Aug 1897, found by hand on NYS Historic Newspapers. She died of old age at 8 o'clock on 21 Aug 1897 at her daughter's home about two miles south of Andover village, the widow of Patrick Dean. Her surviving children, in order of birth: Mrs. Rourke of Hornellsville, Michael, Mrs. Michael [Shields?], Anthony of Andover, Edward of Hackensack, N.J., and Mrs. Horan of Andover. That order makes Mary Likely Mrs. Michael Shields and confirms Ellen as Mrs. Henry Horan. It says \"She was born in County\", but the county name is lost in a dark band on the microfilm.",
+    personIds: [
+      "bridget-omalley",
+      "bridget-dean",
+      "mary-dean",
+      "anthony-c-dean",
+      "edward-dean",
+      "ellen-dean",
+    ],
+    sourceIds: ["src-andover-news-1897-bridget-dean"],
+  },
+  {
+    id: "log-dean-bridget-death-date",
+    branch: "dean",
+    kind: "corrected",
+    date: "2026-12-09",
+    text: "Bridget Dean's death date: her obituary gives Saturday 21 Aug 1897, not the 23 Aug of the ACHS cemetery list, which may be her burial date.",
+    personIds: ["bridget-omalley"],
+    sourceIds: [
+      "src-andover-news-1897-bridget-dean",
+      "src-achs-st-johns-andover",
+    ],
+  },
+  {
+    id: "log-dean-bridget-hornellsville-search",
+    branch: "dean",
+    kind: "not-found",
+    date: "2026-12-09",
+    text: "Looking for a second printing of Bridget Dean's obituary, which might name her county: the Hornellsville Weekly Tribune has nothing on her in the 27 Aug 1897 issue (all eight pages) or on the local pages of the 3 Sep issue. Her daughter Mrs. Rourke lived in Hornellsville, so the daily Tribune of 23–25 Aug 1897, which is not online, is still worth checking.",
+    personIds: ["bridget-omalley", "bridget-dean"],
+  },
+  {
+    id: "log-dean-teresa-1900-missing",
+    branch: "dean",
+    kind: "not-found",
+    date: "2026-12-09",
+    text: "Teresa Dean's 1900 obituary: NYS Historic Newspapers has no Andover News issues for the fall of 1900. Print and film copies held by libraries are the next place to look.",
+    personIds: ["teresa-m-mccormick"],
+  },
   /* Lester L. Greene follow-up */
   {
     id: "log-lester-identified",
@@ -2290,7 +2424,7 @@ export const EDITORIAL_CALLOUTS: Array<EditorialCallout> = [
     id: "callout-dean-patrick-ireland",
     tone: "breakthrough",
     title: "Back to Patrick Dean of Ireland",
-    body: "With George Donald Dean confirmed, the Dean line is proven four generations back at Andover, Allegany County, each step a census that names the son in his father's house: George under Frank B. Dean, Frank under Michael Dean, and in 1865 \"Mike Dean, 21, Son\" under Patrick and Bridget Dean, both born in Ireland. Patrick was in New York by about 1839, was a naturalized voter and landowner at Andover by 1865, and died there in 1890, about 85; he and Bridget lie in St. John's Catholic cemetery on Lever Hill. The wives' maiden names, Shine, McCormick and O'Malley, come from compiled cemetery lists and stay Likely. Which Irish county they came from is not yet found: no census, obituary or cemetery list names it, and Patrick's parents, born in the 1700s, are unknown.",
+    body: "With George Donald Dean confirmed, the Dean line is proven four generations back at Andover, Allegany County, each step a census that names the son in his father's house: George under Frank B. Dean, Frank under Michael Dean, and in 1865 \"Mike Dean, 21, Son\" under Patrick and Bridget Dean, both born in Ireland. Patrick was in New York by about 1839, was a naturalized voter and landowner at Andover by 1865, and died there in 1890, about 85; he and Bridget lie in St. John's Catholic cemetery on Lever Hill. The wives' maiden names, Shine, McCormick and O'Malley, come from compiled cemetery lists and stay Likely. Which Irish county they came from is not yet found. Bridget's 1897 obituary in the Andover News says \"She was born in County\", but the name falls in a damaged band on the microfilm; finding a clearer copy is now the best lead. Patrick's parents, born in the 1700s, are unknown.",
     branch: "dean",
     personIds: [
       "patrick-dean",

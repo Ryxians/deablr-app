@@ -122,6 +122,7 @@ export type SnapshotKind =
   | "marriage-index"
   | "memorial"
   | "birth-index"
+  | "newspaper"
 
 export interface SnapshotAsset {
   id: string

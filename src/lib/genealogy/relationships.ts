@@ -494,13 +494,8 @@ export const PARENT_CHILD_LINKS: Array<ParentChildLink> = [
     "frank-b-dean",
     "mack-j-dean",
   ]),
-  ...fromUnion(
-    "u-patrick-bridget",
-    ["bridget-dean"],
-    "likely",
-    "1850 census transcription only"
-  ),
   ...fromUnion("u-patrick-bridget", [
+    "bridget-dean",
     "michael-dean",
     "mary-dean",
     "anthony-c-dean",
