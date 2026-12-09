@@ -24,6 +24,7 @@ const KIND_LABEL: Record<SnapshotAsset["kind"], string> = {
   memorial: "Memorial",
   "birth-index": "Birth index",
   newspaper: "Newspaper",
+  photo: "Family photo",
 }
 
 /**
@@ -102,7 +103,7 @@ export function SnapshotLightbox({
           <div
             className={cn(
               "absolute inset-0",
-              zoomed ? "overflow-auto" : "grid place-items-center p-3"
+              zoomed ? "overflow-auto" : "flex items-center justify-center p-3"
             )}
           >
             <img
@@ -164,7 +165,9 @@ export function SnapshotLightbox({
             {snapshot.originalUrl && (
               <Button variant="link" size="sm" asChild>
                 <a href={snapshot.originalUrl} target="_blank" rel="noreferrer">
-                  View original record
+                  {snapshot.kind === "photo"
+                    ? "View original post"
+                    : "View original record"}
                   <ExternalLink />
                 </a>
               </Button>
@@ -177,9 +180,14 @@ export function SnapshotLightbox({
           <p className="text-[15px] leading-relaxed text-foreground/95">
             {snapshot.caption}
           </p>
+          {snapshot.credit && (
+            <p className="font-mono text-xs text-muted-foreground">
+              Photo: {snapshot.credit}
+            </p>
+          )}
           {sources.length > 0 && (
             <p className="font-mono text-xs text-muted-foreground">
-              Record:{" "}
+              {snapshot.kind === "photo" ? "Source" : "Record"}:{" "}
               {sources.map((s, i) => (
                 <span key={s.id}>
                   {i > 0 && " · "}

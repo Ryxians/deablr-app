@@ -82,6 +82,8 @@ export interface Person {
   bioNotes?: Array<string>
   sameNameWarnings?: Array<string>
   snapshotIds?: Array<string>
+  /** Face shown on the tree card, cropped from a family photo. */
+  portrait?: PersonPortrait
   sourceIds?: Array<string>
   relatedQuestIds?: Array<string>
 }
@@ -123,6 +125,7 @@ export type SnapshotKind =
   | "memorial"
   | "birth-index"
   | "newspaper"
+  | "photo"
 
 export interface SnapshotAsset {
   id: string
@@ -139,7 +142,17 @@ export interface SnapshotAsset {
   originalUrl?: string
   /** `ONLINE_SOURCES` ids this image documents. */
   sourceIds?: Array<string>
+  /** Who shared a family photo; shown with it wherever it appears. */
+  credit?: string
   alt: string
+}
+
+/** A square face crop for tree cards, cut from a family photo. */
+export interface PersonPortrait {
+  /** Public URL path under `/genealogy/portraits/`. */
+  src: string
+  /** The `SNAPSHOTS` family photo it was cropped from. */
+  snapshotId: string
 }
 
 export interface DocumentSource {

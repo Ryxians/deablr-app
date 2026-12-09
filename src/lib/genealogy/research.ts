@@ -1682,6 +1682,15 @@ const LESTER_REPORT = "2026-12-09"
 const DEAN_REPORT = "2026-12-09"
 
 export const RESEARCH_LOG: Array<ResearchLogEntry> = [
+  {
+    id: "log-maulucci-1919-sled-accident",
+    branch: "maulucci-pelosi",
+    kind: "supplied",
+    date: "2026-12-09",
+    text: "Shared by a cousin: the Buffalo Courier of Sunday 28 Dec 1919 (Part Eight, front page), \"Child 'Coasts' Under Auto\". Daniel Maulucci, five, of 221 Virginia St., broke his leg when his new sled slid under an automobile at Virginia St. and Prospect Ave. the evening before, and was taken to Columbus Hospital. It places the family at 221 Virginia St. by 1919, fifteen years before the 1934 city directory. Also shared: a studio portrait of Daniel as a small boy.",
+    personIds: ["daniel-rocco-maulucci"],
+    sourceIds: ["src-buffalo-courier-1919-daniel-sled"],
+  },
   /* Andover News obituaries, read by hand */
   {
     id: "log-dean-patrick-death-notice",

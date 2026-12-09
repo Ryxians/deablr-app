@@ -2,7 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router"
 import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react"
 import { useState } from "react"
 import type { ReactNode } from "react"
-import type { Person } from "@/lib/genealogy"
+import type { Person, SnapshotAsset } from "@/lib/genealogy"
 import type { RelativeEntry } from "@/components/genealogy/relatives"
 import type { LightboxState } from "@/components/genealogy/snapshot-lightbox"
 import {
@@ -75,6 +75,8 @@ function PersonProfile({ person }: { person: Person }) {
   const [lightbox, setLightbox] = useState<LightboxState | null>(null)
   const family = getImmediateFamily(person.id)
   const snapshots = getSnapshotsForPerson(person.id)
+  const photos = snapshots.filter((s) => s.kind === "photo")
+  const records = snapshots.filter((s) => s.kind !== "photo")
   const sources = getSourcesForPerson(person.id)
   const documents = getDocumentsForPerson(person.id)
   const transcriptions = getTranscriptionsForPerson(person.id)
@@ -146,6 +148,15 @@ function PersonProfile({ person }: { person: Person }) {
       </div>
 
       <header className="mb-8 border-b border-border/70 pb-6 md:mb-10">
+        {person.portrait && (
+          <img
+            src={person.portrait.src}
+            alt={`${person.name}, from a family photo`}
+            width={96}
+            height={96}
+            className="mb-4 size-20 rounded-xl bg-well object-cover ring-1 ring-border/80 md:size-24"
+          />
+        )}
         <h1 className="text-[1.75rem] leading-tight font-extrabold tracking-tight sm:text-3xl md:text-4xl">
           {person.name}
         </h1>
@@ -201,36 +212,16 @@ function PersonProfile({ person }: { person: Person }) {
             </section>
           )}
 
-          {snapshots.length > 0 && (
-            <section>
-              <SectionHeading>Snapshots</SectionHeading>
-              <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:gap-4">
-                {snapshots.map((snap, i) => (
-                  <li key={snap.id}>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setLightbox({ items: snapshots, index: i })
-                      }
-                      className="group block w-full cursor-zoom-in text-left outline-none"
-                    >
-                      <span className="block aspect-[4/3] overflow-hidden rounded-lg bg-well ring-1 ring-border/80 group-hover:ring-secondary/70 group-focus-visible:ring-[3px] group-focus-visible:ring-ring/60">
-                        <img
-                          src={snap.src}
-                          alt={snap.alt}
-                          loading="lazy"
-                          className="size-full object-cover object-top"
-                        />
-                      </span>
-                      <span className="mt-1.5 line-clamp-2 block text-[13px] leading-snug font-semibold">
-                        {snap.title}
-                      </span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          <SnapshotGrid
+            title="Photos"
+            items={photos}
+            onOpen={(items, index) => setLightbox({ items, index })}
+          />
+          <SnapshotGrid
+            title="Snapshots"
+            items={records}
+            onOpen={(items, index) => setLightbox({ items, index })}
+          />
 
           {sourceCount > 0 && (
             <section>
@@ -463,5 +454,45 @@ function FamilyList({
         ))}
       </ul>
     </div>
+  )
+}
+
+function SnapshotGrid({
+  title,
+  items,
+  onOpen,
+}: {
+  title: string
+  items: Array<SnapshotAsset>
+  onOpen: (items: Array<SnapshotAsset>, index: number) => void
+}) {
+  if (items.length === 0) return null
+  return (
+    <section>
+      <SectionHeading>{title}</SectionHeading>
+      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:gap-4">
+        {items.map((snap, i) => (
+          <li key={snap.id}>
+            <button
+              type="button"
+              onClick={() => onOpen(items, i)}
+              className="group block w-full cursor-zoom-in text-left outline-none"
+            >
+              <span className="block aspect-[4/3] overflow-hidden rounded-lg bg-well ring-1 ring-border/80 group-hover:ring-secondary/70 group-focus-visible:ring-[3px] group-focus-visible:ring-ring/60">
+                <img
+                  src={snap.src}
+                  alt={snap.alt}
+                  loading="lazy"
+                  className="size-full object-cover object-top"
+                />
+              </span>
+              <span className="mt-1.5 line-clamp-2 block text-[13px] leading-snug font-semibold">
+                {snap.title}
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
   )
 }

@@ -1,5 +1,11 @@
 import type { Person, Sex } from "./types"
 
+/** Face crop for a tree card; see `public/genealogy/portraits/`. */
+const portrait = (personId: string, snapshotId: string) => ({
+  src: `/genealogy/portraits/${personId}.jpg`,
+  snapshotId,
+})
+
 /**
  * Every person in the Dean family tree.
  *
@@ -41,6 +47,7 @@ export const PEOPLE: Array<Person> = [
     datesDisplay: "b. May 2000",
     birthYear: 2000,
     placesDisplay: "Plano, Texas",
+    portrait: portrait("jared-brian-dean", "snap-photo-jared"),
     summary:
       "The focal point of the tree. Rebecca L. Murdough's 2000 Buffalo News death notice lists Jared among her nephews, in the same notice that names his parents as Michelle (Brian) Dean.",
     sourceIds: ["src-rebecca-murdough-notice-2000"],
@@ -58,6 +65,7 @@ export const PEOPLE: Array<Person> = [
     relationToFocal: "Sister",
     datesDisplay: "Living",
     placesDisplay: "Texas",
+    portrait: portrait("rebecca-lynn-dean", "snap-photo-rebecca"),
     summary: "Jared's sister. From family knowledge.",
   },
   {
@@ -247,6 +255,7 @@ export const PEOPLE: Array<Person> = [
       "Worked in music and media before co-founding the winery.",
       "Chair of the Visit Broken Arrow Board, the city's tourism and hospitality board.",
     ],
+    portrait: portrait("brian-david-dean", "snap-photo-brian-michelle"),
     summary:
       'Named as "Michelle (Brian) Dean" in Rebecca Murdough\'s 2000 Buffalo News death notice, in the same notice as Jared. Son of David P. Dean and Linda A. Greene.',
     sourceIds: [
@@ -278,6 +287,7 @@ export const PEOPLE: Array<Person> = [
       "Worked in hospitality and restaurants in New York, Boston, Dallas and Tulsa before opening the winery with Brian.",
       "Profiled by the Tulsa World (March 2023) as one of the 17.8% of U.S. winemakers who are women. Named Waters Edge Wineries' 2022 Operator of the Year after leading the franchise nationally in glasses and bottles sold in 2021; the winery won the Broken Arrow Chamber's 2024 Mid-Size Business of the Year (16–50 employees).",
     ],
+    portrait: portrait("michelle-marie-murdough", "snap-photo-brian-michelle"),
     summary:
       "Rebecca Murdough's 2000 death notice names her as Rebecca's sister, \"Michelle (Brian) Dean\", and a daughter of Barbara and Charles K. Murdough.",
     sourceIds: [
@@ -1611,6 +1621,7 @@ export const PEOPLE: Array<Person> = [
     birthYearApprox: true,
     deathYear: 2019,
     placesDisplay: "b. New York · bur. Woodlawn Cem., Orchard Park",
+    portrait: portrait("diana-gabioud", "snap-photo-diane-gabioud"),
     summary:
       "Barbara's sister: \"Diana\", daughter, 10, in the 1950 Buffalo household. Mother of Daniel and Scott Kazmierczak by her first husband Richard Kazmierczak; later married Paul A. Gabioud. Died 16 Aug 2019 and buried at Woodlawn Cemetery, Orchard Park (Buffalo News obituary); Susan Maulucci's 2026 obituary names her as a late sister-in-law.",
     bioNotes: [
@@ -1705,6 +1716,10 @@ export const PEOPLE: Array<Person> = [
     datesDisplay: "Living",
     placesDisplay: "b. Buffalo, NY",
     occupation: "Pastor, Grace Baptist Church (Beaver Dams, NY)",
+    portrait: portrait(
+      "david-daniel-maulucci",
+      "snap-photo-david-susan-wedding"
+    ),
     summary:
       "Barbara's brother, proven by his wife Susan's 2026 obituary and his mother Jean's 2005 death notice (\"David (Susan) Maulucci\"). He officiated at Heather Murdough's wedding. Pastor of Grace Baptist Church, Beaver Dams, NY, for 28 years.",
     bioNotes: [
@@ -1734,6 +1749,10 @@ export const PEOPLE: Array<Person> = [
     birthYear: 1955,
     deathYear: 2026,
     placesDisplay: "b. Schenectady, NY",
+    portrait: portrait(
+      "susan-jean-braungart",
+      "snap-photo-david-susan-wedding"
+    ),
     summary:
       "Wife of Rev. David Daniel Maulucci (m. 12 Jul 1975). Her 2026 obituary names her sisters-in-law Barbara Murdough and Beatrice Quinn, the late Diane and Paul Gabioud, and her late niece Becky Murdough.",
     bioNotes: [
@@ -2470,9 +2489,11 @@ export const PEOPLE: Array<Person> = [
     deathYear: 1991,
     placesDisplay: "Buffalo · lived Lackawanna, NY",
     occupation: "Founder, Seneca Plating Co.",
+    portrait: portrait("daniel-rocco-maulucci", "snap-photo-daniel-rocco-car"),
     summary:
       'Head of the 1950 Buffalo household with wife Jean and daughters Beatrice, Diana and Barbara (NY Death Index #008082). Rebecca\'s 2000 notice names "Jean and late Daniel Maulucci" as her grandparents. The first of his line born in America; buried at Lakeside Memorial Park, Hamburg.',
     bioNotes: [
+      "At five, on the evening of Saturday 27 Dec 1919, he slid on a new sled under an automobile at Virginia Street and Prospect Avenue; a wheel broke his leg and he was taken to Columbus Hospital (Buffalo Courier, 28 Dec 1919: \"Child 'Coasts' Under Auto\"). The article gives his home as No. 221 Virginia Street, the same house as in the 1934 directory.",
       "1950 census: 189 Orlando [St.], rear upper; the enumerator's handwritten age is 36 (he was actually 35), and both Daniel and Jean were working.",
       '1934 Buffalo City Directory: "gdnr Paul Maulucci r221 Virginia", living with his parents and Pelosi grandparents.',
       "A NYS DEC Brownfield Cleanup Program Phase I environmental site assessment (2007) shows Daniel and Jean Maulucci as owners of 1121 Seneca Street, Buffalo, the historic address of Seneca Plating Co.",
@@ -2487,6 +2508,7 @@ export const PEOPLE: Array<Person> = [
       "src-rebecca-murdough-notice-2000",
       "src-ny-death-index",
       "src-buffalo-directory-1934",
+      "src-buffalo-courier-1919-daniel-sled",
       "src-jmaulucci-tree",
       "src-maulucci-made-blog",
       "src-nysdec-seneca-street-esa",
@@ -2509,6 +2531,7 @@ export const PEOPLE: Array<Person> = [
     birthYear: 1915,
     deathYear: 2005,
     placesDisplay: "Buffalo, NY",
+    portrait: portrait("jean-cislo", "snap-photo-daniel-jean-children"),
     summary:
       "Daniel's wife (NY Death Index #015879). Her 2005 death notice names her children, including Barbara Murdough and David (Susan) Maulucci. The Social Security applications index gives Joan Mary Cislo, aka Jean Maulucci, daughter of John Cislo and Stella Zacharycz. Her sister Florence Radominski's 2012 notice lists \"Jean (late Danny) Maulucci\".",
     bioNotes: [
@@ -2540,6 +2563,10 @@ export const PEOPLE: Array<Person> = [
     datesDisplay: "b. 1925",
     birthYear: 1925,
     placesDisplay: "b. Buffalo, NY",
+    portrait: portrait(
+      "marie-maulucci-kennedy",
+      "snap-photo-paul-bridget-daniel-marie"
+    ),
     summary:
       'Daniel\'s sister. A Kennedy family tree calls her "daughter of Paul Maulucci and Bridget Pelosi"; she married Clayton W. Kennedy Jr. in 1950. Her husband\'s 2009 obituary names their four children, Clayton "Chip" III, Mark, Paul and Cheryl (Fahey): Barbara\'s first cousins.',
     bioNotes: [
@@ -3111,6 +3138,7 @@ export const PEOPLE: Array<Person> = [
     deathYear: 1980,
     placesDisplay: "b. Italy (Accadia, by tradition) · d. Buffalo",
     occupation: "Landscape gardener",
+    portrait: portrait("paul-maulucci", "snap-photo-paul-bridget-daniel-marie"),
     summary:
       "Daniel's father. Died 12 Jan 1980, age 91, at Buffalo (NY Death Index #001906). The 1934 Buffalo City Directory lists him as a landscape gardener at 221 Virginia St. with his wife Bridget, his son Dan (\"gdnr Paul Maulucci r221 Virginia\") and his in-laws Donato and Margaret Pelosi. Two compiled trees (Jeremy Maulucci's and a Kennedy family tree) independently name him as father of Daniel and Marie.",
     bioNotes: [
@@ -3143,6 +3171,10 @@ export const PEOPLE: Array<Person> = [
     birthYear: 1894,
     deathYear: 1991,
     placesDisplay: "b. Italy (Ruvo del Monte) · d. Buffalo",
+    portrait: portrait(
+      "bridget-pelosi",
+      "snap-photo-paul-bridget-daniel-marie"
+    ),
     summary:
       "Daniel's mother. Died 11 Apr 1991, age 97, at Buffalo (NY Death Index #028874). In the 1934 Buffalo City Directory with Paul at 221 Virginia St., where her parents Donato and Margaret Pelosi also lived. Her sisters Josephine, Frances (Mombrea) and Carrie match the Pelosi family of Ruvo del Monte, Basilicata.",
     sourceIds: [

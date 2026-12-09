@@ -28,6 +28,7 @@ export {
   computeFamilyTreeLayout,
   computeTreeStats,
   estimateCardWidth,
+  portraitAllowance,
   getAncestorsOf,
   getCardLabel,
   getChildLinksOf,
