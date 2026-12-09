@@ -15,8 +15,8 @@
  * | 2   | grandparents (+ step-grandmother Kim)                       | 1939–45    |
  * | 3   | great-grandparents                                          | 1909–24    |
  * | 4   | 2× great-grandparents                                       | 1860–1910  |
- * | 5   | 3× great-grandparents                                       | 1843–65    |
- * | 6   | 4× great-grandparents                                       | 1806–29    |
+ * | 5   | 3× great-grandparents                                       | 1842–65    |
+ * | 6   | 4× great-grandparents (Patrick Dean, b. Ireland c. 1810)    | c. 1805–29 |
  * | 7   | 5× great-grandparents (A. O'Keeffe, b. c. 1786)             | c. 1786    |
  *
  * A child is always exactly one generation below each of its parents, and

@@ -723,7 +723,9 @@ function strokeFor(confidence: ConfidenceStatus): StrokeStyle {
 function unionStroke(union: Union): StrokeStyle {
   if (union.type === "step") return "dotted"
   if (union.confidence !== "proven") return strokeFor(union.confidence)
-  if (union.type === "separated" || union.type === "engaged") return "dashed"
+  // A proven separation stays solid: its slash marker shows the separation,
+  // and a dashed bar would read as "likely".
+  if (union.type === "engaged") return "dashed"
   return "solid"
 }
 
@@ -945,7 +947,16 @@ export function buildFamilyTreeLayout(
           // Push this family's couple away from whatever sits to its left;
           // with a shared parent, widen the couple itself (moves the stem
           // by half the extra gap).
-          const pair = shared ? left : left - 1
+          let pair = shared ? left : left - 1
+          // Never pry apart another marriage on the left (a second spouse
+          // beside the first): widen the gap outside it instead.
+          while (
+            !shared &&
+            pair > 0 &&
+            isPartner(rows[r][pair].person.id, rows[r][pair + 1].person.id)
+          ) {
+            pair -= 1
+          }
           if (pair >= 0 && pair < rowSeps[r].length) {
             rowSeps[r][pair] += Math.ceil(shared ? 2 * need : need)
             widened = true
