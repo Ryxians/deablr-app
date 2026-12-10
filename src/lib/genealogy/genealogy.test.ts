@@ -383,6 +383,7 @@ describe("privacy", () => {
       "834147243", // Valley News, 5 Sep 1998, p. 1
       "845825980", // News and Citizen, 10 Sep 1998, p. 1
       "535409370", // Rutland Herald, 16 Jun 1999, p. 14
+      "218609171", // Find a Grave memorial: Elizabeth (Cleary) Clarke
     ])
     const RECORD_URL =
       /https:\/\/(?:www\.findagrave\.com\/memorial\/|images\.findagrave\.com\/photos\/\d{4}\/\d{3}\/|www\.newspapers\.com\/image\/)(\d{9})(?!\d)/g
@@ -2202,7 +2203,8 @@ describe("the Dec 2026 deep dive", () => {
     )
     // Round two names Irene's father as Harry Davis (Likely), keeping the URL.
     expect(getPersonById("father-of-irene-davis")?.name).toBe("Harry Davis")
-    expect(getPersonById("father-of-irene-davis")?.status).toBe("likely")
+    // Round three proves him: the 1903 wedding and the 1923 separation.
+    expect(getPersonById("father-of-irene-davis")?.status).toBe("proven")
   })
 
   it("ships every new record image with a source and an original", () => {
@@ -2386,6 +2388,23 @@ describe("round three of the deep dive (Dec 2026)", () => {
       "likely"
     )
     expect(getPersonById("eunice-f-dickinson")?.deathYear).toBe(1955)
+  })
+
+  it("proves Harry Davis and names Kathryn's Clarke parents", () => {
+    const harry = linkTo("father-of-irene-davis", "kathryn-irene-davis")
+    expect(harry?.confidence).toBe("proven")
+    expect(getPersonById("kathryn-davis")?.maidenName).toBe("Clarke")
+    expect(ids(getParentsOf("kathryn-davis"))).toEqual([
+      "michael-clarke",
+      "elizabeth-cleary",
+    ])
+    expect(linkTo("elizabeth-cleary", "kathryn-davis")?.confidence).toBe(
+      "proven"
+    )
+    expect(linkTo("michael-clarke", "kathryn-davis")?.confidence).toBe("likely")
+    expect(UNIONS.find((u) => u.id === "u-davis-kathryn")?.dateDisplay).toBe(
+      "22 Apr 1903"
+    )
   })
 
   it("keeps the Mayo parish and the Wisconsin brother as leads", () => {

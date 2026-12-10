@@ -3230,6 +3230,191 @@ const GREENE_RECORDS_3: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Round three: Harry Davis proven; the Clarkes of Burns              */
+/* ------------------------------------------------------------------ */
+
+const DAVIS_RECORDS_3: Array<SnapshotAsset> = [
+  record("1903_Canaseraga_Times_Clarke_Davis_wedding_St_Marys.jpg", {
+    id: "snap-1903-canaseraga-times-clarke-davis-wedding",
+    title:
+      "Canaseraga Times, 24 Apr 1903: Kathryn H. Clarke marries Harry Davis",
+    caption: `"—Married, at St. Mary's church, Wednesday morning, by Rev. Frank Meyer, Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns. The best man was M. H. Fitzgerald of Hornellsville and Mae Irene Clarke acted as bride's maid." ${FULTON}`,
+    kind: "newspaper",
+    year: 1903,
+    branch: "dean",
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200417.pdf",
+    sourceIds: ["src-canaseraga-times-1903-clarke-davis-wedding"],
+    alt: "Wedding notice: Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns, married at St. Mary's church.",
+  }),
+  record("1903_NY_Marriage_Index_p169_Clarke_Kathryn_H_Canaseraga_7091.jpg", {
+    id: "snap-1903-ny-marriage-index-clarke",
+    title: "NY State Marriage Index 1903: Clarke, Kathryn H.",
+    caption: `"Clarke, Kathryn H., 22 Apr, Canaseraga, 7091." Image: Reclaim The Records, via archive.org.`,
+    kind: "marriage-index",
+    year: 1903,
+    branch: "dean",
+    personIds: ["kathryn-davis"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Marriage_Index_1903/page/n171/mode/1up",
+    sourceIds: ["src-ny-marriage-index-1903-davis-clarke"],
+    alt: "Typed marriage index row for Kathryn H. Clarke, Canaseraga, certificate 7091.",
+  }),
+  record("1903_NY_Marriage_Index_p227_Davis_Harry_Canaseraga_7091.jpg", {
+    id: "snap-1903-ny-marriage-index-davis",
+    title: "NY State Marriage Index 1903: Davis, Harry",
+    caption: `"Davis, Harry, 22 Apr, Canaseraga, 7091": the same certificate as Kathryn H. Clarke's. Image: Reclaim The Records, via archive.org.`,
+    kind: "marriage-index",
+    year: 1903,
+    branch: "dean",
+    personIds: ["father-of-irene-davis"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Marriage_Index_1903/page/n230/mode/1up",
+    sourceIds: ["src-ny-marriage-index-1903-davis-clarke"],
+    alt: "Typed marriage index row for Harry Davis, Canaseraga, certificate 7091.",
+  }),
+  record(
+    "1923_Corning_Evening_Leader_p10_Kathryn_Davis_granted_separation_from_Harry_Davis.jpg",
+    {
+      id: "snap-1923-corning-leader-davis-separation",
+      title:
+        "Corning Evening Leader, 23 May 1923: Kathryn Davis granted a separation",
+      caption: `"In supreme court in Hornell this morning, Kathryn Davis, of Hornell was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children. Davis and his wife have not been living together since 1919 when Mrs. Davis alleged, he had left her. She was awarded $12.50 a week alimony and the custody of her three children." ${FULTON}`,
+      kind: "newspaper",
+      year: 1923,
+      branch: "dean",
+      personIds: ["kathryn-davis", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale%20-%201017.pdf",
+      sourceIds: ["src-corning-leader-1923-davis-separation"],
+      alt: "Court news: Kathryn Davis of Hornell granted a separation from her husband Harry Davis, married at Canaseraga in 1903.",
+    }
+  ),
+  record(
+    "1930_Wayland_Register_p1_Mrs_Elizabeth_Clark_obituary_mother_of_Kathryn_Davis.jpg",
+    {
+      id: "snap-1930-wayland-register-elizabeth-clark",
+      title: "Wayland Register, 22 May 1930: Mrs. Elizabeth Clark",
+      caption: `"Mrs. Elizabeth Clark died at her home, 203 East Naples street, Tuesday evening, May 20th, after several months' illness. She was born in Queens county, Ireland, January 1, 1848. Immigrating to this country at the age of fourteen, she has always lived in New York state. … Mrs. Clark was the mother of twelve children, nine of whom are living. They are James Clark and Mrs. Kathryn Davis of Hornell, Elizabeth Clark and Mrs. Mary Hargrove of Rochester, Mrs. Anna Welch of Buffalo, Michael Clark of Canaseraga, Mrs. Burt Wallace and Mrs. Dorr Swick of Wayland and Francis Clark at home." ${FULTON}`,
+      kind: "newspaper",
+      year: 1930,
+      branch: "dean",
+      personIds: ["elizabeth-cleary", "kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Wayland%20NY%20Register/Wayland%20NY%20Register%201928-1931/Wayland%20NY%20Register%201928-1931%20-%200634.pdf",
+      sourceIds: ["src-wayland-register-1930-elizabeth-clark"],
+      alt: "Obituary of Mrs. Elizabeth Clark, born in Queens County, Ireland, naming her daughter Mrs. Kathryn Davis of Hornell.",
+    }
+  ),
+  record(
+    "1931_Hornell_Evening_Tribune_Times_p5_Viola_Peterson_Davis_obituary.jpg",
+    {
+      id: "snap-1931-hornell-tribune-viola-davis",
+      title: "Evening Tribune-Times, 28 Sep 1931: Mrs. Viola Peterson Davis",
+      caption: `"Mrs. Viola Peterson Davis, 76 years old, mother of Ira Davis of Fremont, died there Sunday after a long period of ill health. … Her sons, Ira of Fremont and Harry of Lansing, Mich., six grandchildren; two great grandchildren and a sister, Mrs. Del F[a]ssett of Canaseraga, survive." ${FULTON}`,
+      kind: "newspaper",
+      year: 1931,
+      branch: "dean",
+      personIds: ["viola-peterson", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201931/Hornell%20NY%20Evening%20Tribune%20Times%201931%2001343_2.pdf",
+      sourceIds: ["src-hornell-tribune-1931-viola-davis"],
+      alt: "Obituary of Mrs. Viola Peterson Davis, 76, naming her sons Ira of Fremont and Harry of Lansing, Michigan.",
+    }
+  ),
+  record("1901_Canaseraga_Times_Burns_No2_Moses_and_Harry_Davis.jpg", {
+    id: "snap-1901-canaseraga-times-moses-harry-davis",
+    title: "Canaseraga Times, 30 Aug 1901: Moses and Harry Davis at Burns",
+    caption: `Burns No. 2 column: "Harry Davis was on the sick list last week … Mr. and Mrs. Moses Davis and Harry Davis attended the Davis re-union last week at Glenwood. A good time was enjoyed by about one hundred, it being the sixth re-union." ${FULTON}`,
+    kind: "newspaper",
+    year: 1901,
+    branch: "dean",
+    personIds: ["moses-a-davis", "viola-peterson", "father-of-irene-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200073.pdf",
+    sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+    alt: "Country column items about Moses Davis and his son Harry Davis of Burns.",
+  }),
+  record("1904_Canaseraga_Times_Burns_Harry_Davis_moved_to_Hornellsville.jpg", {
+    id: "snap-1904-canaseraga-times-harry-davis-moved",
+    title: "Canaseraga Times, 27 May 1904: the Davises move to Hornellsville",
+    caption: `Burns column: "Mr. and Mrs. Harry Davis have moved to Hornellsville." ${FULTON}`,
+    kind: "newspaper",
+    year: 1904,
+    branch: "dean",
+    personIds: ["father-of-irene-davis", "kathryn-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201903-1905/Canaseraga%20NY%20Times%201903-1905%20-%200234.pdf",
+    sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+    alt: "One-line item: Mr. and Mrs. Harry Davis have moved to Hornellsville.",
+  }),
+  record(
+    "1907-09_Canaseraga_Times_Burns_Mr_and_Mrs_Harry_Davis_visiting_her_sister_Mrs_B_E_Wallace.jpg",
+    {
+      id: "snap-1908-canaseraga-times-davis-wallace",
+      title:
+        "Canaseraga Times, about 1907–09: visiting her sister, Mrs. B. E. Wallace",
+      caption: `Burns column: "Mr. and Mrs. Harry Davis of Hornell are visiting her sister, Mrs. B. E. Wallace." ${FULTON}`,
+      kind: "newspaper",
+      year: 1908,
+      branch: "dean",
+      personIds: ["father-of-irene-davis", "kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201907-1909/Canaseraga%20NY%20Times%201907-1909%20sp%20-%200803.pdf",
+      sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+      alt: "Country column item: Mr. and Mrs. Harry Davis of Hornell visiting her sister.",
+    }
+  ),
+  record("1899_Canaseraga_Times_Mrs_Michael_Clark_of_Burns_house_fire.jpg", {
+    id: "snap-1899-canaseraga-times-mrs-michael-clark-fire",
+    title: "Canaseraga Times, 17 Nov 1899: Mrs. Michael Clark's house burns",
+    caption: `"Sunday evening about six o'clock the residence of Mrs. Michael Clark, of Burns, was entirely destroyed by fire, together with nearly all its contents." Likely Kathryn's widowed mother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1899,
+    branch: "dean",
+    personIds: ["elizabeth-cleary", "michael-clarke"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201899-1901/Canaseraga%20NY%20Times%201899-1901%20-%200117.pdf",
+    sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+    alt: "Local item reporting that the residence of Mrs. Michael Clark of Burns burned.",
+  }),
+  record(
+    "1907_Steuben_Farmers_Advocate_Howard_Mrs_Moses_Davis_formerly_Viola_Peterson_of_this_place.jpg",
+    {
+      id: "snap-1907-steuben-advocate-viola-peterson-howard",
+      title:
+        "Steuben Farmers' Advocate, 25 Sep 1907: formerly Miss Viola Peterson",
+      caption: `Howard column: "Mr. and Mrs. Moses Davis, of Hornell, was shaking hands with quite a few of his old friends here Saturday. Mrs. Davis was formerly Miss Viola Peterson, of this place but she has not been here for a number of years." ${FULTON}`,
+      kind: "newspaper",
+      year: 1907,
+      branch: "dean",
+      personIds: ["viola-peterson", "moses-a-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Farmers%20Advocate%201907-1909/Bath%20NY%20Farmers%20Advocate%201907-1909%20-%200171.pdf",
+      sourceIds: ["src-steuben-advocate-1907-viola-peterson"],
+      alt: "Howard correspondence: Mrs. Moses Davis was formerly Miss Viola Peterson of this place.",
+    }
+  ),
+  record(
+    "1975_Genesee_Country_Express_p4_Mrs_Dorr_May_Swick_obituary_sister_Kathryn_Davis.jpg",
+    {
+      id: "snap-1975-genesee-express-swick-obituary",
+      title: "Genesee Country Express, 31 Jul 1975: Mrs. Dorr W. Swick",
+      caption: `"Mrs. Dorr (May) Swick, formerly of 7 Water St., in Wayland, died Friday (July 25, 1975) … She was 89. … a sister, Mrs. Kathryn Davis of Hornell". Kathryn's sister and 1903 bridesmaid. ${FULTON}`,
+      kind: "newspaper",
+      year: 1975,
+      branch: "dean",
+      personIds: ["kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Dansville%20NY%20Genesee%20County%20Express/Dansville%20NY%20Genesee%20County%20Express%201975/Dansville%20NY%20Genesee%20County%20Express%201975%20-%200509.pdf",
+      sourceIds: ["src-swick-obituary-1975"],
+      alt: "Obituary of Mrs. Dorr (May) Swick naming her sister Mrs. Kathryn Davis of Hornell.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -3814,6 +3999,7 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...DEAN_RECORDS_3,
   ...MURDOUGH_RECORDS_3,
   ...GREENE_RECORDS_3,
+  ...DAVIS_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -8425,6 +8611,150 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     detail:
       "A transcription; the image was not read. Willing was set off from Scio in 1851. Sabine and Adelia Dickinson are probably Isaac's parents: in 1865 Adelia, a widow of 49, lived in Willing with his younger brothers.",
     personIds: ["samuel-green", "ruth-eudy", "isaac-dickinson"],
+    isNew: true,
+  },
+  {
+    id: "src-canaseraga-times-1903-clarke-davis-wedding",
+    title: "Canaseraga Times, 24 Apr 1903: the Clarke–Davis wedding",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200417.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      "\"—Married, at St. Mary's church, Wednesday morning, by Rev. Frank Meyer, Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns. The best man was M. H. Fitzgerald of Hornellsville and Mae Irene Clarke acted as bride's maid.\"",
+    detail:
+      "Wednesday 22 Apr 1903, St. Mary's Catholic church, Canaseraga. Mae Irene Clarke, the bridesmaid, was Kathryn's sister (Mrs. Dorr Swick); Kathryn's daughter Irene was evidently named for her.",
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1903-davis-clarke",
+    title:
+      "New York State Marriage Index 1903, pp. 169 and 227: Kathryn H. Clarke and Harry Davis",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1903/page/n171/mode/1up",
+    branch: "dean",
+    recordType: "marriage-index",
+    usedFor:
+      '"Clarke | Kathryn H. | 22 Apr | Canaseraga | 7091" and "Davis | Harry | 22 Apr | Canaseraga | 7091".',
+    detail:
+      "The same date, place and certificate number. Certificate 7091 of 1903 would name both sets of parents. Davis page: https://archive.org/details/New_York_State_Marriage_Index_1903/page/n230/mode/1up",
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-corning-leader-1923-davis-separation",
+    title:
+      "Corning Evening Leader, 23 May 1923, p. 10: Kathryn Davis granted a separation",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale%20-%201017.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"In supreme court in Hornell this morning, Kathryn Davis, of Hornell was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children. Davis and his wife have not been living together since 1919 when Mrs. Davis alleged, he had left her. She was awarded $12.50 a week alimony and the custody of her three children."',
+    detail:
+      'The judgment in the suit begun in October 1922. It ties Kathryn Davis of Hornell, her husband Harry Davis and the 1903 Canaseraga marriage together, and explains why Kathryn was "married" with no husband at home in 1930.',
+    personIds: [
+      "kathryn-davis",
+      "father-of-irene-davis",
+      "kathryn-irene-davis",
+      "leo-a-davis",
+      "merlin-j-davis",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-wayland-register-1930-elizabeth-clark",
+    title: 'Wayland Register, 22 May 1930, p. 1: "Mrs. Elizabeth Clark"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Wayland%20NY%20Register/Wayland%20NY%20Register%201928-1931/Wayland%20NY%20Register%201928-1931%20-%200634.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Elizabeth Clark died at her home, 203 East Naples street, Tuesday evening, May 20th, after several months\' illness. She was born in Queens county, Ireland, January 1, 1848. Immigrating to this country at the age of fourteen, she has always lived in New York state. … Mrs. Clark was the mother of twelve children, nine of whom are living. They are James Clark and Mrs. Kathryn Davis of Hornell, Elizabeth Clark and Mrs. Mary Hargrove of Rochester, Mrs. Anna Welch of Buffalo, Michael Clark of Canaseraga, Mrs. Burt Wallace and Mrs. Dorr Swick of Wayland and Francis Clark at home."',
+    detail:
+      "She died on 20 May 1930 at 203 East Naples St., Wayland, and was buried at St. Ann's Cemetery, Hornell. Queens County is today's County Laois.",
+    personIds: ["kathryn-davis", "elizabeth-cleary"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1931-viola-davis",
+    title:
+      'Evening Tribune-Times, Hornell, 28 Sep 1931, p. 5: "Mrs. Viola Davis, 76, Is Claimed by Death"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201931/Hornell%20NY%20Evening%20Tribune%20Times%201931%2001343_2.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Viola Peterson Davis, 76 years old, mother of Ira Davis of Fremont, died there Sunday after a long period of ill health. … Her sons, Ira of Fremont and Harry of Lansing, Mich., six grandchildren; two great grandchildren and a sister, Mrs. Del F[a]ssett of Canaseraga, survive."',
+    detail:
+      "She died on Sunday 27 Sep 1931 at her son Ira's home at Fremont and was buried at Stephens Mills. Harry was living at Lansing, Michigan.",
+    personIds: ["viola-peterson", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-canaseraga-times-davis-clark-burns",
+    title: "Canaseraga Times, 1899–1909: the Clarks and Davises of Burns",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200073.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '30 Aug 1901: "Mr. and Mrs. Moses Davis and Harry Davis attended the Davis re-union last week at Glenwood." 27 May 1904: "Mr. and Mrs. Harry Davis have moved to Hornellsville." About 1907–09: "Mr. and Mrs. Harry Davis of Hornell are visiting her sister, Mrs. B. E. Wallace." 17 Nov 1899: "the residence of Mrs. Michael Clark, of Burns, was entirely destroyed by fire".',
+    detail:
+      "Moses Davis and his son Harry lived in the town of Burns (Allegany Co.) in 1901, as did the widowed Mrs. Michael Clark. Files: 1904 https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201903-1905/Canaseraga%20NY%20Times%201903-1905%20-%200234.pdf; 1907–09 https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201907-1909/Canaseraga%20NY%20Times%201907-1909%20sp%20-%200803.pdf; 1899 https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201899-1901/Canaseraga%20NY%20Times%201899-1901%20-%200117.pdf",
+    personIds: [
+      "moses-a-davis",
+      "father-of-irene-davis",
+      "kathryn-davis",
+      "elizabeth-cleary",
+      "michael-clarke",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-steuben-advocate-1907-viola-peterson",
+    title:
+      'Steuben Farmers\' Advocate, 25 Sep 1907, Howard column: "formerly Miss Viola Peterson, of this place"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Farmers%20Advocate%201907-1909/Bath%20NY%20Farmers%20Advocate%201907-1909%20-%200171.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Mr. and Mrs. Moses Davis, of Hornell, was shaking hands with quite a few of his old friends here Saturday. Mrs. Davis was formerly Miss Viola Peterson, of this place but she has not been here for a number of years."',
+    detail:
+      "Viola grew up in the town of Howard, Steuben Co., where her parents should be found in the 1855–75 censuses.",
+    personIds: ["viola-peterson", "moses-a-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-swick-obituary-1975",
+    title:
+      'Genesee Country Express, Dansville, 31 Jul 1975, p. 4: "Mrs. Dorr W. Swick"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Dansville%20NY%20Genesee%20County%20Express/Dansville%20NY%20Genesee%20County%20Express%201975/Dansville%20NY%20Genesee%20County%20Express%201975%20-%200509.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Dorr (May) Swick, formerly of 7 Water St., in Wayland, died Friday (July 25, 1975) … She was 89. … a sister, Mrs. Kathryn Davis of Hornell".',
+    detail:
+      "Kathryn's sister Mae Irene, her 1903 bridesmaid. Kathryn was alive in July 1975.",
+    personIds: ["kathryn-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-findagrave-clarke-st-anns",
+    title:
+      "Find a Grave: Michael and Elizabeth (Cleary) Clarke, St. Ann's Cemetery, Hornell",
+    domain: "findagrave.com",
+    url: "https://www.findagrave.com/memorial/218609171/elizabeth-clarke",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      'Headstone: "CLARKE / MICHAEL / 1840 – 1894 / ELIZABETH / CLEARY / 1848 – 1930".',
+    detail:
+      "A modern marker; it does not say husband or wife. The State death index has a Michael Clark who died at Burns on 6 Nov 1894 (cert. 44604). The contributor's photograph is not reproduced.",
+    personIds: ["michael-clarke", "elizabeth-cleary"],
     isNew: true,
   },
 ]

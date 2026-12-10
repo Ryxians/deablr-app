@@ -691,23 +691,25 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
   },
   {
     id: "q-davis-line",
-    title: "Trace Kathryn Davis and her husband",
+    title: "Trace the Davis and Clarke families further back",
     priority: 3,
     branch: "dean",
-    status: "open",
-    goal: "Prove Harry Davis as Irene's father (Likely: son of Moses A. Davis; Kathryn sued \"Harry Davis\" for separation in 1922) and find Kathryn's maiden name.",
+    status: "in-progress",
+    goal: "Harry Davis is proven as Irene's father and Kathryn's maiden name is Clarke. Next: Harry's death (after 1931, probably Michigan), Moses Davis's and Viola Peterson's parents, and Michael Clarke and Elizabeth Cleary of Burns, from Queens County (Laois), Ireland.",
     steps: [
       'Done (likely): the 1910 NY State Birth Index has "Davis, Katherine I", 16 Jul 1910, Hornell, cert. 38271. Her birth certificate names both parents (see that quest).',
       "Done (Dec 2026): the 1930 census finds Kathryn, 45, married, at 57 Washington St., Hornell, with Irene, 19, and her son Leo A. Davis next door; no husband is at home, and his name is not given.",
       'Done (Dec 2026, round two): "Kathryn Davis is suing Harry Davis for a separation" (Canisteo Times, 25 Oct 1922); Moses A. Davis\'s 1922 obituary names his sons Ira and Harry ("Harry of Hornell"); and "Merlin, Leo and Irene Davis of Hornell" visited "their grandparents, Mr. and Mrs. Moses Davis" in 1918. Harry is Likely.',
-      "Ask the Steuben County Clerk (Bath) for the 1922 separation file, Kathryn Davis v. Harry Davis (Supreme Court, Corning equity term, October 1922): the complaint names the marriage, the children and Kathryn's maiden name.",
-      "Read the 1901–05 NY marriage index page images for Harry Davis's marriage to Kathryn, about 1902–03 (Steuben or Allegany County).",
+      'Done (Dec 2026, round three): "Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns" married at St. Mary\'s, Canaseraga, on 22 Apr 1903 (NY cert. 7091); on 23 May 1923 Kathryn "was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children". Her mother Elizabeth Clark\'s 1930 obituary names "Mrs. Kathryn Davis of Hornell".',
+      "Order marriage certificate 7091 (1903): it names both sets of parents and would prove Michael Clarke as Kathryn's father. Then the 1892 NY state census and 1900 census of Burns for the Clarke family.",
+      "Harry Davis was at Lansing, Michigan, in 1931: Lansing city directories and Michigan death indexes 1931–50.",
+      "Viola Peterson's parents: the Peterson households of Howard, Steuben Co., in the 1855, 1865 and 1875 NY state censuses.",
       "Leo A. Davis married about 1926: find his certificate number in the 1926 NY Marriage Index (archive.org) and order the certificate, which names his parents.",
       "Obituaries of Merlin J. Davis (d. 1985) and Leo A. Davis (d. 1986), both buried at St. Mary's, Fremont: order copies through the Steuben County Historian's obituary index.",
       "St. Ann's, Hornell (now Our Lady of the Valley Parish), married George and Irene on 17 Apr 1937: its register should name her parents.",
       "Steuben County deeds (Bath): Travis to Katherine Davis, 57 Washington St., August 1928. A married woman's deed often states her marital status or is joined by her husband.",
       "1910 and 1920 censuses of Hornell (archive.org reels for 1920: 14thcensusofpopu1266unit and 1267unit): Kathryn with Leo, Merlin and Irene, perhaps with her husband still at home.",
-      "Kathryn Davis's death record after 1950 (NY Death Index) and burial. The Steuben County Historian index has no match at Hornell or Fremont.",
+      "Kathryn Davis probably died on 30 Sep 1979 in Chemung County (state file 067759, Hornell resident): find her obituary in the Hornell Evening Tribune of early October 1979, and her burial.",
     ],
     links: [
       {
@@ -2571,6 +2573,36 @@ export const RESEARCH_LOG: Array<ResearchLogEntry> = [
     text: "Kilmoremoy (Ballina town) Catholic marriages, Feb 1834 – Aug 1836, read page by page on registers.nli.ie: no Patrick Dean and Bridget O'Malley. The register has a gap from Aug 1836 to June 1840.",
     personIds: ["patrick-dean", "bridget-omalley"],
   },
+  {
+    id: "log-r3-harry-davis-proven",
+    branch: "dean",
+    kind: "found",
+    date: ROUND_THREE,
+    text: 'Harry Davis is proven as Irene\'s father: "Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns" married at St. Mary\'s, Canaseraga, on 22 Apr 1903 (NY cert. 7091), and on 23 May 1923 Kathryn "was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children." With the 1918 visit of Merlin, Leo and Irene to "their grandparents, Mr. and Mrs. Moses Davis", Moses and Viola are proven too.',
+    personIds: [
+      "father-of-irene-davis",
+      "kathryn-davis",
+      "moses-a-davis",
+      "viola-peterson",
+    ],
+    sourceIds: [
+      "src-canaseraga-times-1903-clarke-davis-wedding",
+      "src-corning-leader-1923-davis-separation",
+    ],
+  },
+  {
+    id: "log-r3-clarke-family",
+    branch: "dean",
+    kind: "found",
+    date: ROUND_THREE,
+    text: 'Kathryn\'s mother: Elizabeth Clark of Wayland, "born in Queens county, Ireland, January 1, 1848", whose 1930 obituary names "Mrs. Kathryn Davis of Hornell". Her headstone at St. Ann\'s, Hornell, reads "MICHAEL 1840–1894 / ELIZABETH CLEARY 1848–1930", so Michael Clarke of Burns (d. 6 Nov 1894) is added as Kathryn\'s Likely father. Kathryn was alive in 1975 and probably died in 1979.',
+    personIds: ["kathryn-davis", "elizabeth-cleary", "michael-clarke"],
+    sourceIds: [
+      "src-wayland-register-1930-elizabeth-clark",
+      "src-findagrave-clarke-st-anns",
+      "src-swick-obituary-1975",
+    ],
+  },
   /* Deep dive: George, Irene and the Davis family */
   {
     id: "log-dive-davis-dean-wedding",
@@ -3718,9 +3750,9 @@ export const EDITORIAL_CALLOUTS: Array<EditorialCallout> = [
   },
   {
     id: "callout-harry-davis",
-    tone: "note",
-    title: "Irene's father: probably Harry Davis",
-    body: 'In October 1922 "Kathryn Davis is suing Harry Davis for a separation". Moses A. Davis of Stephens Mills, who had only two sons, Ira and Harry, was visited in 1918 by "Merlin, Leo and Irene Davis of Hornell … their grandparents, Mr. and Mrs. Moses Davis". Harry, Moses and Viola (Peterson) Davis are added as Likely. The 1922 court file or Irene\'s birth certificate would prove it.',
+    tone: "breakthrough",
+    title: "Irene's father: Harry Davis, and her mother's family",
+    body: '"Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns" married at St. Mary\'s, Canaseraga, on 22 Apr 1903, and in May 1923 Kathryn "was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children." Harry was the son of Moses A. Davis and Viola Peterson. Kathryn\'s mother, Elizabeth (Cleary) Clark, was born in Queens County, Ireland, in 1848.',
     branch: "dean",
     personIds: [
       "father-of-irene-davis",
