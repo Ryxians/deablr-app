@@ -547,14 +547,15 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
   },
   {
     id: "q-kemp-parents",
-    title: "Prove Lois M. Kemp's mother and trace the Hambletons",
+    title: "Trace Charles W. Kemp and the Hambletons further back",
     priority: 2,
     branch: "murdough-kemp",
     status: "in-progress",
-    goal: "Charles W. Kemp of Orchard Park (d. 29 May 1937) is proven as her father. Prove Alice M. (Hambleton) Kemp as her mother and Pember Hambleton and his Atterbury wife as Alice's parents.",
+    goal: "Lois's parents, Charles W. Kemp and Alice M. Hambleton, and Alice's parents, Pember E. Hambleton and Minerva Atterbury, are proven. Next: Charles's parents (born in Buffalo about 1872), the Kemp–Hambleton marriage, and the Hambletons and Atterburys of Websters Corners and Orchard Park.",
     steps: [
       'Done (Dec 2026, round two): Charles W. Kemp\'s death notice (Courier-Express, 30 May 1937) names "Alice M. Hambleton" as his wife and "Lois M." among his children; Olive Kemp Broughton\'s 1964 notice calls Olive "sister of Robert H. Kemp and Mrs. Robert (Lois) Murdough"; and Jennie Atterbury Boy\'s 1940 notice names "Mrs. Charles W. Kemp" as her niece and "the late Mrs. Pember Hambleton" as her sister.',
-      "Read the death index pages for Pember E. Hambleton (Orchard Park, 23 Apr 1935, cert. 24935) and Minerva Hambleton (Orchard Park, 24 Jan 1928, cert. 4378), then their obituaries in the Erie County Independent, which may name Alice.",
+      'Done (Dec 2026, round three): Pember E. Hambleton\'s 1935 notice names "the late Minerva Atterbury Hambleton" and "Mrs. Alice Kemp"; Minerva\'s 1928 notice names "Mrs. Charles W. Kemp"; and in 1925 "Mrs. Charles Kemp and daughter Lois and Olive" dined with the Pember Hambletons. Alice and her parents are proven.',
+      "Charles W. Kemp, born in Buffalo about 1872: find him with his parents in the 1875 NY state census and the 1880 census of Buffalo, and his marriage to Alice M. Hambleton (about 1900–05) in the NY marriage index.",
       "Order the 1909 birth certificate of the unnamed Kemp girl born at Orchard Park on 12 Aug 1909 (NY cert. 36291), probably Lois: it names both parents.",
       "Open the Brockport Republic-Democrat of 30 Nov 1939, p. 1 (wedding) and 2 Jun 1938 (Kemp notice) on NYS Historic Newspapers.",
       "Order Charles W. Kemp's 1937 death certificate (NY cert. 30511) for his wife's name and his age.",
@@ -910,10 +911,11 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     title: "Find Teresa McCormick's parents at Greenwood",
     priority: 3,
     branch: "dean",
-    status: "open",
+    status: "in-progress",
     goal: "Teresa was born at Greenwood, Steuben Co., on 23 Apr 1845, to Irish-born parents. Name them, and test whether Stanislaus T. McCormick (1853–1926) was her brother and how Rev. Charles Maxwell of Attica was her nephew.",
     steps: [
-      "Find the McCormick household with Teresa (born 1845) in the 1850 and 1860 censuses of Greenwood or West Union, Steuben Co. (archive.org reels for Steuben: 1850 M432 reels 598–600; 1860 M653 reels 862–863).",
+      'Done (Dec 2026, round three): the Andover News of 6 Sep 1893 calls Supervisor T. A. McCormick of West Union "a brother of Mrs. Michael Dean", and the 1850 Greenwood census has "Tereza", 8, and Theodore, 3, in Patrick and Harriet McCormick\'s household (Likely her parents).',
+      "Find the family in the 1855 NY state census of Greenwood (relationship column) and the 1860 census, to test Teresa's age and the parents.",
       "Order Teresa's death certificate (1900, State cert. 52229): it should name her parents.",
       "Test the Patrick McCormick who died at West Union on 12 Jul 1893 (death index cert. 29421): look for his obituary in the Andover News and Greenwood Times for July 1893 on Old Fulton NY Post Cards.",
       'Find the obituary of Rev. Charles (A.?) Maxwell, priest of the Buffalo diocese, "the late Rt. Rev. Charles Maxwell" by 1949. His mother would be Teresa\'s sister.',
@@ -928,8 +930,10 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
         url: "https://archive.org/details/populationschedu862unit",
       },
     ],
-    personIds: ["teresa-m-mccormick"],
+    personIds: ["teresa-m-mccormick", "patrick-mccormick", "harriet-mccormick"],
     sourceIds: [
+      "src-andover-news-1893-ta-mccormick",
+      "src-1850-census-greenwood-mccormick",
       "src-andover-news-1900-teresa-dean",
       "src-andover-news-1926-st-mccormick",
       "src-ny-death-index",
@@ -985,7 +989,8 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
       "Identify \"Ballana\": Ballina town (Kilmoremoy parish) is the first guess, but check Mayo townlands named Ballina, Ballinamore and Bellanaboy, and the civil parishes around them, in Griffith's Valuation (askaboutireland.ie) for Dean, Deane and O'Malley households.",
       "Search the Catholic registers of the matching Mayo parishes on registers.nli.ie for Dean or Deane baptisms of about 1805–1822; most Mayo registers start after 1820, so Anthony (1822) is likelier to be found than Patrick.",
       "Order Anthony's 1901 death certificate (no. 4047) with Patrick's (no. 6833): matching parents' names would prove the brotherhood twice over and name the next generation.",
-      "Find the Wisconsin brother (Dean or Deane, born Ireland, alive 1901): his obituary may name the parish.",
+      'Find the Wisconsin brother: the best candidate (Dec 2026, round three) is Michael Dean of Loreta, Sauk Co., "BORN IN CO. MAYO", died 23 Jul 1905, aged 78. Read his obituary in the Sauk County papers (late July 1905) and his Wisconsin death record for a parish or a link to Andover.',
+      "Kilcommon parish, Erris, is the best Mayo lead for \"Ballana\" (Deanes and O'Mealys beside Ballina townland in Griffith's Valuation). Read the Tithe Applotment Book for Kilcommon (about 1833) and the Kilcommon Erris and Kiltane Catholic registers on registers.nli.ie for Dean and O'Malley entries; the registers start too late for Patrick's and Anthony's baptisms but may show the family.",
       'First, recover the county in Bridget\'s 1897 obituary (see that quest): it says "She was born in County", and the name is lost only to film damage.',
       "Order Patrick's 1890 death certificate (State cert. 6833, indexed under \"Dan\") and Michael's 1913 certificate (no. 31463) for Patrick's parents and birthplace.",
       "Ask the Allegany County Clerk (Belmont) for Patrick Dean's naturalization papers; he was a naturalized voter by 1865. Papers before 1906 seldom give a county, but may give his arrival.",
@@ -1066,10 +1071,11 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     steps: [
       "Done (Dec 2026): Roy B. Murdough died at Buffalo on 19 Nov 1945, aged 65 (State death index, cert. 62261). His son Robert was born in Pennsylvania about 1910–11 (1950 census). The orphan-school reports give a Roy B. Murdough of Tioga County, born 29 Mar 1880.",
       'Done (Dec 2026, round two): his death notice (Buffalo Evening News, 20 Nov 1945) reads "husband of Ruth Wesley … brother of Edith B. and Chester C. of California", proving the Pennsylvania link. Ruth\'s 1954 notice names her parents, "Belle Wesley Peffer and the late Libern Wesley".',
-      "Find Libern Wesley and Belle in the 1900 and 1910 censuses (Ruth was born about 1894), probably in Pennsylvania or Monroe Co., NY, and Belle's Peffer marriage.",
+      'Done (Dec 2026, round three): Roy and Ruth married at Niagara Falls on 6 Dec 1909 ("Mr. Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of No. 101 Ferry avenue"; NY cert. 19222).',
+      "Order marriage certificate 19222 (1909), which names Ruth's parents; and find Libern and Belle Wesley at 101 Ferry Ave., Niagara Falls, in the 1910 census and Niagara Falls directories, then Belle's Peffer marriage.",
       "Read the Wellsboro Agitator of 22 Apr 1879 and photograph Adelaide's stone at Prospect Cemetery, Mansfield, to prove Addie L. Smith was born Holden.",
       "Order his 1945 death certificate (no. 62261) and find his WWI draft card (September 1918, Buffalo), which gives his birth date.",
-      "Look for Roy and Ruth's marriage, about 1905–10, in Bradford or Tioga Co., Pa., and the family in the 1910 census there.",
+      "Find Roy and Ruth in the 1910 census at Galeton, Potter Co., Pa.",
       "Read the orphan schools' later lists of discharged pupils (1896–1905 reports) for where Roy went after he turned 16.",
     ],
     links: [
@@ -2034,6 +2040,7 @@ const LESTER_REPORT = "2026-12-09"
 const DEAN_REPORT = "2026-12-09"
 /** The Dec 2026 deep dive: Old Fulton NY Post Cards, State indexes, Antenati. */
 const DEEP_DIVE = "2026-12-09"
+const ROUND_THREE = "2026-12-10"
 
 export const RESEARCH_LOG: Array<ResearchLogEntry> = [
   /* Deep dive: the Andover Deans and the Shines of Wellsville */
@@ -2460,6 +2467,68 @@ export const RESEARCH_LOG: Array<ResearchLogEntry> = [
     sourceIds: [
       "src-beers-atlas-1873-west-union",
       "src-clayton-1879-west-union",
+    ],
+  },
+  /* Round three (Claude delegates, Dec 2026) */
+  {
+    id: "log-r3-ta-mccormick",
+    branch: "dean",
+    kind: "found",
+    date: ROUND_THREE,
+    text: 'Teresa (McCormick) Dean\'s brother: "Supervisor T. A. McCormick of West Union, was struck by Erie train 18 … Mr. McCormick was a brother of Mrs. Michael Dean" (Andover News, 6 Sep 1893). The 1850 Greenwood census has "Tereza", 8, and Theodore, 3, in Patrick and Harriet McCormick\'s household, so they are added as her Likely parents. Four of her children attended her brother James\'s funeral in 1919.',
+    personIds: [
+      "teresa-m-mccormick",
+      "patrick-mccormick",
+      "harriet-mccormick",
+      "frank-b-dean",
+    ],
+    sourceIds: [
+      "src-andover-news-1893-ta-mccormick",
+      "src-1850-census-greenwood-mccormick",
+      "src-hornell-tribune-1919-james-mccormick",
+    ],
+  },
+  {
+    id: "log-r3-kilcommon-lead",
+    branch: "dean",
+    kind: "lead",
+    date: ROUND_THREE,
+    text: "\"Ballana\" is not a Mayo spelling. Griffith's Valuation puts 96 of Mayo's 176 Dean and Deane occupiers in Kilcommon parish, Erris, with Deanes and O'Mealys (O'Malleys) side by side next to Ballina townland, and none in Ballina town's parish. A Mayo-born Michael Dean (1827–1905) of Loreta, Wisconsin, father of a Bartholomew Edward, is the best candidate for the third brother. Both are leads.",
+    personIds: ["patrick-dean", "bridget-omalley"],
+    sourceIds: [
+      "src-griffiths-kilcommon-1855",
+      "src-findagrave-michael-dean-loreta",
+    ],
+  },
+  {
+    id: "log-r3-hambletons-proven",
+    branch: "murdough-kemp",
+    kind: "found",
+    date: ROUND_THREE,
+    text: 'Lois\'s mother and grandparents are proven: "Mrs. Charles Kemp and daughter Lois and Olive" dined with Mr. and Mrs. Pember Hambleton in June 1925; Pember E. Hambleton\'s 1935 notice names "the late Minerva Atterbury Hambleton" and "Mrs. Alice Kemp"; and Minerva\'s 1928 notice names "Mrs. Charles W. Kemp". Alice died in 1940 at Lois\'s home, 317 Abbott Rd.',
+    personIds: [
+      "mother-of-lois-kemp",
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+      "lois-m-kemp",
+    ],
+    sourceIds: [
+      "src-erie-county-independent-1925-kemp",
+      "src-pember-hambleton-1935",
+      "src-minerva-hambleton-1928",
+      "src-alice-kemp-deaths-list-1940",
+    ],
+  },
+  {
+    id: "log-r3-murdough-wesley-1909",
+    branch: "murdough-kemp",
+    kind: "found",
+    date: ROUND_THREE,
+    text: "Roy Murdough of Galeton, Pa., and Ruth Wesley of 101 Ferry Ave., Niagara Falls, married at Niagara Falls on 6 Dec 1909 (licence in the Niagara Falls Gazette; NY marriage cert. 19222). Charles W. Kemp was born in Buffalo about 1872 and sold wallpaper for the Bailey Wallpaper Co. of Cleveland for 30 years.",
+    personIds: ["roy-b-murdough-sr", "ruth-murdough", "father-of-lois-kemp"],
+    sourceIds: [
+      "src-murdough-wesley-marriage-1909",
+      "src-charles-w-kemp-obituary-1937",
     ],
   },
   /* Deep dive: George, Irene and the Davis family */

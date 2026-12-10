@@ -2850,6 +2850,260 @@ const KIEFF_RECORDS_2: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Round three: the McCormicks of Greenwood, and Mayo                 */
+/* ------------------------------------------------------------------ */
+
+const DEAN_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1893_Andover_News_p1_TA_McCormick_killed_brother_of_Mrs_Michael_Dean.jpg",
+    {
+      id: "snap-1893-andover-news-ta-mccormick",
+      title: "Andover News, 6 Sep 1893: T. A. McCormick killed by the cars",
+      caption: `"Killed by the Cars. Supervisor T. A. McCormick of West Union, was struck by Erie train 18, at 8:30 o'clock Wednesday morning, near Hodgman's Mill, and instantly killed. … He was postmaster at Rexville, and was well known and highly respected throughout this section. Mr. McCormick was a brother of Mrs. Michael Dean, and a brother-in-law of Mrs. C. McCormick, both of Andover." Teresa (McCormick) Dean's brother. ${FULTON}`,
+      kind: "newspaper",
+      year: 1893,
+      branch: "dean",
+      personIds: ["teresa-m-mccormick"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201893/Andover%20NY%20News%201893%202278.pdf",
+      sourceIds: ["src-andover-news-1893-ta-mccormick"],
+      alt: "Front-page report that Supervisor T. A. McCormick of West Union, a brother of Mrs. Michael Dean, was killed by an Erie train.",
+    }
+  ),
+  record(
+    "1850_census_Greenwood_Steuben_p312_Patrick_McCormick_household_Tereza.jpg",
+    {
+      id: "snap-1850-census-greenwood-mccormick",
+      title: "1850 census, Greenwood: Patrick McCormick's household",
+      caption: `Greenwood, Steuben Co., p. 312, 17 Oct 1850: "Patrick McComick", farmer, born Ireland, with Harriet, John, Mary, Ann, Margaret, James, Monina, "Tereza", 8, Harriet and Theodore, 3. Likely Teresa with her parents and her brother Theodore. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1850,
+      branch: "dean",
+      personIds: [
+        "teresa-m-mccormick",
+        "patrick-mccormick",
+        "harriet-mccormick",
+      ],
+      originalUrl:
+        "https://archive.org/details/populationschedu0599unix/page/n154/mode/1up",
+      sourceIds: ["src-1850-census-greenwood-mccormick"],
+      alt: "Handwritten 1850 census rows for Patrick McCormick's household at Greenwood, including Tereza and Theodore.",
+    }
+  ),
+  record(
+    "1919_Hornell_Evening_Tribune_Times_p6_James_McCormick_funeral_Mack_James_Frank_Dean.jpg",
+    {
+      id: "snap-1919-hornell-tribune-james-mccormick",
+      title: "Evening Tribune-Times, 26 Nov 1919: James McCormick's funeral",
+      caption: `"Solemn requiem high mass was celebrated at Saint Marys church in Rexville on Saturday in honor of James McCormick … who died at his home in Greenwood on November 20th. Mr. McCormick was 78 years old. He was born in the town of Greenwood and had always lived there. … Among those from out of town who attended the funeral were: … Max, James and Frank Dean of Andover … and Mrs. Hattie Broderick … of Hornell." Teresa's brother; Frank Dean, his brothers and their sister Hattie were his nephews and niece. ${FULTON}`,
+      kind: "newspaper",
+      year: 1919,
+      branch: "dean",
+      personIds: ["teresa-m-mccormick", "frank-b-dean"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201919/Hornell%20NY%20Evening%20Tribune%20Times%201919%2001298_1.pdf",
+      sourceIds: ["src-hornell-tribune-1919-james-mccormick"],
+      alt: "Obituary and funeral report for James McCormick of Greenwood, listing Max, James and Frank Dean of Andover among the mourners.",
+    }
+  ),
+  record(
+    "1855_Griffiths_Valuation_Kilcommon_Erris_p24_Tristia_Deane_OMealy_and_Ballina.jpg",
+    {
+      id: "snap-1855-griffiths-kilcommon-deane-omealy",
+      title: "Griffith's Valuation, Kilcommon (Erris), Mayo, 1855",
+      caption: `Parish of Kilcommon, barony of Erris, printed 1855, p. 24: Deanes (Patrick, Michael, James, John) and O'Mealys (Michael, Anthony, Edmond) farming side by side in Tristia, next to Ballina townland. A lead for "Ballana, County Mayo", Anthony P. Dean's birthplace.`,
+      kind: "record",
+      year: 1855,
+      branch: "dean",
+      personIds: ["patrick-dean", "bridget-omalley"],
+      originalUrl: "https://griffiths.librariesireland.ie/page/209032",
+      sourceIds: ["src-griffiths-kilcommon-1855"],
+      credit: "Griffith's Valuation (1855), courtesy of Libraries Ireland.",
+      alt: "Printed valuation page listing Deane and O'Mealy occupiers in Tristia and the start of Ballina townland.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: the Hambletons, Lois's mother and the 1909 wedding    */
+/* ------------------------------------------------------------------ */
+
+const MURDOUGH_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1925_Erie_County_Independent_Jun18_Mrs_Charles_Kemp_and_daughter_Lois_Hambleton_dinner.jpg",
+    {
+      id: "snap-1925-erie-county-independent-kemp-lois",
+      title:
+        "Erie County Independent, 18 Jun 1925: Mrs. Charles Kemp and daughter Lois",
+      caption: `"Mr. and Mrs. Carleton Hambleton, Mr. and Mrs. Pember Hambleton, Mr. and Mrs. George Wasson and Mrs. Charles Kemp and daughter Lois and Olive were dinner guests Sunday of Mr. and Mrs. Clarence Sweet of Buffalo. Mr. Charles Kemp is spending a month in Cleveland on business." The proof that Alice (Hambleton) Kemp was Lois's mother: she, Lois and Olive dine with Alice's parents, the Pember Hambletons. ${FULTON}`,
+      kind: "newspaper",
+      year: 1925,
+      branch: "murdough-kemp",
+      personIds: [
+        "mother-of-lois-kemp",
+        "lois-m-kemp",
+        "pember-hambleton",
+        "mrs-pember-hambleton",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Hamburg%20NY%20Erie%20County%20Independent/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale%20-%200954.pdf",
+      sourceIds: ["src-erie-county-independent-1925-kemp"],
+      alt: "Society item: the Hambletons and Mrs. Charles Kemp and daughter Lois and Olive were Sunday dinner guests of the Clarence Sweets.",
+    }
+  ),
+  record(
+    "1935_Buffalo_Courier_Express_p22_Pember_E_Hambleton_death_notice.jpg",
+    {
+      id: "snap-1935-courier-express-pember-hambleton",
+      title: "Buffalo Courier-Express, 25 Apr 1935: Pember E. Hambleton",
+      caption: `"HAMBLETON—At Orchard Park, N. Y., April 23, 1935, Pember E., husband of the late Minerva Atterbury Hambleton; father of Carlton E., Mrs. Alice Kemp, Mrs. Mildred C. Sweet and the late Raymond G. Hambleton; brother of Mrs. Nettie Belknap and Mrs. Olive Pinkel of Buffalo, N. Y. Funeral from the residence of his daughter, Mrs. Charles A. Kemp, 76 North Buffalo Street, Orchard Park, N. Y. … Deceased was a member of Zion Lodge No. 514, F. & A. M." ("Charles A." is a misprint for Charles W. Kemp.) ${FULTON}`,
+      kind: "newspaper",
+      year: 1935,
+      branch: "murdough-kemp",
+      personIds: [
+        "pember-hambleton",
+        "mrs-pember-hambleton",
+        "mother-of-lois-kemp",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201935/Buffalo%20NY%20Courier%20Express%201935%20-%203813.pdf",
+      sourceIds: ["src-pember-hambleton-1935"],
+      alt: "Death notice of Pember E. Hambleton, husband of the late Minerva Atterbury Hambleton and father of Mrs. Alice Kemp.",
+    }
+  ),
+  record(
+    "1928_Buffalo_Evening_News_Jan24_Minerva_Atterbury_Hambleton_death_notice.jpg",
+    {
+      id: "snap-1928-evening-news-minerva-hambleton",
+      title: "Buffalo Evening News, 24 Jan 1928: Minerva Atterbury Hambleton",
+      caption: `"HAMBLETON—In Orchard Park, N. Y., Jan. 24, 1928, Minerva Atterbury, wife of Pember E. Hambleton, mother of Carlton E. Hambleton, Mrs. Charles W. Kemp and Mrs. Clarence W. Sweet. Funeral from the family residence Thursday afternoon at 2:30 o'clock." ${FULTON}`,
+      kind: "newspaper",
+      year: 1928,
+      branch: "murdough-kemp",
+      personIds: [
+        "mrs-pember-hambleton",
+        "pember-hambleton",
+        "mother-of-lois-kemp",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201928/Buffalo%20NY%20Evening%20News%201928%20-%203324.pdf",
+      sourceIds: ["src-minerva-hambleton-1928"],
+      alt: "Death notice of Minerva Atterbury Hambleton, mother of Mrs. Charles W. Kemp.",
+    }
+  ),
+  record("1937_Buffalo_Courier_Express_p1_Charles_W_Kemp_obituary.jpg", {
+    id: "snap-1937-courier-express-charles-w-kemp-obituary",
+    title: "Buffalo Courier-Express, 30 May 1937: Kemp rites Tuesday",
+    caption: `"Funeral services for Charles W. Kemp, 64 years old, wallpaper dealer and salesman, will be held at 2 p. m. Tuesday in the family residence, 12 Harvard Place, Orchard Park. … Born in Buffalo, Mr. Kemp attended public schools here. His first job was with the Adam, Meldrum & Anderson Company. For the last 30 years, he has been connected with the Bailey Wallpaper Company, which has main offices in Cleveland, O. … Burial will be in Woodlawn Cemetery, Orchard Park." ${FULTON}`,
+    kind: "newspaper",
+    year: 1937,
+    branch: "murdough-kemp",
+    personIds: ["father-of-lois-kemp", "mother-of-lois-kemp", "lois-m-kemp"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%204432.pdf",
+    sourceIds: ["src-charles-w-kemp-obituary-1937"],
+    alt: "News obituary of Charles W. Kemp, wallpaper salesman of Orchard Park, born in Buffalo.",
+  }),
+  record(
+    "1940_Buffalo_Courier_Express_Aug8_Alice_M_Kemp_deaths_list_317_Abbott.jpg",
+    {
+      id: "snap-1940-courier-express-alice-kemp-deaths-list",
+      title: "Buffalo Courier-Express, 8 Aug 1940: Alice M. Kemp, 317 Abbott",
+      caption: `Deaths filed up to 7 Aug: "5—Alice M. Kemp, 59, 317 Abbott." She died at the home of her daughter Lois and son-in-law Robert Murdough. ${FULTON}`,
+      kind: "newspaper",
+      year: 1940,
+      branch: "murdough-kemp",
+      personIds: ["mother-of-lois-kemp", "lois-m-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201940/Buffalo%20NY%20Courier%20Express%201940%20-%205724.pdf",
+      sourceIds: ["src-alice-kemp-deaths-list-1940"],
+      alt: "Newspaper deaths list with the line Alice M. Kemp, 59, 317 Abbott.",
+    }
+  ),
+  record(
+    "1937_Buffalo_Courier_Express_Sep10_Carlton_E_Hambleton_obituary.jpg",
+    {
+      id: "snap-1937-courier-express-carlton-hambleton",
+      title: "Buffalo Courier-Express, 10 Sep 1937: Carlton E. Hambleton",
+      caption: `"Funeral services for Carlton E. Hambleton, former mayor of Orchard Park … Born in Websters Corners … He is survived by his wife, Mrs. Mattie Hoag Hambleton, and two sisters, Mrs. Alice Kemp and Mrs. Clarence Sweet, both of Orchard Park." Alice's brother. ${FULTON}`,
+      kind: "newspaper",
+      year: 1937,
+      branch: "murdough-kemp",
+      personIds: ["mother-of-lois-kemp", "pember-hambleton"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%207320.pdf",
+      sourceIds: ["src-hambleton-atterbury-notices"],
+      alt: "News obituary of Carlton E. Hambleton, former mayor of Orchard Park, naming his sisters Mrs. Alice Kemp and Mrs. Clarence Sweet.",
+    }
+  ),
+  record(
+    "1934_Buffalo_Courier_Express_Jul25_Mary_E_Atterbury_death_notice.jpg",
+    {
+      id: "snap-1934-courier-express-mary-e-atterbury",
+      title: "Buffalo Courier-Express, 25 Jul 1934: Mary E. Atterbury",
+      caption: `"ATTERBURY—In Orchard Park, N. Y., July 23, 1934, Mary E., sister of Mrs. Jennie Boy and the late Matilda Atterbury, Mrs. Minerva Hambleton, Mrs. Harriet Smith and William Atterbury. Funeral services at the home of her niece, Mrs. Charles Kemp …" Minerva's sister. ${FULTON}`,
+      kind: "newspaper",
+      year: 1934,
+      branch: "murdough-kemp",
+      personIds: ["mrs-pember-hambleton", "mother-of-lois-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201934/Buffalo%20NY%20Courier%20Express%201934%20a%20-%201390.pdf",
+      sourceIds: ["src-hambleton-atterbury-notices"],
+      alt: "Death notice of Mary E. Atterbury, sister of Mrs. Minerva Hambleton, with the funeral at her niece Mrs. Charles Kemp's.",
+    }
+  ),
+  record(
+    "1946_Buffalo_Courier_Express_Orchard_Park_HS_class_of_1926_reunion_Mrs_Robert_Murdough.jpg",
+    {
+      id: "snap-1946-courier-express-ophs-class-1926",
+      title:
+        "Buffalo Courier-Express, 12 Jul 1946: Orchard Park High School Class of '26",
+      caption: `"The 20th annual class reunion of the Class of '26 of Orchard Park High School will be held tomorrow evening … Mrs. Robert Loveland, chairman of activities, will be assisted by Mrs. Robert Murdough and Mrs. Raymond Dunbar." Likely Lois's class. ${FULTON}`,
+      kind: "newspaper",
+      year: 1946,
+      branch: "murdough-kemp",
+      personIds: ["lois-m-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201946/Buffalo%20NY%20Courier%20Express%201946%20-%203458.pdf",
+      sourceIds: ["src-ophs-class-1926-reunion"],
+      alt: "Society item on the Orchard Park High School Class of 1926 reunion, naming Mrs. Robert Murdough.",
+    }
+  ),
+  record(
+    "1909_Niagara_Falls_Gazette_Dec7_Roy_Murdough_Ruth_Wesley_marriage_license.jpg",
+    {
+      id: "snap-1909-niagara-gazette-murdough-wesley-licence",
+      title: "Niagara Falls Gazette, 7 Dec 1909: Roy Murdough and Ruth Wesley",
+      caption: `"MARRIAGE LICENSES. Marriage licenses were issued yesterday to … Mr. Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of No. 101 Ferry avenue." ${FULTON}`,
+      kind: "newspaper",
+      year: 1909,
+      branch: "murdough-kemp",
+      personIds: ["roy-b-murdough-sr", "ruth-murdough"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%208/Niagara%20Falls%20NY%20Gazette/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale%20-%200979.pdf",
+      sourceIds: ["src-murdough-wesley-marriage-1909"],
+      alt: "Marriage licence item: Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of 101 Ferry Avenue.",
+    }
+  ),
+  record(
+    "1909_NYS_Marriage_Index_Grooms_p6267_Roy_Murdough_Niagara_Falls.jpg",
+    {
+      id: "snap-1909-ny-marriage-index-murdough",
+      title: "NY State Marriage Index 1909: Roy Murdough, Niagara Falls",
+      caption: `Grooms, p. 6267: "MURDOUCH ROY | NIAGRA F | WESL | 12 6 | 19222": married at Niagara Falls on 6 Dec 1909 to a bride whose surname begins Wesl-. Image: Reclaim The Records, via archive.org.`,
+      kind: "marriage-index",
+      year: 1909,
+      branch: "murdough-kemp",
+      personIds: ["roy-b-murdough-sr", "ruth-murdough"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1909_Grooms/page/n432/mode/1up",
+      sourceIds: ["src-murdough-wesley-marriage-1909"],
+      alt: "Typed marriage index row for Roy Murdouch, Niagara Falls, 6 December, certificate 19222.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -3431,6 +3685,8 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...MURDOUGH_RECORDS_2,
   ...GREENE_RECORDS_2,
   ...KIEFF_RECORDS_2,
+  ...DEAN_RECORDS_3,
+  ...MURDOUGH_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -7714,6 +7970,234 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     detail:
       "Legouri's brother, the one child who kept the \"O'\" in family memory. Fultonhistory misfiles the page under the Cohocton Times Index; the issue is dated from its front page.",
     personIds: ["legouri-michael-kieff", "michael-okieff"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1893-ta-mccormick",
+    title: 'Andover News, 6 Sep 1893, p. 1: "Killed by the Cars"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201893/Andover%20NY%20News%201893%202278.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      "\"Supervisor T. A. McCormick of West Union, was struck by Erie train 18, at 8:30 o'clock Wednesday morning, near Hodgman's Mill, and instantly killed. … He was postmaster at Rexville, and was well known and highly respected throughout this section. Mr. McCormick was a brother of Mrs. Michael Dean, and a brother-in-law of Mrs. C. McCormick, both of Andover.\"",
+    detail:
+      'Supervisor Theodore A. McCormick of West Union, postmaster at Rexville. "Mrs. Michael Dean" of Andover in 1893 is Teresa (McCormick) Dean, Michael\'s only wife: a second, independent proof of her maiden name, and her brother.',
+    personIds: ["teresa-m-mccormick", "patrick-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-1850-census-greenwood-mccormick",
+    title:
+      "1850 census, Greenwood, Steuben Co., p. 312: Patrick McCormick's household",
+    domain: "archive.org",
+    url: "https://archive.org/details/populationschedu0599unix/page/n154/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 1741, family 1772 (17 Oct 1850): "Patrick McComick", farmer, real estate $1,500, born Ireland; Harriet, 34, Ireland; John, 17, Ireland; Mary, 15, Ireland; Ann, 14, N. York; Margaret, 12; James, 11; Monina, 9; "Tereza", 8; Harriet, 6; Theodore, 3.',
+    detail:
+      'NARA M432 reel 599. The census states no relationships. Tereza is 8 here (born about 1842), three years older than her 1845 obituary birth date, but she sits beside Theodore, whom the 1893 report calls her brother, and her siblings Ann, James and Monina are named as a family in 1904 and 1919. Patrick\'s age is written over the surname and reads "34", which cannot be right for the father of a 17-year-old.',
+    personIds: ["teresa-m-mccormick", "patrick-mccormick", "harriet-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1919-james-mccormick",
+    title:
+      'Evening Tribune-Times, Hornell, 26 Nov 1919, p. 6: "James McCormick"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201919/Hornell%20NY%20Evening%20Tribune%20Times%201919%2001298_1.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Solemn requiem high mass was celebrated at Saint Marys church in Rexville on Saturday in honor of James McCormick … who died at his home in Greenwood on November 20th. Mr. McCormick was 78 years old. He was born in the town of Greenwood and had always lived there. … Among those from out of town who attended the funeral were: … Max, James and Frank Dean of Andover … and Mrs. Hattie Broderick … of Hornell."',
+    detail:
+      "Teresa's brother James, of Greenwood (about 1841–1919). Four of Teresa's children, Mack, James and Frank Dean and Hattie (Mrs. George T.) Broderick, came as mourners beside his nephews the Rev. F. Higginbotham and the Maxwells.",
+    personIds: ["teresa-m-mccormick", "frank-b-dean", "patrick-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-greenwood-times-1904-ann-maxwell",
+    title: 'Greenwood Times, April 1904: "Death of Mrs. Ann Maxwell"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Greenwood%20NY%20Times/Greenwood%20NY%20Times%201903-1904/Greenwood%20NY%20Times%201903-1904%20-%200519.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Deceased was a sister of James McCormick of Greenwood, Mrs. Patrick McCormick of Rexville, Mrs. Monina Higginbotham of Lima, Ohio, Eliza McCormick (now Sister Angelica) and Mrs. Ellen Maxwell of Buffalo."',
+    detail:
+      'Ann (McCormick) Maxwell of West Union died on Easter morning (3 Apr 1904). Her sisters\' names match the 1850 Greenwood household. The Maxwells are the probable family of Rev. Charles Maxwell, "a nephew of Mrs. Dean" at Michael Dean\'s 1913 funeral. An estate notice of 1893–96 names Ann and Edward Maxwell administrators of "the $800 estate of Patrick McCormick of West Union".',
+    personIds: ["teresa-m-mccormick", "patrick-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-griffiths-kilcommon-1855",
+    title:
+      "Griffith's Valuation, Co. Mayo, parish of Kilcommon (Erris), printed 1855, p. 24: Tristia and Ballina",
+    domain: "griffiths.librariesireland.ie",
+    url: "https://griffiths.librariesireland.ie/page/209032",
+    branch: "dean",
+    recordType: "reference",
+    usedFor:
+      'In Tristia: "Patrick Deane", "Michael Deane", "Michael O\'Mealy", "Anthony O\'Mealy", "James Deane", "Edmond O\'Mealy", "Patrick Deane" and "John Deane"; then "BALLINA. (Ord. S. 26.)", where Mary O\'Mealy holds land.',
+    detail:
+      "A lead for Anthony's \"Ballana\": Mayo has no townland spelled Ballana, and of 176 Mayo Dean or Deane occupiers in Griffith's index, 96 are in Kilcommon (Erris) and none in Kilmoremoy, the parish of Ballina town. Deanes and O'Mealys (the Erris spelling of O'Malley) farmed side by side 2.6 km from Ballina townland. Griffith's lists occupiers about 1855, a decade after the family left, so this narrows the search but proves nothing.",
+    personIds: ["patrick-dean", "bridget-omalley"],
+    isNew: true,
+  },
+  {
+    id: "src-findagrave-michael-dean-loreta",
+    title:
+      "Find a Grave: Michael Dean (1827–1905), St. Patrick's Cemetery, Loreta, Sauk Co., Wisconsin",
+    domain: "findagrave.com",
+    url: "https://www.findagrave.com/memorial/57917898/michael-m-dean",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      'Headstone: "MICHAEL DEAN. / BORN IN CO. MAYO, IRE. / DIED JULY 23, 1905. Æ 78 YRS. / BRIDGET HIS WIFE / 1833 — 1914".',
+    detail:
+      'A lead for the third brother, "residing in Wisconsin" in 1901: Mayo-born, alive in 1901, and the father of a Bartholomew Edward, the two rarer names among Patrick\'s sons. Nothing yet ties him to Andover. The photograph belongs to its Find a Grave contributor and is not reproduced.',
+    personIds: ["patrick-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-pember-hambleton-1935",
+    title: "Buffalo Courier-Express, 25 Apr 1935, p. 22: Pember E. Hambleton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201935/Buffalo%20NY%20Courier%20Express%201935%20-%203813.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"HAMBLETON—At Orchard Park, N. Y., April 23, 1935, Pember E., husband of the late Minerva Atterbury Hambleton; father of Carlton E., Mrs. Alice Kemp, Mrs. Mildred C. Sweet and the late Raymond G. Hambleton; brother of Mrs. Nettie Belknap and Mrs. Olive Pinkel of Buffalo, N. Y. Funeral from the residence of his daughter, Mrs. Charles A. Kemp, 76 North Buffalo Street, Orchard Park, N. Y. … Deceased was a member of Zion Lodge No. 514, F. & A. M."',
+    detail:
+      'Also in the Buffalo Evening News of 23 Apr 1935, p. 28, with the same wording (including the misprint "Charles A." for Charles W. Kemp). NY death index cert. 24935.',
+    personIds: [
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+      "mother-of-lois-kemp",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-minerva-hambleton-1928",
+    title: "Buffalo Evening News, 24 Jan 1928: Minerva Atterbury Hambleton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201928/Buffalo%20NY%20Evening%20News%201928%20-%203324.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"HAMBLETON—In Orchard Park, N. Y., Jan. 24, 1928, Minerva Atterbury, wife of Pember E. Hambleton, mother of Carlton E. Hambleton, Mrs. Charles W. Kemp and Mrs. Clarence W. Sweet. Funeral from the family residence Thursday afternoon at 2:30 o\'clock."',
+    detail: "Mrs. Charles W. Kemp is Alice M. (Hambleton) Kemp, Lois's mother.",
+    personIds: [
+      "mrs-pember-hambleton",
+      "pember-hambleton",
+      "mother-of-lois-kemp",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-erie-county-independent-1925-kemp",
+    title:
+      "Erie County Independent, Hamburg, 18 Jun 1925: Mrs. Charles Kemp and daughter Lois",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Hamburg%20NY%20Erie%20County%20Independent/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale%20-%200954.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '"Mr. and Mrs. Carleton Hambleton, Mr. and Mrs. Pember Hambleton, Mr. and Mrs. George Wasson and Mrs. Charles Kemp and daughter Lois and Olive were dinner guests Sunday of Mr. and Mrs. Clarence Sweet of Buffalo. Mr. Charles Kemp is spending a month in Cleveland on business."',
+    detail:
+      "Orchard Park news column. It names Lois as Mrs. Charles Kemp's daughter, at a family dinner with Alice's parents and her brother Carlton, and so proves Alice M. (Hambleton) Kemp as Lois's mother.",
+    personIds: [
+      "mother-of-lois-kemp",
+      "lois-m-kemp",
+      "father-of-lois-kemp",
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-alice-kemp-deaths-list-1940",
+    title:
+      'Buffalo Courier-Express, 8 Aug 1940: deaths list, "Alice M. Kemp, 59, 317 Abbott"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201940/Buffalo%20NY%20Courier%20Express%201940%20-%205724.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '"Deaths (Filed up to closing time, August 7th; figure indicates date of death). … 5—Alice M. Kemp, 59, 317 Abbott."',
+    detail:
+      "317 Abbott Rd., Buffalo, was Robert and Lois Murdough's home in 1950: Alice died living with her daughter. No paid death notice was found in the Courier-Express of 6–8 Aug 1940, and the Evening News for that month is not on fultonhistory.",
+    personIds: ["mother-of-lois-kemp", "lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-charles-w-kemp-obituary-1937",
+    title:
+      'Buffalo Courier-Express, 30 May 1937: "Will Hold Kemp Rites Tuesday"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%204432.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"Funeral services for Charles W. Kemp, 64 years old, wallpaper dealer and salesman, will be held at 2 p. m. Tuesday in the family residence, 12 Harvard Place, Orchard Park. … Born in Buffalo, Mr. Kemp attended public schools here. His first job was with the Adam, Meldrum & Anderson Company. For the last 30 years, he has been connected with the Bailey Wallpaper Company, which has main offices in Cleveland, O. … Burial will be in Woodlawn Cemetery, Orchard Park."',
+    detail:
+      "The news obituary, beside the paid notice already in the tree. He died at Buffalo General Hospital after an operation. Survivors: his wife Alice M. Hambleton, sons Robert H. and Harry U., daughters Lois M., Olive M. and Hazel M. The Rev. Norman J. Irving of Orchard Park Presbyterian Church officiated.",
+    personIds: ["father-of-lois-kemp", "mother-of-lois-kemp", "lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-hambleton-atterbury-notices",
+    title:
+      "Buffalo Courier-Express, 1934 and 1937: Mary E. Atterbury and Carlton E. Hambleton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%207320.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      'Carlton E. Hambleton, 10 Sep 1937: "Born in Websters Corners … survived by his wife, Mrs. Mattie Hoag Hambleton, and two sisters, Mrs. Alice Kemp and Mrs. Clarence Sweet, both of Orchard Park." Mary E. Atterbury, 25 Jul 1934: "sister of Mrs. Jennie Boy and the late Matilda Atterbury, Mrs. Minerva Hambleton, Mrs. Harriet Smith and William Atterbury. Funeral services at the home of her niece, Mrs. Charles Kemp".',
+    detail:
+      "Alice's brother (a former mayor of Orchard Park) and her mother's sister. Mary Atterbury's notice: https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201934/Buffalo%20NY%20Courier%20Express%201934%20a%20-%201390.pdf",
+    personIds: [
+      "mother-of-lois-kemp",
+      "mrs-pember-hambleton",
+      "pember-hambleton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ophs-class-1926-reunion",
+    title:
+      "Buffalo Courier-Express, 12 Jul 1946: Orchard Park High School Class of '26 reunion",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201946/Buffalo%20NY%20Courier%20Express%201946%20-%203458.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '"The 20th annual class reunion of the Class of \'26 of Orchard Park High School will be held tomorrow evening … Mrs. Robert Loveland, chairman of activities, will be assisted by Mrs. Robert Murdough and Mrs. Raymond Dunbar."',
+    detail:
+      "Likely Lois's own class: she passed Regents at Orchard Park High School in 1922 and entered the Rochester Dental Dispensary in 1928.",
+    personIds: ["lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-murdough-wesley-marriage-1909",
+    title:
+      "Niagara Falls Gazette, 7 Dec 1909, and NY State Marriage Index 1909: Roy Murdough and Ruth Wesley",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%208/Niagara%20Falls%20NY%20Gazette/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale%20-%200979.pdf",
+    branch: "murdough-kemp",
+    recordType: "marriage-index",
+    usedFor:
+      'Gazette: "Marriage licenses were issued yesterday to … Mr. Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of No. 101 Ferry avenue." Grooms index, p. 6267: "MURDOUCH ROY | NIAGRA F | WESL | 12 6 | 19222".',
+    detail:
+      "Licence and marriage on Monday 6 Dec 1909 at Niagara Falls, NY State certificate no. 19222. Roy then lived at Galeton, Potter Co., Pa.; Ruth's family lived at 101 Ferry Ave., Niagara Falls. Index page: https://archive.org/details/New_York_State_Marriage_Index_1909_Grooms/page/n432/mode/1up",
+    personIds: [
+      "roy-b-murdough-sr",
+      "ruth-murdough",
+      "libern-wesley",
+      "belle-wesley-peffer",
+    ],
     isNew: true,
   },
 ]

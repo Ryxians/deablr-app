@@ -1184,14 +1184,12 @@ describe("the Dean line", () => {
       expect(quest(id)?.priority, id).toBe(2)
     }
     expect(quest("q-teresa-dean-obituary")?.status).toBe("done")
-    for (const id of [
-      "q-dean-death-certificates",
-      "q-mccormick-parents",
-      "q-dean-1850-census",
-    ]) {
+    for (const id of ["q-dean-death-certificates", "q-dean-1850-census"]) {
       expect(quest(id)?.priority, id).toBe(3)
       expect(quest(id)?.status, id).toBe("open")
     }
+    // Teresa's brother (1893) and the 1850 household start the McCormick quest.
+    expect(quest("q-mccormick-parents")?.status).toBe("in-progress")
     // County Mayo, from Anthony's obituary, moves the origin quest up.
     expect(quest("q-patrick-dean-origin")?.priority).toBe(2)
     expect(quest("q-patrick-dean-origin")?.status).toBe("in-progress")
@@ -1581,7 +1579,7 @@ describe("card text", () => {
       lifespanLabel(getPersonById("mother-of-dennis-okeeffe") as Person)
     ).toBe("Not yet identified")
     expect(lifespanLabel(getPersonById("father-of-lois-kemp") as Person)).toBe(
-      "d. 29 May 1937"
+      "c. 1872–1937"
     )
     expect(lifespanLabel(getPersonById("linda-a-green") as Person)).toBe(
       "b. 1945 · Living"
@@ -1735,8 +1733,9 @@ describe.each([
     // again for the Dec 2026 deep dive (the Shines, Greens, Wheatons,
     // Hawleys, Murdoughs of Tioga Co., Marinaccio and Zacharyasz), and for
     // round two (Moses Davis, the Marinaccio and Maulucci grandparents,
-    // Samuel and Ruth Green, the Wesleys and the Hambletons).
-    expect(layout.canvasWidth).toBeLessThan(includeExtended ? 15000 : 8000)
+    // Samuel and Ruth Green, the Wesleys and the Hambletons), and for round
+    // three (Patrick and Harriet McCormick).
+    expect(layout.canvasWidth).toBeLessThan(includeExtended ? 15000 : 9000)
   })
 
   it("is deterministic", () => {
@@ -1767,7 +1766,8 @@ describe.each([
     expect(byUnion.get("u-george-irene")?.marker?.kind).toBe("separation")
     expect(byUnion.get("u-david-linda")?.stroke).toBe("solid")
     expect(byUnion.get("u-kemp-parents")?.stroke).toBe("solid")
-    expect(byUnion.get("u-pember-hambleton")?.stroke).toBe("dashed")
+    expect(byUnion.get("u-pember-hambleton")?.stroke).toBe("solid")
+    expect(byUnion.get("u-patrick-harriet-mccormick")?.stroke).toBe("dashed")
     expect(byUnion.get("u-lester-margaret")?.stroke).toBe("solid")
     expect(byUnion.get("u-lester-margaret")?.marker?.kind).toBe("separation")
     expect(byUnion.get("u-elmer-edythe")?.stroke).toBe("solid")
@@ -2292,6 +2292,9 @@ describe("round two of the deep dive (Dec 2026)", () => {
       ["libern-wesley", "ruth-murdough"],
       ["belle-wesley-peffer", "ruth-murdough"],
       ["father-of-lois-kemp", "lois-m-kemp"],
+      // Round three: the 1925 dinner and the Hambleton death notices.
+      ["mother-of-lois-kemp", "lois-m-kemp"],
+      ["pember-hambleton", "mother-of-lois-kemp"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "proven"
@@ -2302,8 +2305,6 @@ describe("round two of the deep dive (Dec 2026)", () => {
     for (const [parent, child] of [
       ["samuel-green", "oliver-montrose-green"],
       ["michele-maulucci", "donato-tony-maulucci"],
-      ["mother-of-lois-kemp", "lois-m-kemp"],
-      ["pember-hambleton", "mother-of-lois-kemp"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "likely"
@@ -2340,5 +2341,44 @@ describe("round two of the deep dive (Dec 2026)", () => {
     for (const s of SNAPSHOTS) {
       expect(s.id).not.toMatch(/1931.*cislo/)
     }
+  })
+})
+
+describe("round three of the deep dive (Dec 2026)", () => {
+  const linkTo = (parentId: string, childId: string) =>
+    PARENT_CHILD_LINKS.find(
+      (l) => l.parentId === parentId && l.childId === childId
+    )
+
+  it("adds Teresa McCormick's Likely parents from the 1850 census", () => {
+    expect(ids(getParentsOf("teresa-m-mccormick"))).toEqual([
+      "patrick-mccormick",
+      "harriet-mccormick",
+    ])
+    expect(linkTo("patrick-mccormick", "teresa-m-mccormick")?.confidence).toBe(
+      "likely"
+    )
+    expect(getPersonById("patrick-mccormick")?.generation).toBe(6)
+    expect(getPersonById("teresa-m-mccormick")?.bioNotes?.join(" ")).toContain(
+      "a brother of Mrs. Michael Dean"
+    )
+  })
+
+  it("proves Lois's mother and names Minerva Atterbury", () => {
+    expect(getPersonById("mother-of-lois-kemp")?.status).toBe("proven")
+    expect(getPersonById("mrs-pember-hambleton")?.name).toBe(
+      "Minerva (Atterbury) Hambleton"
+    )
+    expect(getPersonById("pember-hambleton")?.status).toBe("proven")
+    expect(UNIONS.find((u) => u.id === "u-roy-ruth")?.dateDisplay).toBe(
+      "6 Dec 1909"
+    )
+  })
+
+  it("keeps the Mayo parish and the Wisconsin brother as leads", () => {
+    const notes = getPersonById("patrick-dean")?.bioNotes?.join(" ") ?? ""
+    expect(notes).toContain("Kilcommon")
+    expect(notes).toContain("(a lead)")
+    expect(getParentsOf("patrick-dean")).toEqual([])
   })
 })
