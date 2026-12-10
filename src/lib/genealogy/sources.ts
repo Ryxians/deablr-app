@@ -33,6 +33,1737 @@ const DAVID_MAULUCCI_FAMILY = [
   "jessica-maulucci",
 ]
 
+/** A record image in `/genealogy/snapshots/`, with its path filled in. */
+const record = (
+  fileName: string,
+  asset: Omit<SnapshotAsset, "fileName" | "src">
+): SnapshotAsset => ({ ...asset, fileName, src: snap(fileName) })
+
+const FULTON = "Image: Old Fulton NY Post Cards (fultonhistory.com)."
+
+/* ------------------------------------------------------------------ */
+/* Andover and Wellsville records, Dec 2026 deep dive                   */
+/* ------------------------------------------------------------------ */
+
+const ANDOVER_RECORDS: Array<SnapshotAsset> = [
+  record("1890_NYS_Death_Index_Patrick_Dean_indexed_as_Dan.jpg", {
+    id: "snap-1890-death-index-patrick-dean",
+    title: '1890 NY Death Index: Patrick Dean, indexed as "Dan"',
+    caption:
+      'New York State Death Index 1890, under the surname "Dan": "Dan | Patrick | 9 Feb Andover | 6833". The typist spelled Dean as Dan (both Soundex D500); it is the only Andover entry of the name that year, on the date of his death notice.',
+    kind: "death-index",
+    year: 1890,
+    branch: "dean",
+    personIds: ["patrick-dean"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1890/page/n181/mode/1up",
+    sourceIds: ["src-ny-death-index"],
+    alt: "Typed index page with the line Dan, Patrick, 9 Feb, Andover, 6833.",
+  }),
+  record("1897_Bolivar_Breeze_Bridget_Dean_death_notice.jpg", {
+    id: "snap-1897-bolivar-breeze-bridget-dean",
+    title: "Bolivar Breeze, 2 Sep 1897: Bridget Dean's death",
+    caption: `"Andover Antics. From the Andover News. … Mrs. Bridget Dean died at the home of her daughter, Mrs. Michael Shields about two miles southwest of this village, at 2 o'clock p. m., Saturday, August 21, 1897, after an illlness of two weeks, aged 87 years." A clean second printing of the Andover News report: it confirms the daughter as Mrs. Michael Shields, but like the damaged original it does not name her county. ${FULTON}`,
+    kind: "newspaper",
+    year: 1897,
+    branch: "dean",
+    personIds: ["bridget-omalley", "mary-dean"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2021/Bolivar%20NY%20Breeze/Bolivar%20NY%20Breeze%201895-1898/Bolivar%20NY%20Breeze%201895-1898%20-%200861.pdf",
+    sourceIds: ["src-bolivar-breeze-1897-bridget-dean"],
+    alt: "Newspaper column headed Andover Antics with a short paragraph reporting Mrs. Bridget Dean's death at her daughter Mrs. Michael Shields's home.",
+  }),
+  record("1897_NYS_Death_Index_Bridgett_Dean.jpg", {
+    id: "snap-1897-death-index-bridget-dean",
+    title: "1897 NY Death Index: Bridgett Dean",
+    caption:
+      '"Dean | Bridgett | 21 Aug Andover | 34267". The State index confirms 21 Aug 1897, the date in her obituary; the cemetery list\'s 23 Aug was probably her burial.',
+    kind: "death-index",
+    year: 1897,
+    branch: "dean",
+    personIds: ["bridget-omalley"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1897/page/n197/mode/1up",
+    sourceIds: ["src-ny-death-index"],
+    alt: "Typed index line reading Dean, Bridgett, 21 Aug, Andover, 34267.",
+  }),
+  record("1900_Andover_News_p1_Teresa_McCormick_Dean_obituary.jpg", {
+    id: "snap-1900-andover-news-teresa-dean",
+    title: 'Andover News, 3 Oct 1900, p. 1: "Mrs. Michael Dean Buried"',
+    caption: `"The funeral services of Mrs. Teressa McCormick Dean was held at the Blessed Sacrament Church last Thursday, when solemn Requiem High Mass was sung at 10 o'clock, Father O'Brien of the Immaculate Conception Church of Wellsville celebrant. Mrs. Dean had been in failing health from kidney troubles for a long time, having but recently returned from the Sister's Hospital at Buffalo, where she gained a few week's temporary relief; but about three weeks ago she was taken suddenly worse, and, after severe suffering, death relieved her. She was born in Greenwood, N. Y., April 23, 1845, and had passed her entire life in this vicinity, where she was known as a most estimable lady. The remains were laid at rest in the Catholic cemetery. She is survived by a bereaved husband, Michael Dean, and six children, Mrs. Gallagher and James of Washington, D. C., Misses Harriet and Anna, and Robert and Frank of this place." ${FULTON}`,
+    kind: "newspaper",
+    year: 1900,
+    branch: "dean",
+    personIds: ["teresa-m-mccormick", "michael-dean", "frank-b-dean"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201900/Andover%20NY%20News%201900%204562.pdf",
+    sourceIds: ["src-andover-news-1900-teresa-dean"],
+    alt: "Newspaper obituary headed Mrs. Michael Dean Buried, naming Mrs. Teressa McCormick Dean, born in Greenwood in 1845.",
+  }),
+  record("1900_NYS_Death_Index_p207_Teressa_Dean.jpg", {
+    id: "snap-1900-death-index-teresa-dean",
+    title: "1900 NY Death Index, p. 207: Teressa Dean",
+    caption:
+      '"Dean | Teressa | 24 Sep Andover | 522[29]" (faint typescript, contrast raised). She died on Monday 24 Sep 1900; 27 Sep, the date in the cemetery list, was her funeral.',
+    kind: "death-index",
+    year: 1900,
+    branch: "dean",
+    personIds: ["teresa-m-mccormick"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1900/page/n210/mode/1up",
+    sourceIds: ["src-ny-death-index"],
+    alt: "Faint typed index line reading Dean, Teressa, 24 Sep, Andover.",
+  }),
+  record("1905_Andover_News_Anthony_C_Dean_obituary.jpg", {
+    id: "snap-1905-andover-news-anthony-c-dean",
+    title: 'Andover News, Sept. 1905: "Anthony Dean Dies"',
+    caption: `"Anthony C. Dean, a life long resident, died at the home of his sister Mrs. Michael Shields, Saturday morning aged 55 years. He is survived by two brothers, Ed. Dean of Hackensac, N. J., and Michael Dean of this village and two sisters, Mrs. Michael Shields and Mrs. Henry Horan. Funeral services were held at the Blessed Sacrament church Monday morning. Interment in St. John's cemetery." ${FULTON}`,
+    kind: "newspaper",
+    year: 1905,
+    branch: "dean",
+    personIds: [
+      "anthony-c-dean",
+      "michael-dean",
+      "mary-dean",
+      "ellen-dean",
+      "edward-dean",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201905/Andover%20NY%20News%201905%205868.pdf",
+    sourceIds: ["src-andover-news-1905-anthony-c-dean"],
+    alt: "Short newspaper notice headed Anthony Dean Dies, listing his brothers and sisters.",
+  }),
+  record("1907_Andover_News_p1_Frank_Dean_Margaret_Shine_wedding.jpg", {
+    id: "snap-1907-andover-news-dean-shine-wedding",
+    title: 'Andover News, 29 Nov 1907, p. 1: "Shine–Dean"',
+    caption: `"Margaret Shine of Wellsville and Frank Dean of Andover Married Sunday. The wedding of Margaret Shine, daughter of Mr. and Mrs. Dennis Shine, of Wellsville, and Frank B. Dean, of this village, took place at the Immaculate Conception church Tuesday morning, Rev. R. O'Brien performing the ceremony. The bride was attended by her sister, Miss Elizabeth Shine, and a like service was performed for the groom by his cousin, Edward Horan, of Andover. A wedding dinner was given at at home of the bride's parents on Dyke street. The bridal couple left on train 26 for Buffalo and Washington and on their return will be at home to their friends at Andover.—Wellsville Reporter." The headline says Sunday, the text Tuesday: most likely Tuesday 26 Nov 1907. ${FULTON}`,
+    kind: "newspaper",
+    year: 1907,
+    branch: "dean",
+    personIds: [
+      "frank-b-dean",
+      "margaret-shine",
+      "dennis-shine",
+      "honora-okeefe",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201907/Andover%20NY%20News%201907%206265.pdf",
+    sourceIds: ["src-andover-news-1907-dean-shine-wedding"],
+    alt: "Newspaper wedding report headed Shine–Dean, about Margaret Shine of Wellsville marrying Frank B. Dean of Andover.",
+  }),
+  record("1907_Andover_News_p1_Frank_and_Margaret_Dean_wedding_reception.jpg", {
+    id: "snap-1907-andover-news-dean-reception",
+    title: 'Andover News, 20 Dec 1907, p. 1: "Reception to Mr. and Mrs. Dean"',
+    caption: `"The Immaculate Conception Lyceum gave a reception in Lyceum Hall last evening in honor of Mr. and Mrs. Frank B. Dean, of Andover, who recently returned from their wedding trip. Mrs. Dean (nee Margaret Shine) was a popular member o[f] the Lyceum and the society thru its President, Frank Wall, presented this young couple with a set of silver spoons. Music was furnished by Mr. and Mrs. Hamilton and bountiful refreshments were served. All spent a very enjoyable evening.—Wellsville Reporter." ${FULTON}`,
+    kind: "newspaper",
+    year: 1907,
+    branch: "dean",
+    personIds: ["frank-b-dean", "margaret-shine"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201907/Andover%20NY%20News%201907%206236.pdf",
+    sourceIds: ["src-andover-news-1907-dean-reception"],
+    alt: "Newspaper item headed Reception to Mr. and Mrs. Dean, about a Wellsville parish society honoring the newlyweds.",
+  }),
+  record("1913_Andover_News_p1_Michael_Dean_obituary.jpg", {
+    id: "snap-1913-andover-news-michael-dean",
+    title: 'Andover News, 1 Aug 1913, p. 1: "Michael Dean"',
+    caption: `"Another Old Resident and Prominent Citizen Taken by Death. Friday morning Andover was again called to mourn the loss of one of her prominent citizens, Michael Dean, who was found dead sitting in a chai[r] on his front porch. … When his son, Mack, who lives in the house in the same yard, went to milk in the morning, he saw his father sitting on the porch … Mrs. Dean, seeing that her father-in-law did not go about his usual round of morning work, thought she would go over and awaken him … The Coroner pronounced death caused by dilation of the heart. Michael Dean was born in Andover, seventy-one years ago, the 18th of last July, and has always been a prominent and respected citizen. When a boy he helped plant the trees along the road side of the farm which afterwards he purchased for his home, and has lived upon for twenty five years. The only break in Mr. Dean's residence in Andover was when as a young man he worked at railroad construction for a number of months. Mr. Dean's wife died some thirteen years ago. He leaves six children, Mrs. Mary Gallagher of Washington, D. C., Mrs. George Broderick of Hornell, Mrs. J. E. Cannon of Andover, James P., Frank and Mack Dean of Andover. The funeral services were conducted at Blessed Sacrament church, Monday morning, Rev. J. J. Sheehy officiating and Rev. Charles Maxwell of Attica, a nephew of Mrs. Dean, assisting. The interment was in St. John's Catholic cemetery." ${FULTON}`,
+    kind: "newspaper",
+    year: 1913,
+    branch: "dean",
+    personIds: [
+      "michael-dean",
+      "teresa-m-mccormick",
+      "frank-b-dean",
+      "mack-j-dean",
+      "mary-e-dean",
+      "harriet-t-dean",
+      "anna-dean",
+      "james-p-dean",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201913/Andover%20NY%20News%201913%207281.pdf",
+    sourceIds: [
+      "src-andover-news-1913-michael-dean-page",
+      "src-michael-dean-obituary-1913",
+    ],
+    alt: "Front-page newspaper obituary headed Michael Dean, Another Old Resident and Prominent Citizen Taken by Death.",
+  }),
+  record("1913_NYS_Death_Index_p226_Michael_Dean.jpg", {
+    id: "snap-1913-death-index-michael-dean",
+    title: "1913 NY Death Index, p. 226: Michael Dean",
+    caption:
+      '"Dean | Michael | 24 Jul Andover | 31463". The State registered his death on Thursday 24 Jul 1913; he was found on his porch the next morning.',
+    kind: "death-index",
+    year: 1913,
+    branch: "dean",
+    personIds: ["michael-dean"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1913/page/n229/mode/1up",
+    sourceIds: ["src-ny-death-index"],
+    alt: "Typed index line reading Dean, Michael, 24 Jul, Andover, 31463.",
+  }),
+  record("1913_Greenwood_Times_Ellen_Dean_Horan_obituary.jpg", {
+    id: "snap-1913-greenwood-times-ellen-horan",
+    title: 'Greenwood Times, 14 Feb 1913: "Mrs. Henry Horan"',
+    caption: `"Mrs. Henry Horan departed this life at the family home, early Saturday morning, February 8th, after an illness of more than a year's duration with stomach trouble. Ellen Horan was born Mar. 29, 18[5]3 on the farm now occupied by Frank Dean. At the age of 19 years she was united in marriage to Henry Horan … Surviving are her husband and eight children, E. S. Horan of South Hill, Mrs. John Wall of Elm Valley, Mrs. J. P. Smith of Andover, Mrs. Lou Snyder of East Valley and Frank Leo, Dean and Miss. Nellie Horan, residing at Home, also three grandchildren. She was the youngest living member of her family of which two brothers and two sisters still survive, Michael Dean, Mrs. Rourk and Mrs. Shields of Andover and E. B. Dean of Washington, D. C. Funeral services … were held in the Blessed Sacrament church of Andover Tuesday, with solemn mass of requiem … Burial was in St. Johns Cemetery where by her request her remains were tenderly borne to their last resting place by her four sons." Mr. and Mrs. Geo. Broderick of Hornell were among the mourners. ${FULTON}`,
+    kind: "newspaper",
+    year: 1913,
+    branch: "dean",
+    personIds: [
+      "ellen-dean",
+      "michael-dean",
+      "bridget-dean",
+      "mary-dean",
+      "edward-dean",
+      "frank-b-dean",
+      "harriet-t-dean",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Greenwood%20NY%20Times/Greenwood%20NY%20Times%201913-1914/Greenwood%20NY%20Times%201913-1914%20-%200056.pdf",
+    sourceIds: ["src-greenwood-times-1913-ellen-horan"],
+    alt: "Long newspaper obituary headed Mrs. Henry Horan, naming her Dean brothers and sisters.",
+  }),
+  record("1918_Greenwood_Times_Bridget_Dean_Rourke_death.jpg", {
+    id: "snap-1918-greenwood-times-bridget-rourke",
+    title: 'Greenwood Times, 15 Feb 1918: "Mrs. Bridget Rourke Dead"',
+    caption: `"Mrs. Bridget Rourke died Wednesday, February 13th, at her residence on Dyke Street, following an illness of months duration. Deceased was about 80 years of age. Funeral services will be held Saturday morning." ${FULTON}`,
+    kind: "newspaper",
+    year: 1918,
+    branch: "dean",
+    personIds: ["bridget-dean"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Greenwood%20NY%20Times/Greenwood%20NY%20Times%201918-1919/Greenwood%20NY%20Times%201918-1919%20-%200052.pdf",
+    sourceIds: ["src-greenwood-times-1918-bridget-rourke"],
+    alt: "Short newspaper notice headed Mrs. Bridget Rourke Dead.",
+  }),
+  record("1920_Andover_News_p5_Dennis_Shine_death.jpg", {
+    id: "snap-1920-andover-news-dennis-shine",
+    title: "Andover News, 12 Mar 1920, p. 5: Dennis Shine",
+    caption: `"Dennis Shine died at his home on Dyke Street, Wellsville, Thursday morning, March 4th. Mr. Shine was 8[3?] years of age and was born in Ireland, coming to Wellsville from that country 55 years ago. He was the father of Mrs. Frank Dean, of Andover. Funeral and burial were at Wellsville Monday morning." ${FULTON}`,
+    kind: "newspaper",
+    year: 1920,
+    branch: "dean",
+    personIds: ["dennis-shine", "margaret-shine"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201920/Andover%20NY%20News%201920%209448.pdf",
+    sourceIds: ["src-andover-news-1920-dennis-shine"],
+    alt: "One-paragraph newspaper item reporting the death of Dennis Shine, father of Mrs. Frank Dean.",
+  }),
+  record("1928_Andover_News_p1_Lenora_OKeefe_Shine_obituary.jpg", {
+    id: "snap-1928-andover-news-lenora-shine",
+    title: 'Andover News, 18 May 1928, p. 1: "Mrs. Lenora Shine"',
+    caption: `"Mrs. Lenora O'Keefe Shine died May 11, at her home on Dyke street, Wellsville. Deceased was the widow of the late Dennis Shine of that village, and was born in County Cork, Ireland, 75 years ago. She is survived by the following children: Daniel Shine, Galeton, Pa., John Shine, Elmira; Mrs. Elizabeth Grunes, Olean; Jerry, Dennis, Timothy and Mrs. Mary Anderson, Wellsville and Mrs. Margaret Dean of Andover. Funeral services were held Monday at Immaculate Conception church, Wellsville." ${FULTON}`,
+    kind: "newspaper",
+    year: 1928,
+    branch: "dean",
+    personIds: ["honora-okeefe", "dennis-shine", "margaret-shine"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201928/Andover%20NY%20News%201928%202260.pdf",
+    sourceIds: ["src-andover-news-1928-lenora-shine"],
+    alt: "Newspaper obituary headed Mrs. Lenora Shine, born in County Cork, listing her children including Mrs. Margaret Dean of Andover.",
+  }),
+  record("1928_Friendship_Register_p6_Honora_Shine_death.jpg", {
+    id: "snap-1928-friendship-register-shine",
+    title: "Friendship Register, 24 May 1928, p. 6: Mrs. Dennis Shine",
+    caption: `Under "Recent Deaths": "Mrs. Dennis Shine, 75, a native of County Cork, Ireland, and a resident of Wellsville since 1870, died at her home May 11. Funeral services were held at the Immaculate Conception Church, May 14. A large number of friends from out of town attended. Six grand-children acted as pall bearers." ${FULTON}`,
+    kind: "newspaper",
+    year: 1928,
+    branch: "dean",
+    personIds: ["honora-okeefe"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Friendship%20NY%20Weekly%20Register/Friendship%20NY%20Weekly%20Register%201928-1929/Friendship%20NY%20Weekly%20Register%201928-1929%20-%200167.pdf",
+    sourceIds: ["src-friendship-register-1928-shine"],
+    alt: "Short newspaper item about Mrs. Dennis Shine, a native of County Cork, dying at Wellsville.",
+  }),
+  record("1926_Andover_News_Stanislaus_T_McCormick_obituary.jpg", {
+    id: "snap-1926-andover-news-st-mccormick",
+    title: 'Andover News, 18 Jun 1926: "S. T. McCormick"',
+    caption: `"S. T. McCormick, a well-known Andover man, died at St. James Mercy hospital, Hornell, Saturday, after an illness of several weeks duration of cancer. He leaves to mourn his loss his wife, one daughter, Mrs. Mary Dempsey of Troupsburg, two brothers, John of Durango, Colo., Frank of Hornell and three sisters, Mrs. William Shannessey and Elizabeth McCormick of Troupsburg, and Mrs. James F. Sullivan of Hornell." He may have been Teresa's brother; the notice names no parents, so it stays a lead. ${FULTON}`,
+    kind: "newspaper",
+    year: 1926,
+    branch: "dean",
+    personIds: ["teresa-m-mccormick"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201926/Andover%20NY%20News%201926%201736.pdf",
+    sourceIds: ["src-andover-news-1926-st-mccormick"],
+    alt: "Newspaper obituary headed S. T. McCormick, an Andover man, listing his brothers and sisters.",
+  }),
+  record("1968_Andover_News_p1_Frank_B_Dean_obituary.jpg", {
+    id: "snap-1968-andover-news-frank-dean",
+    title: 'Andover News, 29 Aug 1968, p. 1: "Frank Dean"',
+    caption: `"Frank B. Dean of Andover, RD 1, a retired farmer died in Bethesda Community Hospital, Hornell, Saturday, August 24, 1968. A native and lifelong resident of Andover, he was a son of Michael and Theresa McCormick Dean. He was a member of Blessed Sacrament Church in Andover and of its Holy Name Society. Surviving are his widow, Margaret Shine Dean; two daughters, Mrs. Howard (Theresa) McAndrew of Andover, and Mrs. Kenneth (Rita) Burdick of Scottsdale, Ariz.; and a son, George of Calimesa, Calif. and seven grandchildren. A 9:30 prayer service was held at the family home followed by a [R]equiem Mass at 10 a. m. in Blessed Sacrament Church with the Rev. John R. Shea as celebrant. Burial was in Gate of Heaven Cemetery, Andover." ${FULTON}`,
+    kind: "newspaper",
+    year: 1968,
+    branch: "dean",
+    personIds: [
+      "frank-b-dean",
+      "margaret-shine",
+      "michael-dean",
+      "teresa-m-mccormick",
+      "george-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201968/Andover%20NY%20News%201968%203022.pdf",
+    sourceIds: ["src-andover-news-1968-frank-dean"],
+    alt: "Newspaper obituary headed Frank Dean, naming his parents Michael and Theresa McCormick Dean and his son George of Calimesa, California.",
+  }),
+  record(
+    "1968_Andover_News_p8_Frank_Dean_final_illness_George_called_home.jpg",
+    {
+      id: "snap-1968-andover-news-george-called-home",
+      title: "Andover News, 8 Aug 1968, p. 8: George Dean called home",
+      caption: `Personals: "George Dean of Calimesa, California, arrived at the home of his parents, Mr. and Mrs. Frank Dean last Thursday, called here due to the illness of his father, who is a patient at the Bethesda Hospital, Hornell." ${FULTON}`,
+      kind: "newspaper",
+      year: 1968,
+      branch: "dean",
+      personIds: ["george-dean", "frank-b-dean", "margaret-shine"],
+      originalUrl:
+        "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201968/Andover%20NY%20News%201968%203381.pdf",
+      sourceIds: ["src-andover-news-1968-frank-dean"],
+      alt: "Short personals item: George Dean of Calimesa, California, arrives at his parents' home because of his father's illness.",
+    }
+  ),
+  record("1971_Olean_Times_Herald_p8_Margaret_Shine_Dean_obituary.jpg", {
+    id: "snap-1971-olean-times-herald-margaret-dean",
+    title: 'Olean Times Herald, 24 Mar 1971, p. 8: "Mrs. Frank Dean"',
+    caption: `"ANDOVER — Mrs. Margaret Dean of 1527 Andover-Wellsville Road, Andover, died in the Wellsville Nursing Home Monday (March 22, 1971) after a long illness. Mrs. Dean was born in Wellsville, a daughter of Dennis and Honora Keefe Shine. In November 1907, she married Frank Dean, who died Aug. 24, 1968. She had been a resident of Andover most of her life. Surviving are two daughters, Mrs. Howard (Teresa) McAndrew of Andover and Mrs. Kenneth (Rita) Burdick of Scottsdale, Ariz.; a son, George Dean of Calimesa, Calif.; seven grandchildren and eight grandchildren; a sister, Mrs. Leo (Mary) Anderson of Wellsville; and several nieces and nephews. Mrs. Dean was a member of the Blessed Sacrament Church of Andover and its Altar Society. … Requiem Mass at 10 a.m. at the Blessed Sacrament Church. The Rev. John R. Shea, pastor, will be the celebrant. Burial will be in Gate of Heaven Cemetery, Andover." ${FULTON}`,
+    kind: "newspaper",
+    year: 1971,
+    branch: "dean",
+    personIds: [
+      "margaret-shine",
+      "frank-b-dean",
+      "dennis-shine",
+      "honora-okeefe",
+      "george-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201971/Olean%20NY%20Times%20Herald%201971%2001092.pdf",
+    sourceIds: ["src-olean-times-herald-1971-margaret-dean"],
+    alt: "Newspaper obituary headed Mrs. Frank Dean, naming her parents Dennis and Honora Keefe Shine.",
+  }),
+  record("1875_Child_Gazetteer_Allegany_p149_Andover_Dean_entries.jpg", {
+    id: "snap-1875-gazetteer-andover-deans",
+    title: "Child's Allegany Gazetteer, 1875, p. 149: the Andover Deans",
+    caption:
+      '"DEAN, ANTHONY, (Andover,) r 35, farmer 180. DEAN, MICHAEL, (Andover,) r 35, farmer 100. Dean, Patrick, (Andover,) r 37, farmer 100. Dean, Patrick, (Andover,) r 45, farmer 100." Michael farmed 100 acres on road 35. One of the two Patrick Deans is ours; the other is Patrick A., son of Anthony P. Dean. Image: archive.org.',
+    kind: "directory",
+    year: 1875,
+    branch: "dean",
+    personIds: ["michael-dean", "patrick-dean"],
+    originalUrl:
+      "https://archive.org/details/gazetteerbusines00chil/page/n162/mode/1up",
+    sourceIds: ["src-child-gazetteer-1875-andover"],
+    alt: "Printed directory lines listing Anthony, Michael and two Patrick Deans as Andover farmers.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
+/* George, Irene and the Davis family of Hornell, Dec 2026 deep dive    */
+/* ------------------------------------------------------------------ */
+
+const HORNELL_RECORDS: Array<SnapshotAsset> = [
+  record("1937_Andover_News_p1_Davis_Dean_wedding.jpg", {
+    id: "snap-1937-andover-news-davis-dean-wedding",
+    title: 'Andover News, 23 Apr 1937, p. 1: "Davis — Dean"',
+    caption: `"A simple but pretty wedding was solemnized Saturday morning, April 17th at 7:30 o'clock at St. Ann's church in Hornell, when Miss Kathryn Davis of Hornell became the bride of George D. Dean, son of Mr. and Mrs. Frank Dean of Andover. The couple were attended by Mr. and Mrs. Leo A. Davis of Hornell, brother and sister-in-law of the bride. The bride was attired in an Oxford grey suit with powder blue accessories and wore a corsage of pink rosebuds. Her attendant wore a navy blue suit with matching accessories and wore a corsage of yellow rosebuds. After a short wedding trip, Mr. and Mrs. Dean will reside at 119 Seneca street, Hornell." ${FULTON}`,
+    kind: "newspaper",
+    year: 1937,
+    branch: "dean",
+    personIds: [
+      "george-dean",
+      "kathryn-irene-davis",
+      "leo-a-davis",
+      "frank-b-dean",
+      "margaret-shine",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201937/Andover%20NY%20News%201937%205372.pdf",
+    sourceIds: ["src-andover-news-1937-davis-dean-wedding"],
+    alt: "Newspaper wedding report headed Davis — Dean, about Miss Kathryn Davis of Hornell marrying George D. Dean at St. Ann's church.",
+  }),
+  record(
+    "1930_US_Census_Hornell_ED51-45_sh3B_Kathryn_and_Irene_Davis_57_Washington_St.jpg",
+    {
+      id: "snap-1930-census-hornell-kathryn-irene-davis",
+      title: "1930 census, Hornell: Kathryn and Irene Davis, 57 Washington St.",
+      caption: `Hornell, Ward 1, Steuben Co., ED 51-45, sheet 3B, lines 84–85 (4 Apr 1930): "Davis, Kathryn", head, owns the house ($8,000), 45, married, first married at 18, born New York, both parents born Ireland, no occupation; "— Irene", daughter, 19, single, born New York, father born New York. Kathryn is married, but no husband lives with her. Image: archive.org.`,
+      kind: "census",
+      year: 1930,
+      branch: "dean",
+      personIds: [
+        "kathryn-davis",
+        "kathryn-irene-davis",
+        "father-of-irene-davis",
+      ],
+      originalUrl:
+        "https://archive.org/details/newyorkcensus00reel1649/page/n7/mode/1up",
+      sourceIds: ["src-1930-census-hornell-davis"],
+      alt: "Handwritten 1930 census rows for Kathryn Davis, 45, and her daughter Irene, 19, on Washington Street, Hornell.",
+    }
+  ),
+  record(
+    "1930_US_Census_Hornell_ED51-45_sh2B_Leo_A_Davis_55_Washington_St.jpg",
+    {
+      id: "snap-1930-census-hornell-leo-davis",
+      title: "1930 census, Hornell: Leo A. Davis, 55 Washington St.",
+      caption: `Hornell, Ward 1, ED 51-45, sheet 2B, lines 91–93 (3 Apr 1930): "Davis, Leo A", head, rents for $30, 24, married at 21, born New York of New York-born parents, silk weaver at the silk mills; Hellen E., wife, 31; Mary E., daughter, 2. Leo was Irene's brother and lived in the other half of his mother's double house. Image: archive.org.`,
+      kind: "census",
+      year: 1930,
+      branch: "dean",
+      personIds: ["leo-a-davis", "father-of-irene-davis"],
+      originalUrl:
+        "https://archive.org/details/newyorkcensus00reel1649/page/n5/mode/1up",
+      sourceIds: ["src-1930-census-hornell-davis"],
+      alt: "Handwritten 1930 census rows for Leo A. Davis, a silk weaver, with his wife and daughter on Washington Street, Hornell.",
+    }
+  ),
+  record(
+    "1928_Evening_Tribune_Times_p3_Katherine_Davis_buys_57_Washington_St.jpg",
+    {
+      id: "snap-1928-hornell-tribune-davis-buys-house",
+      title:
+        'Evening Tribune-Times, 31 Aug 1928, p. 3: "Mrs. Davis Buys House"',
+      caption: `"Mrs. Katherine Davis has purchased the two family house at No. 57 Washington street from N. J. Travis, who has moved to No. 101 Seneca street. The deal was closed this week and both families have taken possession." ${FULTON}`,
+      kind: "newspaper",
+      year: 1928,
+      branch: "dean",
+      personIds: ["kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Hornell%20NY%20Evening%20Tribune/Hornell%20NY%20Evening%20Tribune%201928/Hornell%20NY%20Evening%20Tribune%201928%20-%202219.pdf",
+      sourceIds: ["src-hornell-tribune-1928-katherine-davis"],
+      alt: "Short newspaper item headed Mrs. Davis Buys House.",
+    }
+  ),
+  record(
+    "1928_Evening_Tribune_Times_p5_Katherine_Davis_Carlton_rooming_house_sale.jpg",
+    {
+      id: "snap-1928-hornell-tribune-carlton-rooming-house",
+      title:
+        "Evening Tribune-Times, 20 Feb 1928, p. 5: the Carlton rooming house",
+      caption: `"Two Business Deals Are Being Negotiated. Carlton Rooming House and Sims Flatiron Store May Change Hands in Few Days. … The sale of the Carlton rooming house at No. 75 Broadway by the present proprietress, Mrs. Katherine Davis to Mrs. A. C. Collier, has been under consideration for several days. … Another deal … is for the sale of the cigar store of Earl Sims and George Schutt in the 'flatiron' point. Mrs. Davis, who is making ready to sell the rooming house, is the prospective buyer. Her two sons will operate the store if acquired." Likely Irene's mother: two sons fit Leo and Merlin, and she bought 57 Washington St. six months later. ${FULTON}`,
+      kind: "newspaper",
+      year: 1928,
+      branch: "dean",
+      personIds: ["kathryn-davis", "leo-a-davis", "merlin-j-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Hornell%20NY%20Evening%20Tribune/Hornell%20NY%20Evening%20Tribune%201928/Hornell%20NY%20Evening%20Tribune%201928%20-%200446.pdf",
+      sourceIds: ["src-hornell-tribune-1928-katherine-davis"],
+      alt: "Newspaper article headed Two Business Deals Are Being Negotiated, about the sale of the Carlton rooming house by Mrs. Katherine Davis.",
+    }
+  ),
+  record(
+    "1929_Evening_Tribune_Times_p5_MJ_Davis_57_Washington_St_lost_dog.jpg",
+    {
+      id: "snap-1929-hornell-tribune-mj-davis",
+      title:
+        'Evening Tribune-Times, 10 Jan 1929, p. 5: "M. J. Davis, 57 Washington street"',
+      caption: `Classified, LOST: "Female fox-colored German police dog wearing tan harness. Reward. M. J. Davis, 57 Washington street." Kathryn Davis's house; M. J. is most likely her son Merlin J. Davis, not Irene's father. ${FULTON}`,
+      kind: "newspaper",
+      year: 1929,
+      branch: "dean",
+      personIds: ["merlin-j-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201929/Hornell%20NY%20Evening%20Tribune%20Times%201929%2000039_2.pdf",
+      sourceIds: ["src-hornell-tribune-1929-1930-davis"],
+      alt: "Two-line lost-dog advertisement signed M. J. Davis, 57 Washington street.",
+    }
+  ),
+  record(
+    "1929_Evening_Tribune_Times_Merlin_Davis_of_Andover_home_Washington_St.jpg",
+    {
+      id: "snap-1929-hornell-tribune-merlin-davis",
+      title: "Evening Tribune-Times, 21 Jun 1929: Merlin Davis",
+      caption: `Personals: "Merlin Davis of Andover spent yesterday at his home in Washington street." A week earlier: "Merlin Davis, who is working in Wellsville has returned after a visit at his home in this city." ${FULTON}`,
+      kind: "newspaper",
+      year: 1929,
+      branch: "dean",
+      personIds: ["merlin-j-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201929/Hornell%20NY%20Evening%20Tribune%20Times%201929%2000837_2.pdf",
+      sourceIds: ["src-hornell-tribune-1929-1930-davis"],
+      alt: "One-line personals item about Merlin Davis of Andover visiting his home on Washington Street.",
+    }
+  ),
+  record("1930_Evening_Tribune_Times_p3_Irene_Davis_seriously_ill.jpg", {
+    id: "snap-1930-hornell-tribune-irene-ill",
+    title: "Evening Tribune-Times, 5 Apr 1930, p. 3: Irene Davis ill",
+    caption: `"Miss Irene Davis of 57 Washington street is seriously ill at her home." On 26 Mar 1930: "Miss Irene Davis is confined to her home, 57 Washington street by illness." The census taker called the day before this item; Irene, 19, had no occupation. ${FULTON}`,
+    kind: "newspaper",
+    year: 1930,
+    branch: "dean",
+    personIds: ["kathryn-irene-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201933/Hornell%20NY%20Evening%20Tribune%20Times%201933%2000978_2.pdf",
+    sourceIds: ["src-hornell-tribune-1929-1930-davis"],
+    alt: "One-line personals item: Miss Irene Davis of 57 Washington street is seriously ill at her home.",
+  }),
+  record(
+    "1932_Evening_Tribune_Times_p6_Kathryn_Davis_house_fire_Washington_St.jpg",
+    {
+      id: "snap-1932-hornell-tribune-davis-fire",
+      title:
+        "Evening Tribune-Times, 13 Aug 1932, p. 6: fire at the Davis house",
+      caption: `"Fire Wrecks Home While Owner Seeks To Sell It Out Of Town. Double House Owned by Mrs. Kathryn Davis Scene of Bad Fire. While Mrs. Kathryn Davis of 57 Washington street was in Dansville today trying to sell her house, the local fire department was at the house trying to save it from total destruction. Damage estimated at $2,000 resulted from the blaze before the firemen got it under control. The fire is believed to have originated in an upstairs bedroom from which it spread to the attic and across the attic to the other side of the house. The house is occupied by Mrs. Davis on one side and by her son, Leo Davis and family, on the other. … During the height of the fire neighbors assisted in rescuing much of the furniture. … Police spent a busy twenty minutes tying green tags on the cars while the crowd watched Mrs. Kathryn Davis' home burn at 55-57 Washington." ${FULTON}`,
+      kind: "newspaper",
+      year: 1932,
+      branch: "dean",
+      personIds: ["kathryn-davis", "leo-a-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201932/Hornell%20NY%20Evening%20Tribune%20Times%201932%2001030_1.pdf",
+      sourceIds: ["src-hornell-tribune-1932-davis-fire"],
+      alt: "Newspaper article headed Fire Wrecks Home While Owner Seeks To Sell It Out Of Town.",
+    }
+  ),
+  record("1944_Andover_News_p3_Sgt_George_Dean_USMC_Terminal_Island.jpg", {
+    id: "snap-1944-andover-news-george-dean-usmc",
+    title: "Andover News, 3 Aug 1944, p. 3: Sgt. George Dean, USMC",
+    caption: `From the paper's list of service addresses for Andover men: "Sgt. George Dean, USMC, Marine Guard, USN Disciplinary Barracks, N.O.B. Terminal Island, San Pedro, Calif." ${FULTON}`,
+    kind: "newspaper",
+    year: 1944,
+    branch: "dean",
+    personIds: ["george-dean"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208449.pdf",
+    sourceIds: ["src-andover-news-george-dean-usmc"],
+    alt: "Service address listing for Sgt. George Dean, USMC, Marine Guard at Terminal Island, California.",
+  }),
+  record("1975_Andover_News_p3_George_Dean_1945_USS_Solace_San_Diego.jpg", {
+    id: "snap-1945-andover-news-george-dean-solace",
+    title: "Andover News, 1945 (reprinted 1975): George Dean on the USS Solace",
+    caption: `From the "30 Years Ago" column (20 Aug 1975, p. 3), reprinting August 1945: "Word has been received that Sgt. George Dean USMC, arrived July 22 on the USS Salace [Solace] Hospital Ship from South Pacific. He was transferred to the US Naval Hospital at San Diego, Calif., for medical treatment. He enlisted in the Marines on January 1, 1941." ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "dean",
+    personIds: ["george-dean"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201975/Andover%20NY%20News%201975%205600.pdf",
+    sourceIds: ["src-andover-news-george-dean-usmc"],
+    alt: "Newspaper paragraph reporting Sgt. George Dean's arrival on the hospital ship Solace from the South Pacific.",
+  }),
+  record("1975_Andover_News_p5_George_Dean_1945_Marine_Corps_discharge.jpg", {
+    id: "snap-1945-andover-news-george-dean-discharge",
+    title: "Andover News, 15 Nov 1945 (reprinted 1975): George Dean discharged",
+    caption: `From a retrospective column (3 Dec 1975, p. 5), reprinting 15 Nov 1945: "Sgt. George Dean arrived home this week being discharged from the U. S. Marine Corps after five years service, 30 months of which was spent overseas in the South Pacific Area. After visiting his parents, Mr. and Mrs. Frank Dean, he expects to return to Los Angeles, Calif., next month, where he has a position." ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "dean",
+    personIds: ["george-dean", "frank-b-dean", "margaret-shine"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201975/Andover%20NY%20News%201975%205713.pdf",
+    sourceIds: ["src-andover-news-george-dean-usmc"],
+    alt: "Newspaper paragraph: Sgt. George Dean home after five years in the Marine Corps, 30 months in the South Pacific.",
+  }),
+  record("1947_Andover_News_p8_George_Dean_of_Los_Angeles_visits_parents.jpg", {
+    id: "snap-1947-andover-news-george-dean-visit",
+    title: "Andover News, 3 Apr 1947, p. 8: George Dean of Los Angeles",
+    caption: `"George Dean of Los Angeles, Calif., is spending two weeks' vacation with his parents, Mr. and Mrs. Frank Dean, also his sisters, Mrs. Howard McAndrew and Mrs. Kenneth Burdick of Olean." ${FULTON}`,
+    kind: "newspaper",
+    year: 1947,
+    branch: "dean",
+    personIds: [
+      "george-dean",
+      "frank-b-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201947/Andover%20NY%20News%201947%209061.pdf",
+    sourceIds: ["src-andover-news-george-dean-california"],
+    alt: "Personals item: George Dean of Los Angeles visiting his parents and sisters.",
+  }),
+  record(
+    "1948_Andover_News_p8_Frank_B_Dean_visits_son_George_Los_Angeles.jpg",
+    {
+      id: "snap-1948-andover-news-frank-visits-george",
+      title: "Andover News, 18 Mar 1948, p. 8: Frank B. Dean in Los Angeles",
+      caption: `"Frank B. Dean in company wtih his daughter, Mrs. Kenneth Burdic[k] of Olean, returned last Wednesday from Los Angeles, California, where they passed three weeks visiting their son and brother, George Dean." ${FULTON}`,
+      kind: "newspaper",
+      year: 1948,
+      branch: "dean",
+      personIds: ["frank-b-dean", "george-dean", "rita-l-dean"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201948/Andover%20NY%20News%201948%2019275.pdf",
+      sourceIds: ["src-andover-news-george-dean-california"],
+      alt: "Personals item: Frank B. Dean returns from three weeks visiting his son George in Los Angeles.",
+    }
+  ),
+  record(
+    "1949_Andover_News_p1_George_Dean_Andover_potatoes_in_California.jpg",
+    {
+      id: "snap-1949-andover-news-george-potatoes",
+      title:
+        'Andover News, 26 May 1949, p. 1: "Andover Potatoes Growing in California"',
+      caption: `"A letter was received this week from George Dean, son of Mr. and Mrs. Frank Dean, who resides in California, with a picture of potato vines enclosed. The letter in part says: ‘My father sent me some red seed potatoes last winter and I planted them the 10th of March. The tops are now above my knees. Thought you might be interested in seeing what Andover potatoes will do out here.’ The date of the letter was May 11." ${FULTON}`,
+      kind: "newspaper",
+      year: 1949,
+      branch: "dean",
+      personIds: ["george-dean", "frank-b-dean"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201949/Andover%20NY%20News%201949%209576.pdf",
+      sourceIds: ["src-andover-news-george-dean-california"],
+      alt: "Front-page newspaper item headed Andover Potatoes Growing in California, quoting George Dean's letter.",
+    }
+  ),
+  record(
+    "1950_Andover_News_p8_Mr_and_Mrs_George_Dean_return_to_California.jpg",
+    {
+      id: "snap-1950-andover-news-mr-mrs-george-dean",
+      title: "Andover News, 21 Sep 1950, p. 8: Mr. and Mrs. George Dean",
+      caption: `"Mr. and Mrs. George Dean left for their home in California Saturday after having spent the past two weeks visiting his parents, Mr. and Mrs. Frank B. Dean." Irene was in Hornell, separated, that April, so this Mrs. George Dean was evidently a second wife; she is never named. ${FULTON}`,
+      kind: "newspaper",
+      year: 1950,
+      branch: "dean",
+      personIds: ["george-dean", "frank-b-dean"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201950/Andover%20NY%20News%201950%209799.pdf",
+      sourceIds: ["src-andover-news-george-dean-california"],
+      alt: "Personals item: Mr. and Mrs. George Dean leave for their home in California after visiting his parents.",
+    }
+  ),
+  record("1952_Andover_News_p8_George_Dean_and_family_Los_Angeles.jpg", {
+    id: "snap-1952-andover-news-george-dean-family",
+    title:
+      "Andover News, Sept. 1952, p. 8: George Dean and family, Los Angeles",
+    caption: `11 Sep 1952: "Mr. and Mrs. Howard E. McAndrew left Saturday for Los Angeles, Calif., to visit her brother Mr. and Mrs. George Dean and family." 25 Sep: they "returned Saturday from a two weeks visit with her brother, Mr. and Mrs. George Dean of Los Angeles, California." ${FULTON}`,
+    kind: "newspaper",
+    year: 1952,
+    branch: "dean",
+    personIds: ["george-dean", "teresa-ann-dean"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201952/Andover%20NY%20News%201952%200293.pdf",
+    sourceIds: ["src-andover-news-george-dean-california"],
+    alt: "Personals item: the McAndrews leave to visit Mr. and Mrs. George Dean and family in Los Angeles.",
+  }),
+  record("1964_Andover_News_p10_Mr_and_Mrs_George_Dean_of_Calimesa.jpg", {
+    id: "snap-1964-andover-news-george-dean-calimesa",
+    title: "Andover News, 9 Jul 1964, p. 10: George Dean of Calimesa",
+    caption: `"Mr. and Mrs. George Dean left for their home in Calimesa, Calif., Monday, after spending the past two weeks visiting at the homes of his parents, Mr. and Mrs. Frank B. Dean and sister, Mr. and Mrs. Howard E. McAndrew." He lived at Calimesa, Riverside Co., from at least 1964 to 1976. ${FULTON}`,
+    kind: "newspaper",
+    year: 1964,
+    branch: "dean",
+    personIds: ["george-dean", "frank-b-dean", "teresa-ann-dean"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201964/Andover%20NY%20News%201964%201679.pdf",
+    sourceIds: ["src-andover-news-george-dean-california"],
+    alt: "Personals item: Mr. and Mrs. George Dean return to Calimesa, California, after visiting his parents.",
+  }),
+  record(
+    "1971_Andover_News_p8_George_Dean_Calimesa_mother_Margaret_death.jpg",
+    {
+      id: "snap-1971-andover-news-george-mother-death",
+      title:
+        "Andover News, 1 Apr 1971, p. 8: called home by their mother's death",
+      caption: `"Mrs. Kenneth Burdick of Scotsdale, Arizona and George Dean of Calimesa, California, have returned to their home after being called to Andover by the death of their mother, Mrs. Margaret Dean." ${FULTON}`,
+      kind: "newspaper",
+      year: 1971,
+      branch: "dean",
+      personIds: ["george-dean", "rita-l-dean", "margaret-shine"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201971/Andover%20NY%20News%201971%204605.pdf",
+      sourceIds: ["src-andover-news-george-dean-california"],
+      alt: "Personals item: George Dean and his sister return home after their mother's death.",
+    }
+  ),
+  record("1968_Andover_News_p8_Frank_B_Dean_funeral_out_of_town_mourners.jpg", {
+    id: "snap-1968-andover-news-frank-dean-mourners",
+    title:
+      "Andover News, 29 Aug 1968, p. 8: mourners at Frank B. Dean's funeral",
+    caption: `"Miss Catherine Shine, Mrs. Helen LaChance and childen, Mrs. Gertrude O'Brien, Walter Shine, Bernard Shine, Mr. and Mrs. Charles Shine, Mr. and Mrs. Harold Keough, Mr. and Mrs. Charles Dean, Leo Anderson and Joseph Anderson, all of Wellsville, N Y. and Mr. and Mrs. Francis Dean of Honell, N. Y., and Mr. and Mrs. David Dean of Corning, N, Y. and Mr. and Mrs. Maynard Burrows of Portville, N. Y,. were among those from out-of-town who attended the funeral of Frank B. Dean on Tuesday." The Shines and Andersons were Margaret's family; David Dean of Corning is likely Frank's grandson David. ${FULTON}`,
+    kind: "newspaper",
+    year: 1968,
+    branch: "dean",
+    personIds: ["frank-b-dean", "david-phillip-dean"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201968/Andover%20NY%20News%201968%203384.pdf",
+    sourceIds: ["src-andover-news-1968-frank-dean-mourners"],
+    alt: "Personals item listing out-of-town mourners at Frank B. Dean's funeral, among them Mr. and Mrs. David Dean of Corning.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
+/* Kieff, McGill and McAuliffe records, Dec 2026 deep dive            */
+/* ------------------------------------------------------------------ */
+
+const KIEFF_RECORDS: Array<SnapshotAsset> = [
+  record("1912_Canisteo_Times_Kieff_McGill_wedding.jpg", {
+    id: "snap-1912-canisteo-times-kieff-mcgill-wedding",
+    title: 'Canisteo Times, 17 Jan 1912: "Kieff-McGill"',
+    caption: `Rexville column: "The marriage of Miss Mary McGill and Lagouri Kieff took place Wednesday morning at St. Mary's church. Miss Mary Campbell, cousin of the bride acted as bride's maid, and Harry Kieff, brother of the groom was best man. A large wedding was given in their honor at the home of the bride's parents, Mr. and Mrs. Jas. McGill. They moved immediately to their furnished home in Jasper, where they have rented a farm for the coming season. The young couple have the congratulations of their many friends." ${FULTON}`,
+    kind: "newspaper",
+    year: 1912,
+    branch: "green-kieff",
+    personIds: [
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "james-j-mcgill",
+      "rose-anne-hamilton",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201912-1913/Canisteo%20NY%20Times%201912-1913%20-%200025.pdf",
+    sourceIds: ["src-canisteo-times-1912-kieff-mcgill-wedding"],
+    alt: "Newspaper item headed Kieff-McGill, reporting the wedding of Mary McGill and Lagouri Kieff at St. Mary's church.",
+  }),
+  record("1920_Canisteo_Times_p6_Michael_Mary_OKieff_golden_wedding.jpg", {
+    id: "snap-1920-canisteo-times-okieff-golden-wedding",
+    title:
+      'Canisteo Times, 18 Aug 1920, p. 6: "Golden Wedding of Mr. and Mrs. O\'Kieff"',
+    caption: `"The golden wedding anniversary of Mr. and Mrs. Michael O'Kieff of Rexville, N. Y., was oserved at their home, Wednesday, August 11. Mr. O'Kieff was born in Ogdensburg, N. Y., in 1843, removing to Canandaigua, N. Y., and after a short time there came with his parents to Rexville. Mrs. O'Kieff was born at Sartwell, Pa., in 1847, a daughter of Mr. and Mrs. McAuliff of that place. The young couple were maried at Sartwell in 1870 by the Rev. Peter Patterson, the pastor of the bride. Wednesday morning a solemn mass was celebrated for the jubilarians in their parish church at Rexville … At eleven o'clock a breakfast was served at the home for the happy couple, their children and grand children and visiting clergy. The celebration was attended by the following children: Frank and wife of Bradford, Pa., Harry of Pittsburg, Edwin and Liguori and wife of Rexville, Margaret of New York, and Mrs. Talbot and daughter Marion of Providence, R. I. … Six children offered felicitations while six others have gone to their eternal rest." ${FULTON}`,
+    kind: "newspaper",
+    year: 1920,
+    branch: "green-kieff",
+    personIds: [
+      "michael-okieff",
+      "mary-c-mcauliffe",
+      "legouri-michael-kieff",
+      "michael-mcauliffe",
+      "bridget-regan",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201920-1921/Canisteo%20NY%20Times%201920-1921%20-%200267.pdf",
+    sourceIds: ["src-canisteo-times-1920-okieff-golden-wedding"],
+    alt: "Newspaper article headed Golden Wedding of Mr. and Mrs. O'Kieff, under the Rexville column.",
+  }),
+  record("1924_Canisteo_Times_p1_Michael_OKieff_obituary.jpg", {
+    id: "snap-1924-canisteo-times-michael-okieff",
+    title: "Canisteo Times, 23 Oct 1924, p. 1: Michael O'Kieff",
+    caption: `"Michael O'Kieff Dies at Home in Rexvile. Michael O'Kieff, 81 years old, a pioneer settler of Rexville, died Sunday morning at his home in that village. He was born in Ogdensburg, N. Y. He removed with his parents to Rexville early in the fifties. He was a devout member of St. Mary's church of that place and an esteemed farmer. He leaves his wife and four sons: Frank G., of Bradford, Pa., Edward LaGorie and Henry O'Kieff of Rexville; and 2 daughters, Miss Margaret O'Kieff and Mrs. Mary Talbot,, both of New York. Funeral services were held from the late home Tuesday morning at 9:3[0] o'clock and a half hour later from St. Mary's church. Interment in St. Mary's cemetery." ${FULTON}`,
+    kind: "newspaper",
+    year: 1924,
+    branch: "green-kieff",
+    personIds: [
+      "michael-okieff",
+      "mary-c-mcauliffe",
+      "legouri-michael-kieff",
+      "dennis-okeeffe",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201924-1925/Canisteo%20NY%20Times%201924-1925%20-%200504.pdf",
+    sourceIds: ["src-canisteo-times-1924-michael-okieff"],
+    alt: "Front-page newspaper obituary headed Michael O'Kieff Dies at Home in Rexville.",
+  }),
+  record("1927_Hornell_Evening_Tribune_Times_p10_James_McGill_obituary.jpg", {
+    id: "snap-1927-hornell-tribune-james-mcgill",
+    title: "Evening Tribune-Times, 3 Jan 1927, p. 10: James McGill",
+    caption: `"James M'Gill Dies After Long Illness. Well Known Rexville Resident Dies After Prolonged Ill Health. Rexville, Dec. 31.—James McGill died at this place early Wednesday morning after a prolonged illness. He is survived by his wife and one daughter, Mrs. Ligori Kiefe, five grand children, one brother, John, of Hornell and a brother and sister of this town. The funeral will be held in St. Mary's church Friday morning and burial in St. Mary's cemetery." ${FULTON}`,
+    kind: "newspaper",
+    year: 1927,
+    branch: "green-kieff",
+    personIds: [
+      "james-j-mcgill",
+      "rose-anne-hamilton",
+      "mary-magdalene-mcgill",
+      "legouri-michael-kieff",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Hornell%20NY%20Evening%20Tribune/Hornell%20NY%20Evening%20Tribune%201927/Hornell%20NY%20Evening%20Tribune%201927%20-%200005.pdf",
+    sourceIds: ["src-hornell-tribune-1927-james-mcgill"],
+    alt: "Newspaper obituary headed James M'Gill Dies After Long Illness.",
+  }),
+  record("1927_Canisteo_Times_p3_James_McGill_death_notice.jpg", {
+    id: "snap-1927-canisteo-times-james-mcgill",
+    title: "Canisteo Times, 6 Jan 1927, p. 3: James McGill",
+    caption: `"James McGill of Greenwood died last [we]ek. He had been ill for a long time." (Faded page edge; contrast raised.) ${FULTON}`,
+    kind: "newspaper",
+    year: 1927,
+    branch: "green-kieff",
+    personIds: ["james-j-mcgill"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201926-1927/Canisteo%20NY%20Times%201926-1927%20-%200654.pdf",
+    sourceIds: ["src-hornell-tribune-1927-james-mcgill"],
+    alt: "Faded two-line death notice for James McGill of Greenwood.",
+  }),
+  record(
+    "1930_Canisteo_Times_p5_Wileyville_Rose_Ann_McGill_and_Mary_Kieff_ill.jpg",
+    {
+      id: "snap-1930-canisteo-times-rose-ann-mcgill-ill",
+      title: 'Canisteo Times, 17 Apr 1930, p. 5: "both of whom are very ill"',
+      caption: `Wileyville column (heading and item from the same column): "Miss Rosetta McGill spent Saturday night at Ligori Keife's on Irish Hill helping care for Mrs. Keefe and he rmother, Mrs. Roseanna McGill both of whom are very ill." ${FULTON}`,
+      kind: "newspaper",
+      year: 1930,
+      branch: "green-kieff",
+      personIds: [
+        "rose-anne-hamilton",
+        "mary-magdalene-mcgill",
+        "legouri-michael-kieff",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201930-1931/Canisteo%20NY%20Times%201930-1931%20-%200125.pdf",
+      sourceIds: ["src-canisteo-times-1930-rose-ann-mcgill"],
+      alt: "Country-column item: Miss Rosetta McGill helps care for Mrs. Keefe and her mother, Mrs. Roseanna McGill, on Irish Hill.",
+    }
+  ),
+  record("1934_Canisteo_Times_p4_Mary_C_OKieff_obituary.jpg", {
+    id: "snap-1934-canisteo-times-mary-okieff",
+    title: "Canisteo Times, 26 Apr 1934, p. 4: Mrs. Michael O'Kieff",
+    caption: `"Mrs. Michael O'Kieff of Rexville Passed Away. Mrs. Mary C. O'Kieff, wife of the late Michael O'Kieff, prominent residents of Rexville, died at her home in that place on Thursday. She had been ill for several months. She had been a resident of Rexville for 65 years. She was a devout member of St. Mary's Catholic church. She was widely known and highly respected. She leaves 5 children: Mrs. Mary Talbot and Miss Margaret O'Kieff of New York; Harry O'Kieff, Genesee; and Edmond and Leguorea O'Kieff of Rexville. A requiem mass was celebrated at St. Mary's church Monday morning by Father Cannan. Burial was made in St. Mary's cemetery." ${FULTON}`,
+    kind: "newspaper",
+    year: 1934,
+    branch: "green-kieff",
+    personIds: ["mary-c-mcauliffe", "michael-okieff", "legouri-michael-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201934-1935/Canisteo%20NY%20Times%201934-1935%20-%200139.pdf",
+    sourceIds: ["src-canisteo-times-1934-mary-okieff"],
+    alt: "Newspaper obituary headed Mrs. Michael O'Kieff of Rexville Passed Away.",
+  }),
+  record("1934_Canisteo_Times_p4_Mary_OKieff_funeral_Rexville_column.jpg", {
+    id: "snap-1934-canisteo-times-mary-okieff-funeral",
+    title: 'Canisteo Times, 26 Apr 1934, p. 4: "Funeral of Mrs. Kieffe"',
+    caption: `Rexville column: "The funeral of Mrs. Michael Kieffe who died Thursday was held from her late home Monday morning at 10:00 o'clock. Requiem mass was celebrated by Rev. Wm. Cannan assisted by Rev. C. A. Silke. A number of relatives from Olean, Bradford and Coudersport attended the funeral. Mrs. Kieffe was among the oldest residents of this community and is survived by three sons and two daughters. Burial was in St. Mary's cemetery." Further down: "Miss Marion Talbot of Brooklyn came Sunday to attend the funeral of her grandmother, Mrs. Keiffe." ${FULTON}`,
+    kind: "newspaper",
+    year: 1934,
+    branch: "green-kieff",
+    personIds: ["mary-c-mcauliffe"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201934-1935/Canisteo%20NY%20Times%201934-1935%20-%200139.pdf",
+    sourceIds: ["src-canisteo-times-1934-mary-okieff"],
+    alt: "Rexville column with the item Funeral of Mrs. Kieffe.",
+  }),
+  record("1934_Canisteo_Times_p2_Mary_OKieff_will_probate.jpg", {
+    id: "snap-1934-canisteo-times-mary-okieff-will",
+    title: "Canisteo Times, 10 May 1934, p. 2: Mary O'Kieff's will",
+    caption: `"Surrogate. The will of Mary O'Kieff of West Union was admitted for probate by Judge John C. Wheeler at Bath and letters issued to Mark K. Talbot and Mary O'Kieff. The estate is $2,000 realty and more than $5,000 personalty. A residence in the village of Rexville is willed jointly to her son, Harry and daughter, Margaret O'Kieff, monies, stocks bonds and other securities are willed equally to the daughter Margaret, and her sister Mary K. Talbot. Liguori M. O'Kieff, a grandson of the testatrix, is willed $350 and Marion Talbot, a granddaughter, $400. The residue of the property is divided with a son, Edmond D. O'Kieff, and the children of Liguori O'Kieff." ${FULTON}`,
+    kind: "newspaper",
+    year: 1934,
+    branch: "green-kieff",
+    personIds: [
+      "mary-c-mcauliffe",
+      "legouri-michael-kieff",
+      "margaret-teresa-kieff",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201934-1935/Canisteo%20NY%20Times%201934-1935%20-%200153.pdf",
+    sourceIds: ["src-canisteo-times-1934-mary-okieff-will"],
+    alt: "Newspaper Surrogate column item on the probate of Mary O'Kieff's will.",
+  }),
+  record("1938_Canisteo_Times_p5_Greenwood_class_of_1938_Margaret_Kieff.jpg", {
+    id: "snap-1938-canisteo-times-greenwood-class",
+    title: "Canisteo Times, 23 Jun 1938, p. 5: Greenwood's class of 1938",
+    caption: `"Greenwood to Hold Exercises Monday. Three Honor Students in Class of 8. … Members of the Senior class are: President, Elizabeth McCormick, honor student; vice-president, J. D. Armstrong, editor of the school paper; treasurer, Louise Mahoney, honor student; secretary, Rachel Teribury and highest honor student; Dorothy Vanderhoef, Margaret Kieff, Beatrice McCarthy and Donald McNeill. The seniors will start for Washington with representatives of Jasper school Tuesday morning, June 28." The baccalaureate preacher was Rev. Raymond Lynd, pastor of St. Mary's, Rexville. ${FULTON}`,
+    kind: "newspaper",
+    year: 1938,
+    branch: "green-kieff",
+    personIds: ["margaret-teresa-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201938-1939/Canisteo%20NY%20Times%201938-1939%20-%200199.pdf",
+    sourceIds: ["src-canisteo-times-1938-greenwood-class"],
+    alt: "Newspaper article headed Greenwood to Hold Exercises Monday, listing the eight members of the senior class including Margaret Kieff.",
+  }),
+  record("1938_Canisteo_Times_p3_Greenwood_commencement_Margaret_Kieff.jpg", {
+    id: "snap-1938-canisteo-times-greenwood-commencement",
+    title: 'Canisteo Times, 30 Jun 1938, p. 3: "Commencement at Greenwood"',
+    caption: `"GREENWOOD, N. Y., June 28.—The Central school commencement exercises were held in the school auditorium Monday evening, June 27 with the following class members receiving diplomas presented by president of the board of education M. L. Brundage; Elizabeth McCormick, president, J. D. Armstrong, vice-president, Rachel M. Teribury, secretary; Louise M. Mahoney, treasurer; Margaret I. Kieff, Beatrice I. McCarthy, Donald M. McNeill and Dorothy Vanderhoef. … The auditorium seating capacity was taxed to take care of the parents and friends of the class." Her middle initial is printed "I.", not "T.". ${FULTON}`,
+    kind: "newspaper",
+    year: 1938,
+    branch: "green-kieff",
+    personIds: ["margaret-teresa-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201938-1939/Canisteo%20NY%20Times%201938-1939%20-%200205.pdf",
+    sourceIds: ["src-canisteo-times-1938-greenwood-class"],
+    alt: "Newspaper article headed Commencement at Greenwood, listing Margaret I. Kieff among the graduates.",
+  }),
+  record("1938_Canisteo_Times_p3_Greenwood_class_party_Margaret_Kieff.jpg", {
+    id: "snap-1938-canisteo-times-greenwood-class-party",
+    title: "Canisteo Times, 29 Dec 1938, p. 3: the class of 1938 at Christmas",
+    caption: `"Many Reunions at Greenwood. … Mrs. Stanley Murray entertained with a Christmas party for the graduating class of which she was advisor at her home Thursday evening. Games and refreshments were enjoyed by all. Among those present were: Miss Betty McCormick, Donald McNeill, Carol Bassett, Margaret Kieff." ${FULTON}`,
+    kind: "newspaper",
+    year: 1938,
+    branch: "green-kieff",
+    personIds: ["margaret-teresa-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201938-1939/Canisteo%20NY%20Times%201938-1939%20-%200449.pdf",
+    sourceIds: ["src-canisteo-times-1938-greenwood-class"],
+    alt: "Newspaper item about a Christmas party for Greenwood's graduating class, naming Margaret Kieff.",
+  }),
+  record(
+    "1953_Canisteo_Times_p8_Margaret_Greene_of_Corning_visits_parents.jpg",
+    {
+      id: "snap-1953-canisteo-times-margaret-greene-corning",
+      title:
+        "Canisteo Times, 20 Aug 1953, p. 8: Mrs. Margaret Greene of Corning",
+      caption: `"Mrs. Craig Smith, of West Union and Mrs. Margaret Greene, of Corning visited her parents, Mr. and Mrs. L. M. Kieff of Maple street, last week." ${FULTON}`,
+      kind: "newspaper",
+      year: 1953,
+      branch: "green-kieff",
+      personIds: [
+        "margaret-teresa-kieff",
+        "legouri-michael-kieff",
+        "mary-magdalene-mcgill",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201952-1953/Canisteo%20NY%20Times%201952-1953%20-%200739.pdf",
+      sourceIds: ["src-canisteo-times-1953-kieff-family"],
+      alt: "Personals item: Mrs. Margaret Greene of Corning visits her parents, Mr. and Mrs. L. M. Kieff.",
+    }
+  ),
+  record("1953_Canisteo_Times_p4_Legouri_Kieff_Christmas_hosts.jpg", {
+    id: "snap-1953-canisteo-times-kieff-christmas",
+    title: 'Canisteo Times, 31 Dec 1953, p. 4: "Christmas Hosts"',
+    caption: `"Mr. and Mrs. Legouri Kieff [of] 66 Maple street held a Christm[as] party at their home Friday. A ho[li]day repast was enjoyed and g[ifts] distributed. Those present were [Mr.] and Mrs. Alex Brown, Mr. and M[rs.] Craig Lewis, Mr. and Mrs. Har[...] Coddington, Mr. and Mrs. Rich[ard] O'Brien, Mr. and Mrs. Victor Cle[ve]land, Mrs. Marion Ryan; and a[ll] 14 grandchildren." The scan cuts the right edge of the column. Margaret had married Vic Cleveland two weeks before. ${FULTON}`,
+    kind: "newspaper",
+    year: 1953,
+    branch: "green-kieff",
+    personIds: [
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "margaret-teresa-kieff",
+      "vic-i-cleveland",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201952-1953/Canisteo%20NY%20Times%201952-1953%20-%200906.pdf",
+    sourceIds: ["src-canisteo-times-1953-kieff-family"],
+    alt: "Newspaper item headed Christmas Hosts, listing the Kieffs' family guests including Mr. and Mrs. Victor Cleveland.",
+  }),
+  record(
+    "1961_Rochester_Democrat_and_Chronicle_p11A_Legouri_M_Kieff_obituary.jpg",
+    {
+      id: "snap-1961-democrat-chronicle-legouri-kieff",
+      title: "Democrat and Chronicle, 5 Feb 1961, p. 11A: Legouri M. Kieff",
+      caption: `"CANISTEO — Legouri M. Kieff, 77, of 66 Maple St., Canisteo, died at home yesterday (Feb. 4, 1961) following a long illness. A native of West Union, he resided there most of his life. He retired as a farmer 12 years ago and moved to Canisteo. Surviving are his wife, Mrs. Mary McGill Kieff; four daughters, Mrs. Victor Cleveland and Mrs. Richard O'Brien, both of Canisteo, Mrs. Alex Brown and Mrs. Craig Lewis, both of Rexville; two sons, Francis Kieff of Corning and M.Sgt. James Kieff of Laurel, Md.; one brother, Edmund Kieff of Hornell; one sister, Mrs. Margaret Skaehill of Delray Beach, Fla.; 21 grandchildren, and eight great-grandchildren. … requiem high Mass in St. Mary's Church in Rexville. Burial will be in St. Mary's Cemetery at Rexville." The two column segments are stacked. ${FULTON}`,
+      kind: "newspaper",
+      year: 1961,
+      branch: "green-kieff",
+      personIds: [
+        "legouri-michael-kieff",
+        "mary-magdalene-mcgill",
+        "margaret-teresa-kieff",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Rochester%20NY%20Democrat%20Chronicle%201949-1970/Rochester%20NY%20Democrat%20Chronicle%201961/Rochester%20NY%20Democrat%20Chronicle%201961%20-%202123.pdf",
+      sourceIds: ["src-democrat-chronicle-1961-legouri-kieff"],
+      alt: "Newspaper obituary headed Legouri M. Kieff, naming his daughter Mrs. Victor Cleveland.",
+    }
+  ),
+  record(
+    "1965_Rochester_Democrat_and_Chronicle_p9A_Mary_McGill_Kieff_obituary.jpg",
+    {
+      id: "snap-1965-democrat-chronicle-mary-kieff",
+      title: "Democrat and Chronicle, 25 Aug 1965, p. 9A: Mrs. Mary Kieff",
+      caption: `"CANISTEO—Mrs. Mary Kieff, 76, of 66 Maple St., Canisteo, died Tuesday (Aug. 24, 1965) in her home. A native of West Union, she resided most of her life in Rexville, moving to Canisteo 16 years ago. Surviving are four daughters, Mrs. Richard O'Brien and Mrs. Vic Cleveland, both of Canisteo, Mrs. Craig Lewis and Mrs. Alex Brown, both of Rexville; two sons, Francis Kieff of Corning and James Kieff with the U.S. Army at Coventry, R.I.; 24 grandchildren, and 24 great-grandchildren. The body is at the Crandall & Crandall Funeral Home in Canisteo. … requiem high Mass in St. Mary's Church in Rexville. Burial will be in St. Mary's Cemetery at Rexville." ${FULTON}`,
+      kind: "newspaper",
+      year: 1965,
+      branch: "green-kieff",
+      personIds: [
+        "mary-magdalene-mcgill",
+        "legouri-michael-kieff",
+        "margaret-teresa-kieff",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Rochester%20NY%20Democrat%20Chronicle%201949-1970/Rochester%20NY%20Democrat%20Chronicle%201965/Rochester%20NY%20Democrat%20Chronicle%201965%20a%20-%208022.pdf",
+      sourceIds: ["src-democrat-chronicle-1965-mary-kieff"],
+      alt: "Newspaper obituary headed Mrs. Mary Kieff.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Lester, the Greenes and the Wheatons, Dec 2026 deep dive           */
+/* ------------------------------------------------------------------ */
+
+const GREENE_RECORDS: Array<SnapshotAsset> = [
+  record("1941_Andover_News_p5_Greene_Kieff_wedding.jpg", {
+    id: "snap-1941-andover-news-greene-kieff-wedding",
+    title: 'Andover News, 22 May 1941, p. 5: "Greene—Kieff"',
+    caption: `"Miss Margaret Kieff, daughter of Mr. and Mrs. Ligouri Kieff of Rexville and Lester Greene, son of Mr. and Mrs. Elmer Greene of Andover were united in marriage Saturday morning at 9 o'clock, by Rev. P. C. Tracy at the Immaculate Conception rectory in Wellsville. They were attended by Veronica Bassett and Walter Manion." Saturday 17 May 1941. ${FULTON}`,
+    kind: "newspaper",
+    year: 1941,
+    branch: "green-kieff",
+    personIds: [
+      "lester-green",
+      "margaret-teresa-kieff",
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+      "legouri-michael-kieff",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201941/Andover%20NY%20News%201941%207347.pdf",
+    sourceIds: ["src-andover-news-1941-greene-kieff-wedding"],
+    alt: "Short newspaper wedding notice headed Greene—Kieff.",
+  }),
+  record("1944_Andover_News_p1_Lester_and_Montrose_Greene_photos.jpg", {
+    id: "snap-1944-andover-news-greene-brothers-photos",
+    title: 'Andover News, 9 Nov 1944, p. 1: "In Our Armed Forces"',
+    caption: `Newspaper photographs: "Pfc. LESTER L. GREENE, 32282417, Co. C, 85th Infantry, APO 345, Camp Swift, Texas" and "Pfc. MONTROSE C. GREENE, 13154552, 'C' Co., 132nd Infantry, APO 716, c/o Postmaster, San Francisco, Calif." The caption: "This week's servicemen's pictures are of Private First Class Lester L. Greene and Private First Class Montrose C. Greene, sons of Mr. and Mrs. Elmer Greene of Andover." Lester's halftone is very dark. ${FULTON}`,
+    kind: "newspaper",
+    year: 1944,
+    branch: "green-kieff",
+    personIds: [
+      "lester-green",
+      "montrose-clinton-greene",
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208375.pdf",
+    sourceIds: ["src-andover-news-lester-greene-army"],
+    alt: "Newspaper box headed In Our Armed Forces with two dark halftone photographs of Pfc. Lester L. Greene and Pfc. Montrose C. Greene in uniform.",
+  }),
+  record("1944_Andover_News_p1_Lester_and_Montrose_Greene_caption.jpg", {
+    id: "snap-1944-andover-news-greene-brothers-caption",
+    title:
+      'Andover News, 9 Nov 1944, p. 1: "sons of Mr. and Mrs. Elmer Greene"',
+    caption: `"In Our Armed Forces. This week's servicemen's pictures are of Private First Class Lester L. Greene and Private First Class Montrose C. Greene, sons of Mr. and Mrs. Elmer Greene of Andover." ${FULTON}`,
+    kind: "newspaper",
+    year: 1944,
+    branch: "green-kieff",
+    personIds: ["lester-green", "montrose-clinton-greene", "elmer-r-greene"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208375.pdf",
+    sourceIds: ["src-andover-news-lester-greene-army"],
+    alt: "Newspaper caption naming Lester L. and Montrose C. Greene as sons of Mr. and Mrs. Elmer Greene.",
+  }),
+  record("1943_Andover_News_p1_Lester_Greene_Camp_Hale_letter.jpg", {
+    id: "snap-1943-andover-news-lester-camp-hale-letter",
+    title: "Andover News, 3 Dec 1943, p. 1: Lester's letter from Camp Hale",
+    caption: `"The following letter was received by Mrs. Lester Greene of this village from her husband who has recently been granted his transfer from the Military Police to the Ski Troop Infantry: Dearest: Tomorrow is Thanksgiving. What are you folks going to do? … The snow is late here this year so they tell me. So far we have had only ten or twelve feet. … They have 7,800 mules here. I don't have anything to do with them tho. We have to carry 90-pound packs while we ski. I am in a rifle platoon and hope to stay in it. That is what I wanted. … Tell dad I bet he wishes he had what I have on my feet right now. I have a pair of shoes with rubber bottoms and leather tops. Oh yes, what do you think they have in the icebox in the mess hall—a whole deer. … Well, I am going to the Service Club with another fellow now. It is only a step from my barracks. Love, LES. P.S.—Tell the folks hello. His new address is: Pvt. Lester L. Greene, Co. C, 85th Infantry, A.P.O. 345, Camp Hale, Colorado." ${FULTON}`,
+    kind: "newspaper",
+    year: 1943,
+    branch: "green-kieff",
+    personIds: ["lester-green", "margaret-teresa-kieff", "elmer-r-greene"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201943/Andover%20NY%20News%201943%208165.pdf",
+    sourceIds: ["src-andover-news-lester-greene-army"],
+    alt: "Long newspaper column printing Lester Greene's Thanksgiving letter to his wife from Camp Hale, Colorado.",
+  }),
+  record("1942_Andover_News_p1_Corp_Lester_L_Greene_793_MP_Bn_Camp_Maxey.jpg", {
+    id: "snap-1942-andover-news-lester-mp",
+    title: "Andover News, 31 Dec 1942, p. 1: Corp. Lester L. Greene, M.P.",
+    caption: `"Word has been received by Mr. and Mrs. Elmer Greene of change in address of their sons as follows: Corp. Lester L. Greene, Co. A, 793 M. P. Bn., Camp Maxey, Texas. Pvt. Montrose C. Greene, Co. C, 4th Platoon, 13th Training Bn., Camp Wheeler, Ga." ${FULTON}`,
+    kind: "newspaper",
+    year: 1942,
+    branch: "green-kieff",
+    personIds: [
+      "lester-green",
+      "montrose-clinton-greene",
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201942/Andover%20NY%20News%201942%207688.pdf",
+    sourceIds: ["src-andover-news-lester-greene-army"],
+    alt: "Newspaper item giving the new service addresses of Corp. Lester L. Greene and Pvt. Montrose C. Greene.",
+  }),
+  record(
+    "1942_Andover_News_p7_Local_Boys_in_US_Service_Pvt_Lester_LaVern_Greene.jpg",
+    {
+      id: "snap-1942-andover-news-lester-lavern",
+      title: 'Andover News, 24 Sep 1942, p. 7: "Pvt. Lester LaVern Greene"',
+      caption: `From the paper's list of "Local Boys in U. S. Service": "Pvt. Jeane E. Greenan / Pvt. Lester LaVern Greene / Pvt. Fordyce E. Hall". His full middle name, as on his Social Security application. ${FULTON}`,
+      kind: "newspaper",
+      year: 1942,
+      branch: "green-kieff",
+      personIds: ["lester-green"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201942/Andover%20NY%20News%201942%207865.pdf",
+      sourceIds: ["src-andover-news-lester-greene-army"],
+      alt: "Lines from a printed list of Andover servicemen including Pvt. Lester LaVern Greene.",
+    }
+  ),
+  record(
+    "1944_Canisteo_Times_Rexville_Mrs_Lester_Greene_home_from_Colorado.jpg",
+    {
+      id: "snap-1944-canisteo-times-mrs-lester-greene-colorado",
+      title:
+        "Canisteo Times, 14 Sep 1944: Mrs. Lester Greene home from Colorado",
+      caption: `Rexville and West Union News: "Mrs. Lester Greene arrived home last week from Colorado, where she has been with her husband. Pfc. Greene has been transferred to a Southern camp." ${FULTON}`,
+      kind: "newspaper",
+      year: 1944,
+      branch: "green-kieff",
+      personIds: ["margaret-teresa-kieff", "lester-green"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201944-1945/Canisteo%20NY%20Times%201944-1945%20-%200294.pdf",
+      sourceIds: ["src-canisteo-times-1944-1945-lester-greene"],
+      alt: "Rexville column item: Mrs. Lester Greene home from Colorado, where she had been with her husband.",
+    }
+  ),
+  record("1944_Canisteo_Times_p8_Pfc_Lester_Greene_furlough_Camp_Swift.jpg", {
+    id: "snap-1944-canisteo-times-lester-furlough",
+    title: "Canisteo Times, 5 Oct 1944, p. 8: Lester's furlough",
+    caption: `"Pfc. Lester Greene, who has been spending a 17-day furlough with his wife and parents, last week returned to Camp Swift, Texas." ${FULTON}`,
+    kind: "newspaper",
+    year: 1944,
+    branch: "green-kieff",
+    personIds: ["lester-green", "margaret-teresa-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201944-1945/Canisteo%20NY%20Times%201944-1945%20-%200323.pdf",
+    sourceIds: ["src-canisteo-times-1944-1945-lester-greene"],
+    alt: "One-line item: Pfc. Lester Greene returns to Camp Swift after a 17-day furlough.",
+  }),
+  record("1945_Olean_Times_Herald_p7_Lester_Greene_Italian_front.jpg", {
+    id: "snap-1945-olean-times-herald-lester-italy",
+    title: "Olean Times Herald, 10 Mar 1945, p. 7: on the Italian front",
+    caption: `Men and Women in Service, Andover: "PFC. LESTER GREENE is now fighting on the Italian front, and his brother, Pfc. Montrose Greene is in the Philippines, according to word received by their parents, Mr. and Mrs. Elmer Greene." ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "green-kieff",
+    personIds: ["lester-green", "montrose-clinton-greene", "elmer-r-greene"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201945/.00332.pdf",
+    sourceIds: ["src-olean-times-herald-1945-lester-greene"],
+    alt: "Newspaper item: Pfc. Lester Greene fighting on the Italian front, his brother in the Philippines.",
+  }),
+  record(
+    "1945_Olean_Times_Herald_p7_Pfc_Lester_L_Greene_wounded_convalescing.jpg",
+    {
+      id: "snap-1945-olean-times-herald-lester-wounded",
+      title: 'Olean Times Herald, 24 Mar 1945, p. 7: "a deep shrapnel wound"',
+      caption: `"PFC. LESTER L. GREENE, [w]ho was wounded last February, [is] convalescing satisfactorily, ac[c]ording to word received by his [w]ife, Mrs Greene. Pfc. Greene received a deep [sh]rapnel wound in his right leg [w]hile fighting on the Italian front." The left edge of the column is lost in the scan. ${FULTON}`,
+      kind: "newspaper",
+      year: 1945,
+      branch: "green-kieff",
+      personIds: ["lester-green", "margaret-teresa-kieff"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201945/.00407.pdf",
+      sourceIds: ["src-olean-times-herald-1945-lester-greene"],
+      alt: "Newspaper item: Pfc. Lester L. Greene convalescing from a deep shrapnel wound in his right leg received in Italy.",
+    }
+  ),
+  record("1945_Canisteo_Times_p8_Pfc_Lester_Greene_wounded.jpg", {
+    id: "snap-1945-canisteo-times-lester-wounded",
+    title: 'Canisteo Times, 5 Apr 1945, p. 8: "her husband … has been wounded"',
+    caption: `"Mrs Margaret K. Greene has received word that her husband, Pfc. Lester Greene, has been wounded in action." ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "green-kieff",
+    personIds: ["margaret-teresa-kieff", "lester-green"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201944-1945/Canisteo%20NY%20Times%201944-1945%20-%200532.pdf",
+    sourceIds: ["src-canisteo-times-1944-1945-lester-greene"],
+    alt: "One-line item: Mrs. Margaret K. Greene learns her husband Pfc. Lester Greene has been wounded in action.",
+  }),
+  record(
+    "1945_Andover_News_p8_Lester_Greene_wife_daughter_Linda_visit_Kieffs.jpg",
+    {
+      id: "snap-1945-andover-news-lester-linda-kieffs",
+      title: 'Andover News, 19 Jul 1945, p. 8: "and daughter Linda"',
+      caption: `"Mr. and Mrs. Lester Greene and daughter Linda passed Sunday with her parents, Mr. and Mrs. Ligouri Kieff of Rexville." ${FULTON}`,
+      kind: "newspaper",
+      year: 1945,
+      branch: "green-kieff",
+      personIds: [
+        "lester-green",
+        "margaret-teresa-kieff",
+        "linda-a-green",
+        "legouri-michael-kieff",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201945/Andover%20NY%20News%201945%208773.pdf",
+      sourceIds: ["src-andover-news-1945-1946-lester-linda"],
+      alt: "Personals item: Mr. and Mrs. Lester Greene and daughter Linda visit her parents, the Ligouri Kieffs of Rexville.",
+    }
+  ),
+  record("1945_Andover_News_p9_Pfc_Lester_Green_home_discharged.jpg", {
+    id: "snap-1945-andover-news-lester-discharged",
+    title: "Andover News, 15 Nov 1945, p. 9: home, discharged",
+    caption: `"Pfc. Lester Green arrived home Sunday, discharged from the Army after four years' service." Likely him: the spelling is Green and no family is named. Sunday was 11 Nov 1945. ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "green-kieff",
+    personIds: ["lester-green"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201945/Andover%20NY%20News%201945%208799.pdf",
+    sourceIds: ["src-andover-news-1945-1946-lester-linda"],
+    alt: "One-line item: Pfc. Lester Green arrives home, discharged from the Army.",
+  }),
+  record(
+    "1946_Andover_News_p8_Lester_Greene_daughter_Linda_of_Wellsville.jpg",
+    {
+      id: "snap-1946-andover-news-lester-linda-wellsville",
+      title: "Andover News, 14 Mar 1946, p. 8: Lester and Linda of Wellsville",
+      caption: `"Lester Greene and daughter Linda of Wellsville are spending a few days with his parents, Mr. and Mrs. Elmer Greene while Mrs. Greene is in the Jones Memorial hospital." ${FULTON}`,
+      kind: "newspaper",
+      year: 1946,
+      branch: "green-kieff",
+      personIds: [
+        "lester-green",
+        "linda-a-green",
+        "elmer-r-greene",
+        "edythe-cora-wheaton",
+        "margaret-teresa-kieff",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201946/Andover%20NY%20News%201946%208968.pdf",
+      sourceIds: ["src-andover-news-1945-1946-lester-linda"],
+      alt: "Personals item: Lester Greene and daughter Linda of Wellsville stay with his parents, Mr. and Mrs. Elmer Greene.",
+    }
+  ),
+  record("1934_Andover_News_p6_Hi_Herald_Lester_Green_quits_school.jpg", {
+    id: "snap-1934-andover-news-lester-quits-school",
+    title: 'Andover News, 8 Jun 1934, p. 6: "Andover\'s fast shortstop"',
+    caption: `From the Andover High School page: "Generally the team was in poor condition, as a result of excessive swimming and dancing. Lester Green, Andover's fast shortstop has quit school thus lessening A. H. S. chances considerably in next week's game." Likely him, aged 16. ${FULTON}`,
+    kind: "newspaper",
+    year: 1934,
+    branch: "green-kieff",
+    personIds: ["lester-green"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201934/Andover%20NY%20News%201934%204201.pdf",
+    sourceIds: ["src-andover-news-1934-lester-quits-school"],
+    alt: "School sports column item: Lester Green, Andover's fast shortstop, has quit school.",
+  }),
+  record(
+    "1918_Andover_News_Crittenden_District_Elmer_Green_8_pound_boy_born.jpg",
+    {
+      id: "snap-1918-andover-news-elmer-green-boy",
+      title: 'Andover News, June 1918: "an 8-pound boy"',
+      caption: `Crittenden District: "Lefferts Crittenden and lady friend, of Hornell, are visiting at Chas. Crittenden's for a few days. Miss Mary Wheaton is visiting Mrs. Elmer Green. Mr. and Mrs. Hayden Rogers and Mr. and Mrs. Ray Rogers have been spending a few days in Buffalo and Olean. Mr. and Mrs. Elmer Green welcomed an 8-pound boy at their home Tuesday. Mother and child are doing nicely." Lester was born on Tuesday 28 May 1918; the boy is not named, so this is Likely. ${FULTON}`,
+      kind: "newspaper",
+      year: 1918,
+      branch: "green-kieff",
+      personIds: ["lester-green", "elmer-r-greene", "edythe-cora-wheaton"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201918/Andover%20NY%20News%201918%209075.pdf",
+      sourceIds: ["src-andover-news-1918-elmer-green-boy"],
+      alt: "Country column: Mr. and Mrs. Elmer Green welcomed an 8-pound boy at their home Tuesday.",
+    }
+  ),
+  record("1910_Andover_News_p1_Clarence_Green_accidentally_shot_obituary.jpg", {
+    id: "snap-1910-andover-news-clarence-green",
+    title: 'Andover News, 2 Dec 1910, p. 1: "Clarence Green Accidentally Shot"',
+    caption: `"A terrible tragedy happened at Hallsport, Monday noon, on the Melvin Mingus farm, which caused the instant death of Clarence Green. … Green's brother, Earle, was in the room at the time and saw his brother drop lifeless to the floor. … Clarence Green was born on Oct. 4, 1890, in the town of Willing, the son of O. M. Green and Eunice Dickinson Green, and was twenty-one years of age at the time of his death. He was a farmer and had resided in the town of Independence for the past two years. Besides his parents, he is survived by three brothers: Edward, of Willing; and Earle and Elmer Green of Independence; also by two sisters: Mrs. Lottie Hodgkins and Mrs. Nellie Loring, both of Willing. The funeral will be held from his late home at Hallsport … and from the M. E. Church at Yorks Corners … interment will be at Yorks Corners." Elmer's brother; the obituary names their parents. ${FULTON}`,
+    kind: "newspaper",
+    year: 1910,
+    branch: "green-kieff",
+    personIds: [
+      "elmer-r-greene",
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201910/Andover%20NY%20News%201910%206982.pdf",
+    sourceIds: ["src-andover-news-1910-clarence-green"],
+    alt: "Front-page newspaper article headed Clarence Green Accidentally Shot.",
+  }),
+  record("1944_Andover_News_p4_Eunice_Windsor_visits_son_Elmer_Greene.jpg", {
+    id: "snap-1944-andover-news-eunice-windsor",
+    title: "Andover News, 17 Aug 1944, p. 4: Mrs. Eunice Windsor",
+    caption: `"Mrs. Eunice Windsor of Wellsville is spending this week at the home of her son, Mr. and Mrs. Elmer Greene." Elmer's mother, born Eunice Dickinson, remarried after Oliver Green's death in 1917. ${FULTON}`,
+    kind: "newspaper",
+    year: 1944,
+    branch: "green-kieff",
+    personIds: ["eunice-f-dickinson", "elmer-r-greene"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208505.pdf",
+    sourceIds: ["src-andover-news-eunice-windsor"],
+    alt: "Personals item: Mrs. Eunice Windsor of Wellsville visits her son Elmer Greene.",
+  }),
+  record(
+    "1950_Andover_News_p8_Eunice_Windsor_and_Earl_Greene_visit_Elmer_Greene.jpg",
+    {
+      id: "snap-1950-andover-news-eunice-windsor",
+      title: "Andover News, 23 Feb 1950, p. 8: Eunice Windsor and Earl Greene",
+      caption: `"Mrs. Eunice Windsor and son Earl Greene of Wellsville were Sunday visitors at the home of their son and brother, Mr. and Mrs. Elmer Greene." ${FULTON}`,
+      kind: "newspaper",
+      year: 1950,
+      branch: "green-kieff",
+      personIds: ["eunice-f-dickinson", "elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201950/Andover%20NY%20News%201950%209779.pdf",
+      sourceIds: ["src-andover-news-eunice-windsor"],
+      alt: "Personals item: Mrs. Eunice Windsor and her son Earl Greene visit her son Elmer Greene.",
+    }
+  ),
+  record(
+    "1945_Andover_News_p8_Elmer_and_Mrs_Lester_Greene_visit_brother_Earl_Greene_Belmont.jpg",
+    {
+      id: "snap-1945-andover-news-elmer-visits-earl",
+      title: "Andover News, 22 Mar 1945, p. 8: visiting Earl Greene at Belmont",
+      caption: `"Mr. and Mrs. Elmer Greene and Mrs. Lester Greene were recent guests at the home of his brother, Mr. and Mrs. Earl Greene of Belmont." Margaret, with Lester in Italy, visiting with his parents. ${FULTON}`,
+      kind: "newspaper",
+      year: 1945,
+      branch: "green-kieff",
+      personIds: [
+        "elmer-r-greene",
+        "edythe-cora-wheaton",
+        "margaret-teresa-kieff",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201945/Andover%20NY%20News%201945%208756.pdf",
+      sourceIds: ["src-andover-news-eunice-windsor"],
+      alt: "Personals item: Mr. and Mrs. Elmer Greene and Mrs. Lester Greene visit his brother Earl Greene at Belmont.",
+    }
+  ),
+  record(
+    "1933_Hornell_Evening_Tribune_Times_p2_Clinton_Wheaton_funeral_daughters.jpg",
+    {
+      id: "snap-1933-hornell-tribune-clinton-wheaton-funeral",
+      title: 'Evening Tribune-Times, 30 Jan 1933, p. 2: "Attend Funeral"',
+      caption: `"Whitesville, Jan. 30—Mr. and Mrs. Merle Crittenden, Mr. and Mrs. Ray Rogers and Mr. and Mrs. Elmer Greene were in Ulysses, Pa., Sunday attending the funeral of Clinton Wheaton, father of Mrs. Crittenden, Mrs. Rogers and Mrs. Greene." ${FULTON}`,
+      kind: "newspaper",
+      year: 1933,
+      branch: "green-kieff",
+      personIds: ["clinton-a-wheaton", "edythe-cora-wheaton", "elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201933/Hornell%20NY%20Evening%20Tribune%20Times%201933%2000106_1.pdf",
+      sourceIds: ["src-hornell-tribune-1933-clinton-wheaton"],
+      alt: "Short newspaper item headed Attend Funeral, naming Clinton Wheaton as father of Mrs. Elmer Greene.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* The Murdoughs and Kemps, Dec 2026 deep dive                        */
+/* ------------------------------------------------------------------ */
+
+const MURDOUGH_RECORDS: Array<SnapshotAsset> = [
+  record("1945_NYS_Death_Index_p1258_Roy_B_Murdough.jpg", {
+    id: "snap-1945-death-index-roy-murdough",
+    title: "1945 NY Death Index, p. 1258: Roy B. Murdough",
+    caption: `"632 MURDOUGH ROY B BUFFALO 65Y 11 19 62261": Roy B. Murdough died at Buffalo on 19 Nov 1945, aged 65, certificate 62261. The only Roy B. Murdough death in the index besides his son's in 2001. Image: archive.org (Reclaim the Records).`,
+    kind: "death-index",
+    year: 1945,
+    branch: "murdough-kemp",
+    personIds: ["roy-b-murdough-sr"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1945/page/n991/mode/1up",
+    sourceIds: ["src-ny-death-index"],
+    alt: "Typed index line for Murdough, Roy B., Buffalo, 65 years, 19 November, 62261.",
+  }),
+  record("1950_US_Census_Buffalo_ED65-35_p15_Robert_C_Murdough_household.jpg", {
+    id: "snap-1950-census-buffalo-robert-murdough",
+    title: "1950 census, Buffalo: Robert C. Murdough",
+    caption: `Buffalo, Erie Co., ED 65-35, sheet 15, lines 3–5 (7 Apr 1950), 317 Abbott Rd., upstairs: "Murdough, Robert C", head, 39, born Pennsylvania, rate clerk at a trucking company; "Louise K.", wife, 40, born N.Y.; Charles K., son, 7, born N.Y. Image: National Archives.`,
+    kind: "census",
+    year: 1950,
+    branch: "murdough-kemp",
+    personIds: ["robert-c-murdough", "lois-m-kemp", "charles-k-murdough"],
+    originalUrl:
+      "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_York/43290879-New_York-117147/43290879-New_York-117147-0016.jpg",
+    sourceIds: ["src-1950-census-buffalo-robert-murdough"],
+    alt: "Handwritten 1950 census rows for Robert C. Murdough, his wife and son on Abbott Road, Buffalo.",
+  }),
+  record("1909_NYS_Birth_Index_p543_Kemp_female_Orchard_Park.jpg", {
+    id: "snap-1909-birth-index-kemp-orchard-park",
+    title: "1909 NY Birth Index, p. 543: a Kemp girl at Orchard Park",
+    caption: `Kemp section: "f | 12 Aug | Orchard Park | 3629[1?]", an unnamed girl born at Orchard Park on 12 Aug 1909. Probably Lois: she was 40 in April 1950 and 80 in July 1990, and this is the only Kemp birth at Orchard Park in the 1909 or 1910 index. Certificate 36291 should name her parents. Image: archive.org (Reclaim the Records).`,
+    kind: "birth-index",
+    year: 1909,
+    branch: "murdough-kemp",
+    personIds: ["lois-m-kemp", "father-of-lois-kemp", "mother-of-lois-kemp"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Birth_Index_1909/page/n552/mode/1up",
+    sourceIds: ["src-ny-birth-index-1909"],
+    alt: "Typed index column of Kemp births in 1909, including an unnamed female born 12 August at Orchard Park.",
+  }),
+  record("1895_PA_Soldiers_Orphan_Schools_Report_p64_Murdough_children.jpg", {
+    id: "snap-1895-pa-orphan-schools-murdough",
+    title: "Pennsylvania Soldiers' Orphan Schools report, 1895, p. 64",
+    caption: `Tioga County pupils: "Murdough, Chester P., May 21, 1883, Aug. 16, 1893, Harford, Dead, [Living]"; "Murdough, Roy B., Mar. 29, 1880, Aug. 16, 1893, Industrial"; "Murdough, Edith B., April 22, 1881, Aug. 16, 1893". On the facing page: father "Chester P. Murdough", Co. E, 35th [Pa.]; application by "Addie L. Smith, Mainesburg". Likely our Roy: born 29 Mar 1880, he fits his age at death, 65 in Nov 1945. Image: archive.org (State Library of Pennsylvania).`,
+    kind: "record",
+    year: 1895,
+    branch: "murdough-kemp",
+    personIds: ["roy-b-murdough-sr", "chester-p-murdough", "adelaide-l-holden"],
+    originalUrl:
+      "https://archive.org/details/annualreportofpe00penn_9/page/n417/mode/2up",
+    sourceIds: ["src-pa-soldiers-orphan-schools-1895"],
+    alt: "Printed table of orphan-school pupils listing Chester P., Roy B. and Edith B. Murdough with their birth dates.",
+  }),
+  record("1895_Scranton_Tribune_p3_Roy_Murdough_Harford_runaways.jpg", {
+    id: "snap-1895-scranton-tribune-harford-runaways",
+    title: 'Scranton Tribune, 26 Feb 1895, p. 3: "Left Harford School"',
+    caption: `"Six Truants from the Orphan's School Are at Large. Six boys escaped from the Soldiers' Orphan school, at Harford, Susquehanna county, on Sunday night. Their names are Bert Bath, of Pittston; Arthur Gardner, Earl Keely, Claude Thompson, Roy Murdough and Joseph McCandless. As they wear the uniform of the school it is very probable that they will soon be arrested. …" Roy was fourteen. Image: Pennsylvania Newspaper Archive / Chronicling America.`,
+    kind: "newspaper",
+    year: 1895,
+    branch: "murdough-kemp",
+    personIds: ["roy-b-murdough-sr"],
+    originalUrl:
+      "https://panewsarchive.psu.edu/lccn/sn84026355/1895-02-26/ed-1/seq-3/",
+    sourceIds: ["src-scranton-tribune-1895-roy-murdough"],
+    alt: "Newspaper article headed Left Harford School, naming six boys who ran away, Roy Murdough among them.",
+  }),
+  record("1895_Scranton_Tribune_p5_Roy_Murdough_Blue_Beard_operetta.jpg", {
+    id: "snap-1895-scranton-tribune-blue-beard",
+    title: "Scranton Tribune, 25 May 1895, p. 5: Roy Murdough as Blue Beard",
+    caption: `From "Day Spent at Harford", the annual examination day at the Soldiers' Orphans school, 24 May 1895. The evening programme: "OPERETTA. Fair Fatima … Fatima, Grace Thomas / Blue Beard, Roy Murdough / Annie, Kate Davies / Mustapha, Rupert Thomas / Favorite Slave, Rupert Haight / Chorus of Slaves." Image: Pennsylvania Newspaper Archive / Chronicling America.`,
+    kind: "newspaper",
+    year: 1895,
+    branch: "murdough-kemp",
+    personIds: ["roy-b-murdough-sr"],
+    originalUrl:
+      "https://panewsarchive.psu.edu/lccn/sn84026355/1895-05-25/ed-1/seq-5/",
+    sourceIds: ["src-scranton-tribune-1895-roy-murdough"],
+    alt: "Printed programme for an operetta at the Harford orphan school, listing Roy Murdough as Blue Beard.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
+/* Accadia, Ruvo del Monte and Buffalo, Dec 2026 deep dive            */
+/* ------------------------------------------------------------------ */
+
+const MAULUCCI_RECORDS: Array<SnapshotAsset> = [
+  record("1888_Accadia_Nati_act189_Paolo_Maulucci_birth.jpg", {
+    id: "snap-1888-accadia-paolo-maulucci-birth",
+    title: "Accadia, 1888: birth act of Paolo Maulucci",
+    caption: `Comune di Accadia, births 1888, act no. 189 ("Numero centottantanove — Paolo Maulucci"). On 25 Nov 1888 the midwife Maddalena Fratello reported that at 9:23 a.m. on the 24th, at via P[a]lazzo no. 2[7], "Maria Teresa Marinaccio di anni trenta, giornaliera, moglie di Donato Maulucci, di anni quarantatre, vaccaro, ambi domiciliati in Accadia" gave birth to a boy, "a cui dà il nome di Paolo". In English: Maria Teresa Marinaccio, 30, a day labourer, wife of Donato Maulucci, 43, a cowherd, both of Accadia, bore a son named Paolo. The midwife registered the birth because the father was away. Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1888,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "paul-maulucci",
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+    ],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024959/Lay31VA",
+    sourceIds: ["src-accadia-1888-paolo-maulucci"],
+    alt: "Handwritten Italian civil birth record on a printed form, with the margin heading Paolo Maulucci.",
+  }),
+  record("1929_Buffalo_Courier_Express_p22_Donato_Maulucci_death_notice.jpg", {
+    id: "snap-1929-courier-express-donato-maulucci",
+    title: "Buffalo Courier-Express, 27 Aug 1929, p. 22: Donato Maulucci",
+    caption: `"MAULUCCI—In this city, Aug. 25, 1929, Donato, beloved husband of Rose (nee Zanelli), father of Michael, Paul, Pasquale, John, Joseph, Anthony, Carl, Mary, Angeline and Concetta. Funeral will be held from the family residence, 1470 East Delavan avenue, on Wednesday morning at 8 o'clock and from St. Gerard Church at 9 o'clock. Burial at Mount Calvary Cemetery. Friends are invited to attend." ${FULTON}`,
+    kind: "newspaper",
+    year: 1929,
+    branch: "maulucci-pelosi",
+    personIds: ["donato-tony-maulucci", "paul-maulucci", "rose-maulucci"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201929/Buffalo%20NY%20Courier%20Express%201929%20-%207518.pdf",
+    sourceIds: ["src-buffalo-1929-donato-maulucci"],
+    alt: "Death notice for Donato Maulucci, husband of Rose, listing ten children including Paul.",
+  }),
+  record("1929_Buffalo_Evening_News_Donato_Maulucci_will_probate.jpg", {
+    id: "snap-1929-evening-news-donato-maulucci-will",
+    title: "Buffalo Evening News, 23 Sep 1929: Donato Maulucci's will",
+    caption: `"The will of Donato Maulucci leaves an estate of [$100?] and upwards entirely to the widow, Rosa Maulucci, 1470 East Delavan avenue, for her life use. At the death of the widow, the sons, Pa[olo] Maulucci, 221 Virginia street, and Michael Maulucci, 31[8?] Maryland street, each are to receive $1000 and the remaining estate is to be divided equally among the children, John, Donato, Concetta, Carmine and Angelina of 1470 East Delavan avenue; Pasquale Maulucci, 49 Edison street; Joseph Maulucci, Shirley avenue, and Mary Chiesi, 1470 East Delavan avenue." The badly inked print names Paul at his own house, 221 Virginia St. ${FULTON}`,
+    kind: "newspaper",
+    year: 1929,
+    branch: "maulucci-pelosi",
+    personIds: ["donato-tony-maulucci", "paul-maulucci", "rose-maulucci"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201929/Buffalo%20NY%20Evening%20News%201929%20d%20-%205291.pdf",
+    sourceIds: ["src-buffalo-1929-donato-maulucci"],
+    alt: "Newspaper paragraph on the probate of Donato Maulucci's will, naming his sons Paul and Michael.",
+  }),
+  record(
+    "1945_Buffalo_Evening_News_p28_Rose_Zanelli_Maulucci_death_notice.jpg",
+    {
+      id: "snap-1945-evening-news-rose-maulucci",
+      title:
+        "Buffalo Evening News, 23 Feb 1945, p. 28: Rose (Zanelli) Maulucci",
+      caption: `"MAULUCCI—Rose (nee Zanelli) Maulucci, Feb. 21, 1945, beloved wife of the late Donato; mother of Pasquale, John, Joseph, Mrs. Virginia Chiesi, Mrs. Leo Algiati, Anthony, Pvt. Carl, U.S.A., somewhere in England, and Concetta; stepmother of Michael and Paul. Funeral from the family residence, 1470 East Delavan Ave., Saturday morning at 8:15 o'clock and from St. Lawrence Church at 9 o'clock." ${FULTON}`,
+      kind: "newspaper",
+      year: 1945,
+      branch: "maulucci-pelosi",
+      personIds: ["rose-maulucci", "paul-maulucci", "donato-tony-maulucci"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201945/Buffalo%20NY%20Evening%20News%201945%20-%200509.pdf",
+      sourceIds: ["src-evening-news-1945-rose-maulucci"],
+      alt: "Death notice for Rose Maulucci, naming her as stepmother of Michael and Paul.",
+    }
+  ),
+  record("1980_Buffalo_Courier_Express_Paul_Maulucci_death_notice.jpg", {
+    id: "snap-1980-courier-express-paul-maulucci",
+    title: "Buffalo Courier-Express, 13 Jan 1980: Paul Maulucci",
+    caption: `"MAULUCCI — Paul, of Buffalo, N.Y., January 12, 1980; beloved husband of Briget Pelosi; devoted father of Daniel (Jean) Maulucci; Mrs. Clayton (Marie) Kennedy; son of the late Donato and Mari[e] Maulucci; grandfather of eight grandchildren and ten great-grandchildren.; brother of Mrs. Angeline Olgiati, Joseph Maulucci, Anthony Maulucci, Conne Maulucci, both of Florida. … A Mass of Christian Burial will be celebrated at Blessed Sacrament Chapel, Delaware Ave., at 10 a.m. … Interment Mt. Calvary Cemetery." ${FULTON}`,
+    kind: "newspaper",
+    year: 1980,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "paul-maulucci",
+      "bridget-pelosi",
+      "daniel-rocco-maulucci",
+      "maria-teresa-marinaccio",
+      "donato-tony-maulucci",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201980/Buffalo%20NY%20Courier%20Express%201980%20a%2006160_2.pdf",
+    sourceIds: ["src-courier-express-1980-paul-maulucci"],
+    alt: "Death notice for Paul Maulucci, husband of Briget Pelosi and son of the late Donato and Marie Maulucci.",
+  }),
+  record("1935_Buffalo_Courier_Express_p20_Donato_Pelosi_death_notice.jpg", {
+    id: "snap-1935-courier-express-donato-pelosi",
+    title: "Buffalo Courier-Express, 16 Aug 1935, p. 20: Donato Pelosi",
+    caption: `"PELOSI—In Buffalo, August 13, 1935, Donato, beloved husband of Margaret Carnevale; father of Mrs. Frank Maraschiello, Mrs. Paul Maulucci, Mrs. Joseph Mambrea, Mrs. John Petock and Pasquale Pelosi. Funeral will be held from the family residence, 221 Virginia Street, on Saturday morning at 8 o'clock and from St. Anthony's Church at 9 o'clock." ${FULTON}`,
+    kind: "newspaper",
+    year: 1935,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "donato-daniel-pelosi",
+      "margherita-carnevale",
+      "bridget-pelosi",
+      "paul-maulucci",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201935/Buffalo%20NY%20Courier%20Express%201935%20-%206691.pdf",
+    sourceIds: ["src-courier-express-pelosi-notices"],
+    alt: "Death notice for Donato Pelosi, husband of Margaret Carnevale, with the funeral from 221 Virginia Street.",
+  }),
+  record(
+    "1948_Buffalo_Courier_Express_p22_Margaret_Carnevale_Pelosi_death_notice.jpg",
+    {
+      id: "snap-1948-courier-express-margaret-pelosi",
+      title:
+        "Buffalo Courier-Express, 20 Dec 1948, p. 22: Margaret (Carnevale) Pelosi",
+      caption: `"PELOSI—Margaret Pelosi (nee Carnevale) in Buffalo, N. Y., December 19, 1948, wife of the late Donato Pelosi; mother of Mrs. Frank Maraschiello, Mrs. Paul Maulucci, Mrs. John Petock, Pasquale and Mrs. Joseph Mombrea. Funeral will take place at the Joseph Rubino & Sons Funeral Home, 202 Niagara St., where funeral will take place Wednesday morning at 9 and at St. Anthony's Church at 10." ${FULTON}`,
+      kind: "newspaper",
+      year: 1948,
+      branch: "maulucci-pelosi",
+      personIds: [
+        "margherita-carnevale",
+        "donato-daniel-pelosi",
+        "bridget-pelosi",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201948/Buffalo%20NY%20Courier%20Express%201948%20a%20-%200824.pdf",
+      sourceIds: ["src-courier-express-pelosi-notices"],
+      alt: "Death notice for Margaret Pelosi, nee Carnevale.",
+    }
+  ),
+  record(
+    "1939_Buffalo_Courier_Express_p7_Paul_Maulucci_caretaker_burglary.jpg",
+    {
+      id: "snap-1939-courier-express-paul-caretaker",
+      title:
+        "Buffalo Courier-Express, 19 Aug 1939, p. 7: Paul Maulucci, caretaker",
+      caption: `"Burglars Loot Two Homes in North Buffalo. … The Notingham Terrace burglary was reported by Paul Maulucci, 242 Virginia Street, caretaker for Clinton R. Wyckoff. Entrance had been gained by cutting a side door screen and breaking glass in the door." Likely Paul, the landscape gardener of the 1934 directory. ${FULTON}`,
+      kind: "newspaper",
+      year: 1939,
+      branch: "maulucci-pelosi",
+      personIds: ["paul-maulucci"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201939/Buffalo%20NY%20Courier%20Express%201939%20-%204189.pdf",
+      sourceIds: ["src-courier-express-1939-paul-caretaker"],
+      alt: "Newspaper article about two North Buffalo burglaries, one reported by Paul Maulucci, caretaker.",
+    }
+  ),
+  record(
+    "1943_Buffalo_Courier_Express_pD1_Daniel_Maulucci_NLRB_complaint.jpg",
+    {
+      id: "snap-1943-courier-express-dnx-complaint",
+      title:
+        'Buffalo Courier-Express, 28 Nov 1943, p. D-1: "Hearing Scheduled On CIO Complaint"',
+      caption: `"A complaint against the D-N-X Engine Corp., 901 Fuhrmann Blvd., and a notice of hearing December 13th in City Court, were issued yesterday by the regional NLRB … Based on charges filed by the CIO United Auto Workers, the complaint alleges the company discharged Albert Nappo, Daniel Maulucci and Leonard Cislo because of union membership and their activity …" Likely Daniel, named beside his brother-in-law Leonard Cislo. ${FULTON}`,
+      kind: "newspaper",
+      year: 1943,
+      branch: "maulucci-pelosi",
+      personIds: ["daniel-rocco-maulucci"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201943/Buffalo%20NY%20Courier%20Express%201943%20-%208533.pdf",
+      sourceIds: ["src-buffalo-daniel-maulucci-business"],
+      alt: "Newspaper article about an NLRB complaint naming Daniel Maulucci and Leonard Cislo as workers discharged for union activity.",
+    }
+  ),
+  record("1950_Buffalo_Evening_News_p90_Seneca_Plating_business_name.jpg", {
+    id: "snap-1950-evening-news-seneca-plating",
+    title: "Buffalo Evening News, 11 Oct 1950, p. 90: Seneca Plating Co.",
+    caption: `Vital Statistics, Business Names: "Seneca Plating Co., 1121 Seneca—Daniel Maul[u]cci." The filing dates the founding of Daniel's business to 1950. ${FULTON}`,
+    kind: "newspaper",
+    year: 1950,
+    branch: "maulucci-pelosi",
+    personIds: ["daniel-rocco-maulucci"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201950/Buffalo%20NY%20Evening%20News%201950%20c%20-%205516.pdf",
+    sourceIds: ["src-buffalo-daniel-maulucci-business"],
+    alt: "Business-names listing: Seneca Plating Co., 1121 Seneca, Daniel Maulucci.",
+  }),
+  record("1975_Buffalo_Courier_Express_p11_Seneca_Plating_arson_fire.jpg", {
+    id: "snap-1975-courier-express-seneca-plating-fire",
+    title:
+      "Buffalo Courier-Express, 20 Jan 1975, p. 11: fire at Seneca Plating",
+    caption: `"Fire Believed Preceded By Burglary. Burglars may have been responsible for a two-alarm fire early Sunday which caused $25,000 damage at the Seneca Plating Co., 1121 Seneca St., and injured two fire fighters. … damage amounted to $15,000 to the 2½-story wooden structure and $10,000 to contents including machinery and a quantity of seat belt buckles which the firm was chrome-plating." ${FULTON}`,
+    kind: "newspaper",
+    year: 1975,
+    branch: "maulucci-pelosi",
+    personIds: ["daniel-rocco-maulucci"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201975/Buffalo%20NY%20Courier%20Express%201975%2000242.pdf",
+    sourceIds: ["src-buffalo-daniel-maulucci-business"],
+    alt: "Newspaper article headed Fire Believed Preceded By Burglary, about a fire at Seneca Plating Co.",
+  }),
+  record("1991_Front_Page_p18_Daniel_R_Maulucci_obituary.jpg", {
+    id: "snap-1991-front-page-daniel-maulucci",
+    title: "The Front Page, 13 Feb 1991, p. 18: Daniel R. Maulucci",
+    caption: `"Daniel R. Maulucci, Retired Businessman. Funeral services were held Saturday, February 9 for Daniel R. Maulucci, retired founder and president of Seneca Plating Company in Buffalo. Maulucci, 76, of Lackawanna, died Wednesday, February 6, 1991 in Millard Fillmore Hospital after a long illness. Born in Buffalo, Maulucci was a graduate of the former Hutchinson Central High School. An accomplished drummer, he played in several area dance bands during the 1920s and '30s. He was particularly proud of his Italian heritage and enjoyed expressing that pride through cooking favorite Italian foods and in his activities as a member of the Lake Erie Italian Club in Lackawanna. Maulucci founded Seneca Plating, a metal-polishing business, in the early 1950s. He retired in 1982. Survivors include his wife, Jean Cislo Maulucci; three daughters, Beatrice J. Quinn of Orchard Park, Barbara A. Murdough of West Seneca and Diane M. Gabioud; and a son, the Rev. David D. Maulucci of Syracuse; his mother, Bridget Pelosi Maulucci; a sister, Marie Kennedy of Wheatfield; 14 grandchildren and four great-grandchildren." ${FULTON}`,
+    kind: "newspaper",
+    year: 1991,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "daniel-rocco-maulucci",
+      "jean-cislo",
+      "bridget-pelosi",
+      "barbara-ann-maulucci",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Blasdall%20NY%20Front%20Page/Blasdall%20NY%20Front%20Page%201991/Blasdall%20NY%20Front%20Page%201991%2000064_1.pdf",
+    sourceIds: ["src-front-page-1991-daniel-maulucci"],
+    alt: "Newspaper obituary headed Daniel R. Maulucci, Retired Businessman.",
+  }),
+  record(
+    "1950_Buffalo_Courier_Express_p17D_Marie_Maulucci_Kennedy_luncheon.jpg",
+    {
+      id: "snap-1950-courier-express-marie-maulucci",
+      title: 'Buffalo Courier-Express, 8 Jan 1950, p. 17-D: "Will Entertain"',
+      caption: `"Miss Henrietta Petock will entertain 20 guests at a luncheon today at Castle Inn Restaurant in Delaware Ave. to compliment Miss Marie M. Maulucci of Elmwood Ave., who will be married on January 21st to Clayton W. Kennedy, Jr., of Boston, Mass." ${FULTON}`,
+      kind: "newspaper",
+      year: 1950,
+      branch: "maulucci-pelosi",
+      personIds: ["marie-maulucci-kennedy", "clayton-w-kennedy-jr"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201950/Buffalo%20NY%20Courier%20Express%201950%20-%200324.pdf",
+      sourceIds: ["src-courier-express-1950-marie-maulucci"],
+      alt: "Society item: a luncheon for Miss Marie M. Maulucci before her marriage to Clayton W. Kennedy Jr.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* The Cislos and Zacharyaszes, Dec 2026 deep dive                    */
+/* ------------------------------------------------------------------ */
+
+const CISLO_RECORDS: Array<SnapshotAsset> = [
+  record("1951_Buffalo_Evening_News_p52_John_Cislo_death_notice.jpg", {
+    id: "snap-1951-evening-news-john-cislo",
+    title: "Buffalo Evening News, 15 Nov 1951, p. 52: John Cislo",
+    caption: `"CISLO—John, Nov. 13, 1951, beloved husband of Stella (nee Zacharyasz); father of Walter, Leonard, Mrs. Bertha Dobala, Mrs. Jean Maulucci, Mrs. Viola Pokorski, Edward, Mrs. Mary LaPenna, Bernard, Mrs Florence Radominski, Mrs. Dorothy Cochrane, Mrs. Cecelia Polchlopek and John Jr.; brother of Mrs. Henrietta Stec and Mrs. Tekla Augustyn. Funeral from his late residence, 1261 Seneca, Saturday morning at 8:30 and from Corpus Christi Church at 9. Burial in St. Stanislaus Cemetery. Friends are invited." ${FULTON}`,
+    kind: "newspaper",
+    year: 1951,
+    branch: "cislo",
+    personIds: [
+      "john-cislo",
+      "stella-zacharyasz",
+      "jean-cislo",
+      "florence-radominski",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201950/Buffalo%20NY%20Evening%20News%201951%20a%20-%201775.pdf",
+    sourceIds: ["src-evening-news-1951-john-cislo"],
+    alt: "Death notice for John Cislo, husband of Stella nee Zacharyasz, listing twelve children including Mrs. Jean Maulucci.",
+  }),
+  record("1970_Buffalo_Courier_Express_p32_Stella_Cislo_obituary.jpg", {
+    id: "snap-1970-courier-express-stella-cislo",
+    title: "Buffalo Courier-Express, 27 Sep 1970, p. 32: Stella Cislo",
+    caption: `"CISLO—Stella (nee Zacharyasz), of Seneca St., Sept. 24, 1970, wife of the late John; dear mother of Walter (Lillian), Bernice Dobala, Mrs. Daniel (Jean) Maulucci, Mrs. John (Viola) Pokorski, Edward (Emilie), Mrs. Rocco (Mary) Lapenna, Bernard (Jean), Mrs. Myron (Florence) Radominski, Mrs. Paul (Dorothy) Cochran, Mrs. William (Cecelia) Polchlopek, John (Joan), and the late Leonard (Mary) Cislo; grandmother of 32 grandchildren and 28 great-grandchildren; sister of Stanley and Frances Burkowski, Victoria Musialowski, Walter (Mary) Zacharyasz. Funeral from the Pacer Funeral Home … Monday at 9 a.m. and at St. Monica's Church at 9:30." ${FULTON}`,
+    kind: "newspaper",
+    year: 1970,
+    branch: "cislo",
+    personIds: [
+      "stella-zacharyasz",
+      "john-cislo",
+      "jean-cislo",
+      "florence-radominski",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201970/Buffalo%20NY%20Courier%20Express%201970%20c%20-%206925.pdf",
+    sourceIds: ["src-courier-express-1970-stella-cislo"],
+    alt: "Death notice for Stella Cislo, nee Zacharyasz, listing her twelve children and her Zacharyasz brothers and sisters.",
+  }),
+  record(
+    "1933_Buffalo_Evening_News_p13_Michael_Zacharyasz_estate_children.jpg",
+    {
+      id: "snap-1933-evening-news-zacharyasz-estate",
+      title:
+        'Buffalo Evening News, 9 Feb 1933, p. 13: "Children to Share Zacharyasz Estate"',
+      caption: `"Five to Divide $9000, Will Filed in Surrogate's Court Reveals. Children of Michael Zacharyasz share his $9000 estate, his will filed Thursday for probate with Surrogate Louis B. Hart, stipulates. Mr. Zacharyasz died Jan. 28. Franciszka Burkowska, daughter, Lockport, receives $2500. Stanislawa Cislo, daughter, 191 Fillmore avenue, receives $500. Stanislaus Zacharyasz, 152 Miller avenue, Wladyslaw Zacharyasz, 105 Miller avenue, sons, and Wiktorya Musialowski, 1275 Walden avenue, daughter, receive $2000 each." Stanisława is Stella. ${FULTON}`,
+      kind: "newspaper",
+      year: 1933,
+      branch: "cislo",
+      personIds: ["michael-zacharyasz", "stella-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201933/Buffalo%20NY%20Evening%20News%201933%20c%20-%200995.pdf",
+      sourceIds: ["src-evening-news-1933-zacharyasz-estate"],
+      alt: "Newspaper item headed Children to Share Zacharyasz Estate, naming Stanislawa Cislo as Michael Zacharyasz's daughter.",
+    }
+  ),
+  record(
+    "1926_Buffalo_Evening_News_John_Cislo_mortgage_to_Michael_Zacharyasz_discharged.jpg",
+    {
+      id: "snap-1926-evening-news-cislo-mortgage",
+      title:
+        'Buffalo Evening News, 23 Jun 1926: "John Cislo to Michael Zacharyasz"',
+      caption: `Legal Records, Discharge of Mortgages: "John Cislo to Michael Zacharyasz, June 1, 1920." Likely John borrowing from his father-in-law in 1920, paid off by 1926. ${FULTON}`,
+      kind: "newspaper",
+      year: 1926,
+      branch: "cislo",
+      personIds: ["john-cislo", "michael-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201926/Buffalo%20NY%20Evening%20News%201926%20b%20np%20-%204015.pdf",
+      sourceIds: ["src-buffalo-zacharyasz-records"],
+      alt: "Column of discharged mortgages including John Cislo to Michael Zacharyasz, June 1, 1920.",
+    }
+  ),
+  record("1902-1906_Buffalo_City_Directory_Michael_Zachariasz_entries.jpg", {
+    id: "snap-1902-buffalo-directory-michael-zachariasz",
+    title: "Buffalo city directories, 1902–06: Michael Zachariasz",
+    caption: `Three directory lines: "Zachariasz Michael lab. r. 27 Concord" (1902), "Zachariasz Michael, lab. r. 45 Newton" (1903) and "Zacharyacz Michael lab r 485 Lovejoy" (1906). A laborer on the Polish East Side; likely Stella's father. Image: archive.org.`,
+    kind: "directory",
+    year: 1902,
+    branch: "cislo",
+    personIds: ["michael-zacharyasz"],
+    originalUrl:
+      "https://archive.org/details/1902-buffalo-ny-directory/page/n1259/mode/1up",
+    sourceIds: ["src-buffalo-zacharyasz-records"],
+    alt: "Three Buffalo city directory entries for Michael Zachariasz, laborer.",
+  }),
+  record("1958_Buffalo_Evening_News_p46_Leonard_Cislo_death_notice.jpg", {
+    id: "snap-1958-evening-news-leonard-cislo",
+    title: "Buffalo Evening News, 22 Oct 1958, p. 46: Leonard Cislo",
+    caption: `"CISLO—Leonard, of 117 E. Center Rd., Ebenezer, N. Y., Oct. 19, 1958, beloved husband of Maryann (nee Kornowicz); … son of Stella (nee Zacharyasz) and the late John Cislo; brother of Walter, Mrs. Bernice Dobala, Mrs. Jane Maulucci, Mrs. Viola Pokorski, Edward, Mrs. Mary LaPenna, Bernard, Mrs. Florence Radominski, Mrs. Dorothy Cochrane, Mrs. June Polchlopek and John. … Mr. Cislo was a life member of East Seneca Volunteer Fire Company." Jean's brother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1958,
+    branch: "cislo",
+    personIds: ["jean-cislo", "stella-zacharyasz", "john-cislo"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201958/Buffalo%20NY%20Evening%20News%201958%20a%20-%202591.pdf",
+    sourceIds: ["src-buffalo-cislo-family-notices"],
+    alt: "Death notice for Leonard Cislo, son of Stella nee Zacharyasz and the late John Cislo.",
+  }),
+  record(
+    "1962_Buffalo_Courier_Express_p10C_Tekla_Augustyn_nee_Cislo_death_notice.jpg",
+    {
+      id: "snap-1962-courier-express-tekla-augustyn",
+      title:
+        "Buffalo Courier-Express, 12 Aug 1962, p. 10-C: Tekla (Cislo) Augustyn",
+      caption: `"AUGUSTYN—Tekla (nee Cislo), Aug. 9, 1962, of 241 Peckham St., dearest wife of John; … sister of Mrs. Henrietta Stec and the late John Cislo. Funeral services … in Corpus Christi Church at 10 a.m. Burial in St. Stanislaus Cemetery." John Cislo's sister. ${FULTON}`,
+      kind: "newspaper",
+      year: 1962,
+      branch: "cislo",
+      personIds: ["john-cislo"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201962/Buffalo%20NY%20Courier%20Express%201962%20-%207019.pdf",
+      sourceIds: ["src-evening-news-1951-john-cislo"],
+      alt: "Death notice for Tekla Augustyn, nee Cislo, sister of the late John Cislo.",
+    }
+  ),
+  record(
+    "1981_Buffalo_Courier_Express_pB9_Frances_Burkowski_nee_Zacharyasz_death_notice.jpg",
+    {
+      id: "snap-1981-courier-express-frances-burkowski",
+      title:
+        "Buffalo Courier-Express, 5 Dec 1981, p. B-9: Frances (Zacharyasz) Burkowski",
+      caption: `"BURKOWSKI — Frances (nee Zacharyasz), December 3, 1981; beloved wife of the late John Burkowski; … sister of Victoria Zachary and the late Stella (late John) Cislo, Stanley and Walter (late Mary) Zacharyasz … St. John Kanty Church … Interment in St. Stanislaus Cemetery. Mrs. Burkowski was a 50 year member of the parish Mothers Club." Stella's sister. ${FULTON}`,
+      kind: "newspaper",
+      year: 1981,
+      branch: "cislo",
+      personIds: ["stella-zacharyasz", "michael-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201981/Buffalo%20NY%20Courier%20Express%201981%2011648_1.pdf",
+      sourceIds: ["src-buffalo-cislo-family-notices"],
+      alt: "Death notice for Frances Burkowski, nee Zacharyasz, sister of the late Stella Cislo.",
+    }
+  ),
+  record(
+    "1937_Buffalo_Evening_News_p32_Viola_Cislo_John_Pokorski_marriage_license.jpg",
+    {
+      id: "snap-1937-evening-news-pokorski-cislo-license",
+      title:
+        "Buffalo Evening News, 14 Sep 1937, p. 32: Viola Cislo's marriage licence",
+      caption: `Marriage Licenses: "John Pokorski, 100 Fillmore ave.—Viola Cislo, 100 Fillmore ave." Jean's sister; the Cislos were still at 100 Fillmore Ave. in September 1937. ${FULTON}`,
+      kind: "newspaper",
+      year: 1937,
+      branch: "cislo",
+      personIds: ["john-cislo"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201937/Buffalo%20NY%20Evening%20News%201937%20a%20-%202193.pdf",
+      sourceIds: ["src-buffalo-cislo-family-notices"],
+      alt: "Marriage licence listing for John Pokorski and Viola Cislo, both of 100 Fillmore Avenue.",
+    }
+  ),
+]
+
 /* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
@@ -601,6 +2332,13 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
     credit: "From the family",
     alt: "Color photo of Brian Dean in a white polo shirt standing beside Michelle Dean in a light blue dress.",
   },
+  ...ANDOVER_RECORDS,
+  ...HORNELL_RECORDS,
+  ...KIEFF_RECORDS,
+  ...GREENE_RECORDS,
+  ...MURDOUGH_RECORDS,
+  ...MAULUCCI_RECORDS,
+  ...CISLO_RECORDS,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -729,7 +2467,7 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     usedFor:
       "Death dates and certificate numbers across every New York line, read from the page scans.",
     detail:
-      "Certificates cited include Irene Dean 060145 (1992), George R. Dean 45767 (1952), Margaret T. Cleveland 072122, Vic I. Cleveland 056149, Legouri M. Kieff 13806, Mary Kieff 62873, Michael O'Kieff 59968, Mary O'Kieff 27062, Robert C. Murdough 043063, Lois M. Murdough 053434, Roy B. Murdough Jr. 001753, Charles W. Kemp 30511, Paul Maulucci 001906, Bridget Maulucci 028874, Donato Pelosi 46762, Margaret Pelosi 71163, Donato Maulucci 50457, Daniel R. Maulucci 008082, Jean Maulucci 015879, John Cislo 67120 and Stella Cislo 67642. A 1946–2017 scan found no Lester L. Greene death; he died in Vermont in 1998.",
+      "Certificates cited include Irene Dean 060145 (1992), George R. Dean 45767 (1952), Margaret T. Cleveland 072122, Vic I. Cleveland 056149, Legouri M. Kieff 13806, Mary Kieff 62873, Michael O'Kieff 59968, Mary O'Kieff 27062, Robert C. Murdough 043063, Lois M. Murdough 053434, Roy B. Murdough Jr. 001753, Charles W. Kemp 30511, Paul Maulucci 001906, Bridget Maulucci 028874, Donato Pelosi 46762, Margaret Pelosi 71163, Donato Maulucci 50457, Daniel R. Maulucci 008082, Jean Maulucci 015879, John Cislo 67120 and Stella Cislo 67642. Added in the Dec 2026 deep dive, read from the page images or the yearly files: Patrick Dean 6833 (1890, indexed as \"Dan\"), Bridget Dean 34267 (1897), Teresa Dean 52229 (1900), Michael Dean 31463 (1913), Frank B. Dean 65185 (1968), Margaret Dean 16845 (1971), Dennis Shine 20916 (1920), Honora Shine 31454 (1928), Roy B. Murdough 62261 (1945) and Michael Zacharyasz 1379 (1933). A 1946–2017 scan found no Lester L. Greene death; he died in Vermont in 1998.",
     personIds: [
       "kathryn-irene-davis",
       "george-dean",
@@ -753,6 +2491,16 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
       "john-cislo",
       "stella-zacharyasz",
       "lester-green",
+      "patrick-dean",
+      "bridget-omalley",
+      "teresa-m-mccormick",
+      "michael-dean",
+      "frank-b-dean",
+      "margaret-shine",
+      "dennis-shine",
+      "honora-okeefe",
+      "roy-b-murdough-sr",
+      "michael-zacharyasz",
     ],
     isNew: true,
   },
@@ -1525,7 +3273,14 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     recordType: "cemetery",
     usedFor:
       "Burial of Irene (Davis) Dean; Kay Wall is buried in the same cemetery.",
-    personIds: ["kathryn-irene-davis", "kathryn-kay-wall"],
+    detail:
+      'The A–K list also has "DAVIS, Leo A., Born 1905, Died 1986", "DAVIS, Merlin J., Born 1906, Died 1985" and "DAVIS, Helen E, Born 1899, Died 1988": Irene\'s brothers and Leo\'s wife. The list is alphabetical, not by plot.',
+    personIds: [
+      "kathryn-irene-davis",
+      "kathryn-kay-wall",
+      "leo-a-davis",
+      "merlin-j-davis",
+    ],
     isNew: true,
   },
   {
@@ -1556,6 +3311,432 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
       "robert-c-murdough",
       "lois-m-kemp",
     ],
+  },
+  /* Andover and Wellsville newspapers on Old Fulton NY Post Cards (Dec 2026) */
+  {
+    id: "src-bolivar-breeze-1897-bridget-dean",
+    title:
+      "Bolivar Breeze, 2 Sep 1897: Bridget Dean's death (from the Andover News)",
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2021/Bolivar%20NY%20Breeze/Bolivar%20NY%20Breeze%201895-1898/Bolivar%20NY%20Breeze%201895-1898%20-%200861.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Mrs. Bridget Dean died at the home of her daughter, Mrs. Michael Shields about two miles southwest of this village, at 2 o\'clock p. m., Saturday, August 21, 1897, after an illlness of two weeks, aged 87 years."',
+    detail:
+      "Reprinted under \"Andover Antics. From the Andover News.\" The page is undated; the issue date comes from the neighbouring pages and the correspondents' datelines. It confirms the daughter's name, Shields, which is blurred in the Andover News, and gives the hour as 2 p.m. It does not name her county.",
+    personIds: ["bridget-omalley", "mary-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1900-teresa-dean",
+    title: 'Andover News, 3 Oct 1900, p. 1: "Mrs. Michael Dean Buried"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201900/Andover%20NY%20News%201900%204562.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      'Teresa\'s obituary: "Mrs. Teressa McCormick Dean … was born in Greenwood, N. Y., April 23, 1845", survived by her husband Michael and six children. Proves her maiden name.',
+    detail:
+      "Funeral at Blessed Sacrament the Thursday before (27 Sep 1900), solemn Requiem High Mass, Father O'Brien of Wellsville celebrant; burial in the Catholic cemetery. She had kidney trouble and had recently come home from the Sisters' Hospital at Buffalo. The children are listed as Mrs. Gallagher and James of Washington, D.C., Harriet, Anna, Robert and Frank.",
+    personIds: ["teresa-m-mccormick", "michael-dean", "frank-b-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1913-michael-dean-page",
+    title:
+      "Andover News, 1 Aug 1913, p. 1: Michael Dean's obituary (page image)",
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201913/Andover%20NY%20News%201913%207281.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      'The original page of Michael\'s obituary, until now known from the ACHS transcription. It adds the cause of death, "dilation of the heart", and his early life.',
+    detail:
+      'As a boy he helped plant the trees along the farm he later bought and lived on for twenty-five years; as a young man he worked some months at railroad construction. His daughter-in-law, Mack\'s wife, found him. Funeral Monday at Blessed Sacrament, Rev. J. J. Sheehy, assisted by Rev. Charles Maxwell of Attica, "a nephew of Mrs. Dean".',
+    personIds: [
+      "michael-dean",
+      "teresa-m-mccormick",
+      "frank-b-dean",
+      "mack-j-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-greenwood-times-1913-ellen-horan",
+    title: 'Greenwood Times, 14 Feb 1913: "Mrs. Henry Horan" (Ellen Dean)',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Greenwood%20NY%20Times/Greenwood%20NY%20Times%201913-1914/Greenwood%20NY%20Times%201913-1914%20-%200056.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Ellen Horan was born Mar. 29, 18[5]3 on the farm now occupied by Frank Dean." Her surviving brothers and sisters: "Michael Dean, Mrs. Rourk and Mrs. Shields of Andover and E. B. Dean of Washington, D. C."',
+    detail:
+      "Printed by the Andover News office. She died Saturday 8 Feb 1913 after more than a year's illness and was buried at St. John's, carried by her four sons. She married Henry Horan at 19. Mr. and Mrs. Geo. Broderick of Hornell (Michael's daughter Hattie) were among the mourners. The farm where Patrick's daughter was born was Frank B. Dean's in 1913.",
+    personIds: [
+      "ellen-dean",
+      "michael-dean",
+      "bridget-dean",
+      "mary-dean",
+      "edward-dean",
+      "frank-b-dean",
+      "patrick-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1905-anthony-c-dean",
+    title: 'Andover News, Sept. 1905: "Anthony Dean Dies"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201905/Andover%20NY%20News%201905%205868.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Anthony C. Dean, a life long resident, died at the home of his sister Mrs. Michael Shields, Saturday morning aged 55 years. He is survived by two brothers, Ed. Dean of Hackensac, N. J., and Michael Dean of this village and two sisters, Mrs. Michael Shields and Mrs. Henry Horan."',
+    detail:
+      "Issue of about 8 Sep 1905. The State death index has Anthony Dean, 2 Sep 1905, Andover, cert. 37941. The notice leaves out his sister Mrs. Rourke, who lived until 1918.",
+    personIds: [
+      "anthony-c-dean",
+      "michael-dean",
+      "mary-dean",
+      "ellen-dean",
+      "edward-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-greenwood-times-1918-bridget-rourke",
+    title: 'Greenwood Times, 15 Feb 1918: "Mrs. Bridget Rourke Dead"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Greenwood%20NY%20Times/Greenwood%20NY%20Times%201918-1919/Greenwood%20NY%20Times%201918-1919%20-%200052.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Mrs. Bridget Rourke died Wednesday, February 13th, at her residence on Dyke Street, following an illness of months duration. Deceased was about 80 years of age."',
+    detail:
+      'The State death index has "Bridget D. Rourke", 13 Feb 1918, Andover, cert. 10280; the middle initial D. is for Dean.',
+    personIds: ["bridget-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1907-dean-shine-wedding",
+    title: 'Andover News, 29 Nov 1907, p. 1: "Shine–Dean" wedding',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201907/Andover%20NY%20News%201907%206265.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      "\"The wedding of Margaret Shine, daughter of Mr. and Mrs. Dennis Shine, of Wellsville, and Frank B. Dean, of this village, took place at the Immaculate Conception church Tuesday morning, Rev. R. O'Brien performing the ceremony.\" Proves Margaret's maiden name and names her parents.",
+    detail:
+      "Reprinted from the Wellsville Reporter. The bride's sister Elizabeth Shine and the groom's cousin Edward Horan attended them; the wedding dinner was at the bride's parents' home on Dyke Street, Wellsville; the couple left for Buffalo and Washington. The headline says \"Married Sunday\" but the text says Tuesday, most likely 26 Nov 1907.",
+    personIds: [
+      "frank-b-dean",
+      "margaret-shine",
+      "dennis-shine",
+      "honora-okeefe",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1907-dean-reception",
+    title: 'Andover News, 20 Dec 1907, p. 1: "Reception to Mr. and Mrs. Dean"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201907/Andover%20NY%20News%201907%206236.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      'The Immaculate Conception Lyceum of Wellsville honored "Mr. and Mrs. Frank B. Dean, of Andover, who recently returned from their wedding trip. Mrs. Dean (nee Margaret Shine) was a popular member o[f] the Lyceum".',
+    detail:
+      "Reprinted from the Wellsville Reporter. The society gave the couple a set of silver spoons.",
+    personIds: ["frank-b-dean", "margaret-shine"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1920-dennis-shine",
+    title: "Andover News, 12 Mar 1920, p. 5: Dennis Shine's death",
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201920/Andover%20NY%20News%201920%209448.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Dennis Shine died at his home on Dyke Street, Wellsville, Thursday morning, March 4th. Mr. Shine was 8[3?] years of age and was born in Ireland, coming to Wellsville from that country 55 years ago. He was the father of Mrs. Frank Dean, of Andover."',
+    detail:
+      "State death index: Dennis Shine, 4 Mar 1920, Wellsville, cert. 20916.",
+    personIds: ["dennis-shine", "margaret-shine"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1928-lenora-shine",
+    title: 'Andover News, 18 May 1928, p. 1: "Mrs. Lenora Shine"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201928/Andover%20NY%20News%201928%202260.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Lenora O\'Keefe Shine died May 11, at her home on Dyke street, Wellsville. Deceased was the widow of the late Dennis Shine of that village, and was born in County Cork, Ireland, 75 years ago." Her children include "Mrs. Margaret Dean of Andover".',
+    detail:
+      "Survivors: Daniel Shine of Galeton, Pa.; John Shine of Elmira; Mrs. Elizabeth Grunes of Olean; Jerry, Dennis and Timothy Shine and Mrs. Mary Anderson of Wellsville; and Mrs. Margaret Dean of Andover. Funeral at Immaculate Conception, Wellsville. State death index: Honora Shine, 11 May 1928, cert. 31454.",
+    personIds: ["honora-okeefe", "dennis-shine", "margaret-shine"],
+    isNew: true,
+  },
+  {
+    id: "src-friendship-register-1928-shine",
+    title: "Friendship Register, 24 May 1928, p. 6: Mrs. Dennis Shine",
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Friendship%20NY%20Weekly%20Register/Friendship%20NY%20Weekly%20Register%201928-1929/Friendship%20NY%20Weekly%20Register%201928-1929%20-%200167.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Mrs. Dennis Shine, 75, a native of County Cork, Ireland, and a resident of Wellsville since 1870, died at her home May 11."',
+    detail:
+      "Funeral at Immaculate Conception, 14 May 1928; six grandchildren were pall bearers.",
+    personIds: ["honora-okeefe"],
+    isNew: true,
+  },
+  {
+    id: "src-achs-sacred-heart-wellsville",
+    title: "Sacred Heart Cemetery, Wellsville (ACHS lists O–R and S–Z)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/cemeteries/u-z/wellsville43/3477-sacred-heart-cemetery-s-z",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      '"Shine | Dennis | Dec 25, 1836 - Mar 4, 1920 \\"Father\\" (Hanora O\'Keefe) Son of Patarick and Margaret Fitzgerald Shine"; "Shine | Hanora O\'Keefe | \\"Mother\\" Aug 19, 1852 - May 11, 1928 (Dennis) Dau of Jeremiah and Margaret O\'Brien O\'Keefe".',
+    detail:
+      "The only source for the next generation, Patrick and Margaret (Fitzgerald) Shine and Jeremiah and Margaret (O'Brien) O'Keefe, who therefore stay Likely. The O–R list has \"O'Keefe | Margaret O'Brien | June 8, 1807 - Sept 10, 1892\". The S–Z list also has the Shine sons: Patrick J. (1872–1915), Jeremiah J. (1873–1946), Dennis F. Jr. (1875–1951), Daniel B. (1877–1949), Timothy J. (1879–1941), John H. (1880–1962) and Joseph R. (1887–1918).",
+    personIds: [
+      "dennis-shine",
+      "honora-okeefe",
+      "patrick-shine",
+      "margaret-fitzgerald",
+      "jeremiah-okeefe",
+      "margaret-obrien",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1968-frank-dean",
+    title: "Andover News, 29 Aug 1968, p. 1: Frank B. Dean's obituary",
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201968/Andover%20NY%20News%201968%203022.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"A native and lifelong resident of Andover, he was a son of Michael and Theresa McCormick Dean." Survived by "his widow, Margaret Shine Dean", daughters Theresa McAndrew and Rita Burdick, and "a son, George of Calimesa, Calif."',
+    detail:
+      "He died at Bethesda Community Hospital, Hornell, Saturday 24 Aug 1968, a retired farmer of Andover RD 1, a member of Blessed Sacrament Church and its Holy Name Society. Requiem Mass at Blessed Sacrament, Rev. John R. Shea; burial Gate of Heaven. Seven grandchildren. State death index file 65185, age 87. The Personals page of 8 Aug 1968 reports George arriving from Calimesa because of his father's illness.",
+    personIds: [
+      "frank-b-dean",
+      "margaret-shine",
+      "michael-dean",
+      "teresa-m-mccormick",
+      "george-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-olean-times-herald-1971-margaret-dean",
+    title: 'Olean Times Herald, 24 Mar 1971, p. 8: "Mrs. Frank Dean"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201971/Olean%20NY%20Times%20Herald%201971%2001092.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Dean was born in Wellsville, a daughter of Dennis and Honora Keefe Shine. In November 1907, she married Frank Dean, who died Aug. 24, 1968."',
+    detail:
+      "She died at the Wellsville Nursing Home on Monday 22 Mar 1971 after a long illness. Survivors: daughters Teresa McAndrew and Rita Burdick, son George Dean of Calimesa, Calif., grandchildren and great-grandchildren, and a sister, Mrs. Leo (Mary) Anderson of Wellsville. A member of Blessed Sacrament Church and its Altar Society; Requiem Mass at Blessed Sacrament and burial at Gate of Heaven. State death index file 16845, age 84.",
+    personIds: [
+      "margaret-shine",
+      "frank-b-dean",
+      "dennis-shine",
+      "honora-okeefe",
+      "george-dean",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-child-gazetteer-1875-andover",
+    title: "Child's Gazetteer of Allegany County, 1875, p. 149: Andover",
+    domain: "archive.org",
+    url: "https://archive.org/details/gazetteerbusines00chil/page/n162/mode/1up",
+    branch: "dean",
+    recordType: "directory",
+    usedFor:
+      '"DEAN, MICHAEL, (Andover,) r 35, farmer 100." Two entries read "Dean, Patrick, (Andover,) r 37, farmer 100" and "… r 45, farmer 100"; one is Patrick, the other Anthony P. Dean\'s son Patrick A.',
+    detail:
+      "Hamilton Child, Gazetteer and Business Directory of Allegany County, N.Y., for 1875. Road numbers refer to the gazetteer's map. Anthony Dean (probably Anthony P.) farmed 180 acres on road 35; Henry Horan 100 acres on road 38.",
+    personIds: ["michael-dean", "patrick-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1926-st-mccormick",
+    title: 'Andover News, 18 Jun 1926: "S. T. McCormick"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201926/Andover%20NY%20News%201926%201736.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      "Stanislaus T. McCormick of Andover, a possible brother of Teresa, died at St. James Mercy Hospital, Hornell, 12 Jun 1926. The notice names no parents and no Dean relative, so the kinship stays a lead.",
+    detail:
+      "Survivors: his wife; a daughter, Mrs. Mary Dempsey of Troupsburg; brothers John of Durango, Colo., and Frank of Hornell; sisters Mrs. William Shannessey and Elizabeth McCormick of Troupsburg and Mrs. James F. Sullivan of Hornell. Buried at St. John's. State death index cert. 40414.",
+    personIds: ["teresa-m-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1901-anthony-p-dean-family",
+    title:
+      'Andover News, 7 Aug 1901, p. 1: "Mrs. Margaret Dean" (widow of Anthony P. Dean)',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201901/Andover%20NY%20News%201901%204798.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      "The other Andover Dean family: Anthony P. Dean and his wife Margaret came from Ireland about 1846, landing at Quebec, worked on the Erie Railroad near Binghamton, and settled at Andover in 1850 or 1851. Neither this notice nor their daughter's names Patrick Dean.",
+    detail:
+      "Margaret died at Wellsville aged 79; her six children were Patrick, William, Bartholomew and John Dean of Andover and Michael Dean and Mrs. J. D. Magner of Wellsville. Her husband Anthony died 29 Jan 1901. Their daughter Mrs. James O'Leary Jr.'s obituary (Andover News, 17 Jul 1901) calls her the youngest of Anthony Dean's seven children.",
+    personIds: ["patrick-dean"],
+    isNew: true,
+  },
+
+  /* George, Irene and the Davis family of Hornell (Dec 2026) */
+  {
+    id: "src-andover-news-1937-davis-dean-wedding",
+    title: 'Andover News, 23 Apr 1937, p. 1: "Davis — Dean"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201937/Andover%20NY%20News%201937%205372.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Miss Kathryn Davis of Hornell became the bride of George D. Dean, son of Mr. and Mrs. Frank Dean of Andover" at St. Ann\'s church, Hornell, on Saturday 17 Apr 1937, attended by "Mr. and Mrs. Leo A. Davis of Hornell, brother and sister-in-law of the bride".',
+    detail:
+      'The first record found that names George\'s wife and his parents together. The couple were to live at 119 Seneca St., Hornell. The front page is the second page of the PDF. The paper repeated the wedding in "years ago" columns of 27 Apr 1967 and 16 Nov 1977.',
+    personIds: [
+      "george-dean",
+      "kathryn-irene-davis",
+      "leo-a-davis",
+      "frank-b-dean",
+      "margaret-shine",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1930-census-hornell-davis",
+    title:
+      "1930 census, Hornell Ward 1, ED 51-45, sheets 2B and 3B: the Davis family",
+    domain: "archive.org",
+    url: "https://archive.org/details/newyorkcensus00reel1649/page/n7/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Sheet 3B, 57 Washington St. (4 Apr 1930): "Davis, Kathryn, Head", owner, $8,000, 45, married, first married at 18, born New York of Irish-born parents; "— Irene, Daughter", 19, single, her father born in New York. Sheet 2B, 55 Washington St.: "Davis, Leo A", 24, a silk weaver, with his wife Hellen E. and daughter Mary E.',
+    detail:
+      "Kathryn is \"M\" (married), not widowed, but no husband lives with her. Both Irene's and Leo's lines give their father's birthplace as New York. He is not named.",
+    personIds: [
+      "kathryn-davis",
+      "kathryn-irene-davis",
+      "father-of-irene-davis",
+      "leo-a-davis",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1928-katherine-davis",
+    title:
+      "Evening Tribune-Times, Hornell, 1928: Mrs. Katherine Davis's property",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Hornell%20NY%20Evening%20Tribune/Hornell%20NY%20Evening%20Tribune%201928/Hornell%20NY%20Evening%20Tribune%201928%20-%202219.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '31 Aug 1928, p. 3: "Mrs. Katherine Davis has purchased the two family house at No. 57 Washington street from N. J. Travis". 20 Feb 1928, p. 5 (likely the same woman): the Carlton rooming house at 75 Broadway was being sold "by the present proprietress, Mrs. Katherine Davis", who planned to buy a cigar store that "her two sons will operate".',
+    detail:
+      "The February item is at https://fultonhistory.com/Newspapers%2023/Hornell%20NY%20Evening%20Tribune/Hornell%20NY%20Evening%20Tribune%201928/Hornell%20NY%20Evening%20Tribune%201928%20-%200446.pdf. Neither item mentions a husband.",
+    personIds: ["kathryn-davis", "leo-a-davis", "merlin-j-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1929-1930-davis",
+    title:
+      "Evening Tribune-Times, Hornell, 1929–30: the Davises of 57 Washington St.",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201933/Hornell%20NY%20Evening%20Tribune%20Times%201933%2000978_2.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '5 Apr 1930: "Miss Irene Davis of 57 Washington street is seriously ill at her home." 21 Jun 1929: "Merlin Davis of Andover spent yesterday at his home in Washington street." 10 Jan 1929: a lost-dog notice signed "M. J. Davis, 57 Washington street".',
+    detail:
+      'Old Fulton NY Post Cards files the 1930 items in its 1933 folder; the mastheads read 1930. "M. J. Davis" is most simply Irene\'s brother Merlin J. Davis, not her father.',
+    personIds: ["kathryn-irene-davis", "merlin-j-davis", "kathryn-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1932-davis-fire",
+    title:
+      "Evening Tribune-Times, Hornell, 13 Aug 1932: fire at Mrs. Kathryn Davis's house",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201932/Hornell%20NY%20Evening%20Tribune%20Times%201932%2001030_1.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Double House Owned by Mrs. Kathryn Davis Scene of Bad Fire … The house is occupied by Mrs. Davis on one side and by her son, Leo Davis and family, on the other." Proves Leo as her son.',
+    detail:
+      "The fire, on Friday afternoon 12 Aug 1932 at 55–57 Washington St., did about $2,000 of damage while Kathryn was in Dansville trying to sell the house. A fireman hurt his wrist (13 Aug, p. 5).",
+    personIds: ["kathryn-davis", "leo-a-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-george-dean-usmc",
+    title: "Andover News: Sgt. George Dean, U.S. Marine Corps (1942–45)",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201975/Andover%20NY%20News%201975%205713.pdf",
+    branch: "dean",
+    recordType: "military",
+    usedFor:
+      '"Sgt. George Dean arrived home this week being discharged from the U. S. Marine Corps after five years service, 30 months of which was spent overseas in the South Pacific Area. After visiting his parents, Mr. and Mrs. Frank Dean, he expects to return to Los Angeles, Calif., next month, where he has a position." (15 Nov 1945, reprinted 3 Dec 1975, p. 5.)',
+    detail:
+      'Also: "Sgt. George Dean USMC, arrived July 22 on the USS Salace [Solace] Hospital Ship from South Pacific. He was transferred to the US Naval Hospital at San Diego … He enlisted in the Marines on January 1, 1941" (1945, reprinted 20 Aug 1975, p. 3); his service address in Aug 1944, "Marine Guard, USN Disciplinary Barracks, N.O.B. Terminal Island, San Pedro, Calif." (3 Aug 1944, p. 3); and "P. F. C. George Dean" on Andover\'s list of servicemen (29 Oct 1942, p. 3).',
+    personIds: ["george-dean", "frank-b-dean", "margaret-shine"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-george-dean-california",
+    title:
+      "Andover News personals: George Dean of Los Angeles and Calimesa, Calif. (1947–76)",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201949/Andover%20NY%20News%201949%209576.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      'His letter of May 1949: "My father sent me some red seed potatoes last winter and I planted them the 10th of March. The tops are now above my knees. Thought you might be interested in seeing what Andover potatoes will do out here." Visits home from Los Angeles (1947, 1950, 1952) and from Calimesa (1964–76) name his parents and sisters.',
+    detail:
+      'From September 1950 the paper writes "Mr. and Mrs. George Dean" of California, and in 1952 "Mr. and Mrs. George Dean and family" of Los Angeles: a second wife, never named. In early 1948 Frank B. Dean spent three weeks with George in Los Angeles. In 1968 and 1971 George came from Calimesa for his father\'s last illness and his mother\'s death.',
+    personIds: [
+      "george-dean",
+      "frank-b-dean",
+      "margaret-shine",
+      "teresa-ann-dean",
+      "rita-l-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1968-frank-dean-mourners",
+    title:
+      "Andover News, 29 Aug 1968, p. 8: mourners at Frank B. Dean's funeral",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201968/Andover%20NY%20News%201968%203384.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      'Among the out-of-town mourners: Shine, Anderson and Keough relatives from Wellsville, "Mr. and Mrs. Francis Dean of Honell, N. Y., and Mr. and Mrs. David Dean of Corning, N, Y."',
+    detail:
+      "The paper gives no relationships. David Dean of Corning, married, about 40 miles from Hornell, is likely David P. Dean, Frank's grandson.",
+    personIds: ["frank-b-dean", "david-phillip-dean"],
+    isNew: true,
   },
 
   /* ---------------- Green & Kieff line ---------------- */
@@ -2240,6 +4421,570 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     personIds: ["lester-green"],
     isNew: true,
   },
+  /* Kieff, McGill and McAuliffe records (Dec 2026) */
+  {
+    id: "src-canisteo-times-1912-kieff-mcgill-wedding",
+    title: 'Canisteo Times, 17 Jan 1912: "Kieff-McGill" wedding',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201912-1913/Canisteo%20NY%20Times%201912-1913%20-%200025.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "\"The marriage of Miss Mary McGill and Lagouri Kieff took place Wednesday morning at St. Mary's church\" (10 Jan 1912), with the reception at the home of the bride's parents, Mr. and Mrs. Jas. McGill.",
+    detail:
+      "Rexville column. The bridesmaid was Miss Mary Campbell, the bride's cousin, and the best man Harry Kieff, the groom's brother. The couple moved at once to a furnished home in Jasper, \"where they have rented a farm for the coming season\".",
+    personIds: [
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "james-j-mcgill",
+      "rose-anne-hamilton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1920-okieff-golden-wedding",
+    title:
+      'Canisteo Times, 18 Aug 1920, p. 6: "Golden Wedding of Mr. and Mrs. O\'Kieff"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201920-1921/Canisteo%20NY%20Times%201920-1921%20-%200267.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "\"Mr. O'Kieff was born in Ogdensburg, N. Y., in 1843, removing to Canandaigua, N. Y., and after a short time there came with his parents to Rexville. Mrs. O'Kieff was born at Sartwell, Pa., in 1847, a daughter of Mr. and Mrs. McAuliff of that place. The young couple were maried at Sartwell in 1870 by the Rev. Peter Patterson, the pastor of the bride.\"",
+    detail:
+      "Observed on Wednesday 11 Aug 1920 with a solemn mass at St. Mary's, Rexville, and a breakfast at home. Twelve children were born to them: six were living (Frank of Bradford, Pa., Harry of Pittsburgh, Edwin and Liguori of Rexville, Margaret of New York and Mrs. Talbot of Providence) and six had died.",
+    personIds: [
+      "michael-okieff",
+      "mary-c-mcauliffe",
+      "michael-mcauliffe",
+      "bridget-regan",
+      "dennis-okeeffe",
+      "legouri-michael-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1924-michael-okieff",
+    title:
+      'Canisteo Times, 23 Oct 1924, p. 1: "Michael O\'Kieff Dies at Home in Rexville"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201924-1925/Canisteo%20NY%20Times%201924-1925%20-%200504.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Michael O\'Kieff, 81 years old, a pioneer settler of Rexville, died Sunday morning at his home in that village. He was born in Ogdensburg, N. Y. He removed with his parents to Rexville early in the fifties."',
+    detail:
+      "Survived by his wife and sons Frank G. of Bradford, Pa., and Edward, LaGorie and Henry O'Kieff of Rexville, and daughters Margaret O'Kieff and Mrs. Mary Talbot of New York. \"Sunday morning\" is 19 Oct; his death certificate gives 9 p.m. on Saturday 18 Oct 1924.",
+    personIds: [
+      "michael-okieff",
+      "mary-c-mcauliffe",
+      "legouri-michael-kieff",
+      "dennis-okeeffe",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1927-james-mcgill",
+    title:
+      'Evening Tribune-Times, Hornell, 3 Jan 1927, p. 10: "James M\'Gill Dies After Long Illness"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Hornell%20NY%20Evening%20Tribune/Hornell%20NY%20Evening%20Tribune%201927/Hornell%20NY%20Evening%20Tribune%201927%20-%200005.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"James McGill died at this place early Wednesday morning after a prolonged illness. He is survived by his wife and one daughter, Mrs. Ligori Kiefe, five grand children, one brother, John, of Hornell and a brother and sister of this town."',
+    detail:
+      'Dateline Rexville, 31 Dec 1926; he died on Wednesday 29 Dec. The Canisteo Times of 6 Jan 1927, p. 3, adds only that "James McGill of Greenwood died last week. He had been ill for a long time." The brother and sister at Rexville were probably William B. McGill (1865–1945) and Rosetta McGill (1867–1956).',
+    personIds: [
+      "james-j-mcgill",
+      "rose-anne-hamilton",
+      "mary-magdalene-mcgill",
+      "legouri-michael-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1930-rose-ann-mcgill",
+    title:
+      'Canisteo Times, 17 Apr 1930, p. 5: Rose Ann McGill "very ill" on Irish Hill',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201930-1931/Canisteo%20NY%20Times%201930-1931%20-%200125.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      'Wileyville column: "Miss Rosetta McGill spent Saturday night at Ligori Keife\'s on Irish Hill helping care for Mrs. Keefe and her mother, Mrs. Roseanna McGill both of whom are very ill."',
+    detail:
+      "Rose Ann's death is dated 8 Apr 1930 in the tree, yet this issue of 17 Apr still reports her very ill; either the country column ran late or the date needs checking.",
+    personIds: [
+      "rose-anne-hamilton",
+      "mary-magdalene-mcgill",
+      "legouri-michael-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1934-mary-okieff",
+    title:
+      'Canisteo Times, 26 Apr 1934, p. 4: "Mrs. Michael O\'Kieff of Rexville Passed Away"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201934-1935/Canisteo%20NY%20Times%201934-1935%20-%200139.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      "\"Mrs. Mary C. O'Kieff, wife of the late Michael O'Kieff, prominent residents of Rexville, died at her home in that place on Thursday. She had been ill for several months. She had been a resident of Rexville for 65 years.\"",
+    detail:
+      "Survived by Mrs. Mary Talbot and Miss Margaret O'Kieff of New York, Harry O'Kieff of Genesee, and Edmond and \"Leguorea\" O'Kieff of Rexville. The Rexville column on the same page reports the funeral on Monday at 10:00, requiem mass by Rev. Wm. Cannan assisted by Rev. C. A. Silke, with relatives from Olean, Bradford and Coudersport.",
+    personIds: ["mary-c-mcauliffe", "michael-okieff", "legouri-michael-kieff"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1934-mary-okieff-will",
+    title: "Canisteo Times, 10 May 1934, p. 2: Mary O'Kieff's will",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201934-1935/Canisteo%20NY%20Times%201934-1935%20-%200153.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "\"The will of Mary O'Kieff of West Union was admitted for probate by Judge John C. Wheeler at Bath … The residue of the property is divided with a son, Edmond D. O'Kieff, and the children of Liguori O'Kieff.\"",
+    detail:
+      'Estate: $2,000 realty and more than $5,000 personalty. The Rexville house went jointly to Harry and Margaret; securities equally to Margaret and Mary K. Talbot; $350 to "Liguori M. O\'Kieff, a grandson" (perhaps a misprint) and $400 to granddaughter Marion Talbot.',
+    personIds: [
+      "mary-c-mcauliffe",
+      "legouri-michael-kieff",
+      "margaret-teresa-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1938-greenwood-class",
+    title:
+      "Canisteo Times, June 1938: Greenwood Central School's class of 1938",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201938-1939/Canisteo%20NY%20Times%201938-1939%20-%200205.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '30 Jun 1938, p. 3: at the commencement on Monday 27 Jun 1938, diplomas went to the eight seniors, among them "Margaret I. Kieff". 23 Jun 1938, p. 5, lists her among the members of the senior class.',
+    detail:
+      'The middle initial is printed "I." rather than "T." for Teresa. The baccalaureate preacher was Rev. Raymond Lynd, pastor of St. Mary\'s, Rexville. The class\'s Christmas party (29 Dec 1938, p. 3) lists Margaret Kieff with two classmates.',
+    personIds: ["margaret-teresa-kieff"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1953-kieff-family",
+    title:
+      "Canisteo Times, 1953: Mrs. Margaret Greene and the Victor Clevelands at 66 Maple St.",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201952-1953/Canisteo%20NY%20Times%201952-1953%20-%200906.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '31 Dec 1953, p. 4, "Christmas Hosts": the guests of Mr. and Mrs. Legouri Kieff at 66 Maple St. included "Mr. and Mrs. Victor Cleveland" and all 14 grandchildren. 20 Aug 1953, p. 8: "Mrs. Margaret Greene, of Corning visited her parents, Mr. and Mrs. L. M. Kieff of Maple street".',
+    detail:
+      "The August item is at https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201952-1953/Canisteo%20NY%20Times%201952-1953%20-%200739.pdf. Margaret married Vic I. Cleveland on 12 Dec 1953, two weeks before the Christmas party.",
+    personIds: [
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "margaret-teresa-kieff",
+      "vic-i-cleveland",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-democrat-chronicle-1961-legouri-kieff",
+    title:
+      "Democrat and Chronicle, Rochester, 5 Feb 1961, p. 11A: Legouri M. Kieff",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Rochester%20NY%20Democrat%20Chronicle%201949-1970/Rochester%20NY%20Democrat%20Chronicle%201961/Rochester%20NY%20Democrat%20Chronicle%201961%20-%202123.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Legouri M. Kieff, 77, of 66 Maple St., Canisteo, died at home yesterday (Feb. 4, 1961) following a long illness. A native of West Union, he resided there most of his life. He retired as a farmer 12 years ago and moved to Canisteo." Survivors include "four daughters, Mrs. Victor Cleveland and Mrs. Richard O\'Brien, both of Canisteo, Mrs. Alex Brown and Mrs. Craig Lewis, both of Rexville".',
+    detail:
+      "Also survived by his wife Mary McGill Kieff, sons Francis of Corning and M.Sgt. James Kieff of Laurel, Md., brother Edmund of Hornell, sister Mrs. Margaret Skaehill of Delray Beach, Fla., 21 grandchildren and eight great-grandchildren. Requiem high Mass at St. Mary's, Rexville. It names Margaret as Mrs. Victor Cleveland.",
+    personIds: [
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "margaret-teresa-kieff",
+      "mary-rita-brown",
+      "betty-lewis",
+      "kathryn-rose-obrien",
+      "francis-leo-kieff",
+      "james-richard-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-democrat-chronicle-1965-mary-kieff",
+    title:
+      "Democrat and Chronicle, Rochester, 25 Aug 1965, p. 9A: Mrs. Mary Kieff",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Rochester%20NY%20Democrat%20Chronicle%201949-1970/Rochester%20NY%20Democrat%20Chronicle%201965/Rochester%20NY%20Democrat%20Chronicle%201965%20a%20-%208022.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Mary Kieff, 76, of 66 Maple St., Canisteo, died Tuesday (Aug. 24, 1965) in her home. A native of West Union, she resided most of her life in Rexville, moving to Canisteo 16 years ago."',
+    detail:
+      "Survived by daughters Mrs. Richard O'Brien and Mrs. Vic Cleveland of Canisteo and Mrs. Craig Lewis and Mrs. Alex Brown of Rexville, sons Francis of Corning and James with the U.S. Army at Coventry, R.I., 24 grandchildren and 24 great-grandchildren. Crandall & Crandall Funeral Home; requiem high Mass at St. Mary's, Rexville.",
+    personIds: [
+      "mary-magdalene-mcgill",
+      "legouri-michael-kieff",
+      "margaret-teresa-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-st-marys-old-catholic-west-union",
+    title:
+      "St. Mary's Old Catholic Cemetery, West Union, and St. Mary's Cemetery, Rexville (Painted Hills)",
+    domain: "paintedhills.org",
+    url: "https://www.paintedhills.org/STEUBEN/OldCatholicCemWestUnion.html",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      '"HAMILTON Dennis, Spouse Margaret, Born 1819, Died Apr 26 1899, Age 80y"; "MCGILL Mary A, Spouse William, Born 1829, Died Sept 2 1894, Age 65y"; "O\'KIEFF Dennis, Spouse Mary, Born 1806, Died 1880"; "O\'KIEFF Michael, Spouse Mary C. McAulliffe, Born 11 Mar 1843, Died 18 Oct 1924".',
+    detail:
+      "Walked and photographed by Donna Allen, Aug 2003. The new St. Mary's list (https://www.paintedhills.org/STEUBEN/NewCatholicCem.html) has \"KIEFF, Ligouri M, Born 1883, Died 1961\" (his baptism and draft card say 1884), Mary M. Kieff (1889–1965), William B. McGill (1865–1945) and Rosetta McGill (1867–1956), probably James's brother and sister, and PFC William L. Kieff (1917–1942).",
+    personIds: [
+      "dennis-hamilton",
+      "mary-a-mcgill",
+      "dennis-okeeffe",
+      "mary-dunne",
+      "michael-okieff",
+      "mary-c-mcauliffe",
+      "james-j-mcgill",
+      "rose-anne-hamilton",
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "william-liguori-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-st-marys-sartwell-cemetery",
+    title:
+      "St. Mary's RC Cemetery, Sartwell, McKean Co., PA (PAGenWeb and Painted Hills)",
+    domain: "mckean.pagenweb.org",
+    url: "https://mckean.pagenweb.org/cemeteries/stmarycem.html",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      '"McAuliff | Michael | 9/26/1885 | 72y | low on hill" and "McAuliff | Catherine | dau. of M & B McAuliff".',
+    detail:
+      "Two independent transcriptions (also https://www.paintedhills.org/MCKEAN/StMarysRCcemsartwell.htm) read his death as 26 Sep 1885, aged 72; the tree had 26 Dec. No stone for Bridget (Regan) McAuliffe appears. A younger Michael McAuliff (1847–1927) is buried there too.",
+    personIds: ["michael-mcauliffe", "bridget-regan"],
+    isNew: true,
+  },
+  {
+    id: "src-mckean-history-1890-annin",
+    title:
+      "History of the Counties of McKean, Elk, Cameron and Potter (1890): Annin Township",
+    domain: "genealogytrails.com",
+    url: "https://genealogytrails.com/penn/mckean/1890history9.html",
+    branch: "green-kieff",
+    recordType: "reference",
+    usedFor:
+      'Among the "old families" of Newell Creek, settled about 1840, is Michael McAuliffe. St. Mary\'s Church there was established in 1847, and "Father P. J. Patterson, V. F., came in September, 1868. In 1869 he commenced the present church building".',
+    detail:
+      "So the 1870 wedding of Michael O'Kieff and Mary McAuliffe by \"Rev. Peter Patterson, the pastor of the bride\" took place while the new St. Mary's was being built.",
+    personIds: ["michael-mcauliffe", "mary-c-mcauliffe", "michael-okieff"],
+    isNew: true,
+  },
+
+  /* Lester, the Greenes and the Wheatons (Dec 2026) */
+  {
+    id: "src-andover-news-1941-greene-kieff-wedding",
+    title: 'Andover News, 22 May 1941, p. 5: "Greene—Kieff"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201941/Andover%20NY%20News%201941%207347.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"Miss Margaret Kieff, daughter of Mr. and Mrs. Ligouri Kieff of Rexville and Lester Greene, son of Mr. and Mrs. Elmer Greene of Andover were united in marriage Saturday morning at 9 o\'clock, by Rev. P. C. Tracy at the Immaculate Conception rectory in Wellsville. They were attended by Veronica Bassett and Walter Manion."',
+    detail:
+      "Saturday 17 May 1941, at Wellsville, Allegany Co., NY. The item is on page 5, the second page of the PDF. It proves Margaret's first husband was Elmer Greene's son Lester, and puts the wedding in New York, not Pennsylvania.",
+    personIds: [
+      "lester-green",
+      "margaret-teresa-kieff",
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-lester-greene-army",
+    title: "Andover News, 1942–44: Lester L. Greene in the Army",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208375.pdf",
+    branch: "green-kieff",
+    recordType: "military",
+    usedFor:
+      '9 Nov 1944, p. 1, "In Our Armed Forces": photographs of "Pfc. Lester L. Greene, 32282417, Co. C, 85th Infantry, APO 345, Camp Swift, Texas" and "Pfc. Montrose C. Greene", "sons of Mr. and Mrs. Elmer Greene of Andover".',
+    detail:
+      'Also: "Corp. Lester L. Greene, Co. A, 793 M. P. Bn., Camp Maxey, Texas" (31 Dec 1942, p. 1, https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201942/Andover%20NY%20News%201942%207688.pdf); "Pvt. Lester LaVern Greene" on the list of local boys in service (24 Sep 1942, p. 7); and his letter from Camp Hale to "Mrs. Lester Greene of this village" after his transfer "from the Military Police to the Ski Troop Infantry" (3 Dec 1943, p. 1, https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201943/Andover%20NY%20News%201943%208165.pdf).',
+    personIds: [
+      "lester-green",
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+      "montrose-clinton-greene",
+      "margaret-teresa-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-olean-times-herald-1945-lester-greene",
+    title: "Olean Times Herald, March 1945: Pfc. Lester Greene in Italy",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201945/.00407.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '24 Mar 1945, p. 7: "PFC. LESTER L. GREENE, [w]ho was wounded last February, [is] convalescing satisfactorily, ac[c]ording to word received by his [w]ife, Mrs Greene. Pfc. Greene received a deep [sh]rapnel wound in his right leg [w]hile fighting on the Italian front."',
+    detail:
+      '10 Mar 1945, p. 7 (https://fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201945/.00332.pdf): "PFC. LESTER GREENE is now fighting on the Italian front, and his brother, Pfc. Montrose Greene is in the Philippines, according to word received by their parents, Mr. and Mrs. Elmer Greene."',
+    personIds: [
+      "lester-green",
+      "margaret-teresa-kieff",
+      "elmer-r-greene",
+      "montrose-clinton-greene",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1944-1945-lester-greene",
+    title: "Canisteo Times, 1944–45: Pfc. Lester Greene and his wife",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201944-1945/Canisteo%20NY%20Times%201944-1945%20-%200532.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '5 Apr 1945, p. 8: "Mrs Margaret K. Greene has received word that her husband, Pfc. Lester Greene, has been wounded in action."',
+    detail:
+      '14 Sep 1944 (Rexville column): "Mrs. Lester Greene arrived home last week from Colorado, where she has been with her husband. Pfc. Greene has been transferred to a Southern camp." 5 Oct 1944, p. 8: "Pfc. Lester Greene, who has been spending a 17-day furlough with his wife and parents, last week returned to Camp Swift, Texas."',
+    personIds: ["lester-green", "margaret-teresa-kieff"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1945-1946-lester-linda",
+    title: "Andover News, 1945–46: Lester Greene, his wife and daughter Linda",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201945/Andover%20NY%20News%201945%208773.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '19 Jul 1945, p. 8: "Mr. and Mrs. Lester Greene and daughter Linda passed Sunday with her parents, Mr. and Mrs. Ligouri Kieff of Rexville." 14 Mar 1946, p. 8: "Lester Greene and daughter Linda of Wellsville are spending a few days with his parents, Mr. and Mrs. Elmer Greene while Mrs. Greene is in the Jones Memorial hospital."',
+    detail:
+      "These name Linda as Lester and Margaret's daughter. The March 1946 item is at https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201946/Andover%20NY%20News%201946%208968.pdf. On 15 Nov 1945, p. 9: \"Pfc. Lester Green arrived home Sunday, discharged from the Army after four years' service\" (likely him).",
+    personIds: [
+      "lester-green",
+      "margaret-teresa-kieff",
+      "linda-a-green",
+      "elmer-r-greene",
+      "legouri-michael-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1934-lester-quits-school",
+    title: "Andover News, 8 Jun 1934, p. 6: Andover High School sports column",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201934/Andover%20NY%20News%201934%204201.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      "\"Lester Green, Andover's fast shortstop has quit school thus lessening A. H. S. chances considerably in next week's game.\"",
+    detail:
+      'From "The Hi Herald", the Andover High School page. He was 16; the other local Lester Green was about 28. Likely him.',
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1918-elmer-green-boy",
+    title:
+      'Andover News, early June 1918: "Mr. and Mrs. Elmer Green welcomed an 8-pound boy"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201918/Andover%20NY%20News%201918%209075.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      'Crittenden District column: "Miss Mary Wheaton is visiting Mrs. Elmer Green. … Mr. and Mrs. Elmer Green welcomed an 8-pound boy at their home Tuesday. Mother and child are doing nicely."',
+    detail:
+      "Lester was born on Tuesday 28 May 1918. The paper does not name the boy, and the column's own date is uncertain, so this is Likely. Mary Wheaton was Edythe's younger sister.",
+    personIds: ["lester-green", "elmer-r-greene", "edythe-cora-wheaton"],
+    isNew: true,
+  },
+  {
+    id: "src-willing-vital-records-genweb",
+    title:
+      "Willing, Allegany Co., NY: births 1890–1920 and marriages 1849–1920 (NYGenWeb)",
+    domain: "allegany.nygenweb.net",
+    url: "https://allegany.nygenweb.net/willing-marriages.html",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      'Marriage, Hallsport, 7 Apr 1918: "Green | Elmer R. | Independence NY | 22 | Farmer | Willing NY | Orville M. | … | Dickerson | Eunice" to "Edith Cora | Wheaton | Bingham Pa | 18 | … | Clinton | … | Hawley | Susan". Birth: "Green | Elmer R. | M | 26 Mar 1896 | Willing NY | Eunice | Dickinson | 32 | … | Oliver | Green | 45".',
+    detail:
+      'Transcriptions of the Town of Willing registers by Charlie Barrett. The births page (https://allegany.nygenweb.net/willing-births.html) also has Elmer\'s brothers Edward (6 Apr 1883, father "Oliver Montrose Greene") and Earl C. (2 Apr 1888). "Orville" in the marriage row is a slip for Oliver.',
+    personIds: [
+      "elmer-r-greene",
+      "edythe-cora-wheaton",
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+      "clinton-a-wheaton",
+      "susan-e-hawley",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1910-clarence-green",
+    title: 'Andover News, 2 Dec 1910, p. 1: "Clarence Green Accidentally Shot"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201910/Andover%20NY%20News%201910%206982.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Clarence Green was born on Oct. 4, 1890, in the town of Willing, the son of O. M. Green and Eunice Dickinson Green … Besides his parents, he is survived by three brothers: Edward, of Willing; and Earle and Elmer Green of Independence; also by two sisters: Mrs. Lottie Hodgkins and Mrs. Nellie Loring, both of Willing."',
+    detail:
+      "Elmer's brother, killed at Hallsport on Monday 28 Nov 1910 when a friend picked up a new shotgun in the farm kitchen and it went off. Buried at Yorks Corners.",
+    personIds: [
+      "elmer-r-greene",
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-eunice-windsor",
+    title:
+      "Andover News, 1944–50: Mrs. Eunice Windsor visits her son Elmer Greene",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201950/Andover%20NY%20News%201950%209779.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '23 Feb 1950, p. 8: "Mrs. Eunice Windsor and son Earl Greene of Wellsville were Sunday visitors at the home of their son and brother, Mr. and Mrs. Elmer Greene."',
+    detail:
+      'Also 17 Aug 1944, p. 4 ("Mrs. Eunice Windsor of Wellsville is spending this week at the home of her son, Mr. and Mrs. Elmer Greene") and 22 Mar 1945, p. 8 (Elmer, his wife and "Mrs. Lester Greene" visit his brother Earl Greene at Belmont). Elmer\'s mother remarried after Oliver\'s death in 1917.',
+    personIds: [
+      "eunice-f-dickinson",
+      "elmer-r-greene",
+      "margaret-teresa-kieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-achs-yorks-corners",
+    title: "Yorks Corners Cemetery, Willing (ACHS listing)",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/index.php/research/cemeteries/u-z/willing41/1697-yorks-corners-cemetery-a-g-listings",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      '"Green | Oliver M. | Feb 13, 1851 - Dec 20, 1917 (Info from Embser Books)"; "Green | Edward | Apr 6, 1883 - Nov 1947 (Died in Owasso Michigan, son of Oliver and Eunice Dickinson Green)".',
+    detail:
+      "Also Samuel Green (d. 18 Oct 1896, aged 72, Co. G, 136th NYSV) and his wife Ruth (d. 19 Sep 1888, aged 64), in whose 1860 Willing household Oliver M., 9, appears (Painted Hills 1860 census transcription, https://www.paintedhills.org/ALLEGANY/1860WillingCen.html); that they were his parents is a lead only.",
+    personIds: ["oliver-montrose-green"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1933-clinton-wheaton",
+    title:
+      'Evening Tribune-Times, Hornell, 30 Jan 1933, p. 2: "Attend Funeral"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201933/Hornell%20NY%20Evening%20Tribune%20Times%201933%2000106_1.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"Whitesville, Jan. 30—Mr. and Mrs. Merle Crittenden, Mr. and Mrs. Ray Rogers and Mr. and Mrs. Elmer Greene were in Ulysses, Pa., Sunday attending the funeral of Clinton Wheaton, father of Mrs. Crittenden, Mrs. Rogers and Mrs. Greene."',
+    detail: "Elmer and Edythe were living at Whitesville in January 1933.",
+    personIds: ["clinton-a-wheaton", "edythe-cora-wheaton", "elmer-r-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-tri-county-clippings-wheaton",
+    title:
+      "Tri-County Clippings, p. 546: Clinton Wheaton (1933) and Ambrose Wheaton (1917)",
+    domain: "joycetice.com",
+    url: "https://www.joycetice.com/clippings/tcobt546.htm",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      'Clinton: "The body of Clinton Wheaton of West Bingham, Pa., who died Friday in the Blossburg Hospital … He was twice married, first to Miss Susie Hawley, to which union 11 children were born, seven of whom survive." His daughters include "Mrs. Elmer Green … of Whitesvllle, N. Y." Ambrose (Corning Evening Leader, 16 Feb 1917): "Ambrose Wheaton died at his home near North Bingham, Monday afternoon … 77 years old … a soldier In the Civil War. He leaves … one son Clinton Wheaton, of West Bingham".',
+    detail:
+      "Transcriptions by the Tri-Counties Genealogy & History site (The History Center, Mansfield, Pa.); the original pages were not seen. Clinton died on Friday 27 Jan 1933, aged 62, and was buried in the family plot at North Bingham; his second wife was Mrs. Anna Smith. His sisters Mrs. Charles Sherman and Mrs. Cora Drake match Ambrose's daughters.",
+    personIds: [
+      "clinton-a-wheaton",
+      "susan-e-hawley",
+      "edythe-cora-wheaton",
+      "ambrose-h-wheaton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-sarah-marsh-obituary-2009",
+    title:
+      'Sarah E. "Sally" (Wheaton) Marsh obituary, Daytona Beach News-Journal, 2009',
+    domain: "legacy.com",
+    url: "https://www.legacy.com/us/obituaries/news-journalonline/name/sarah-marsh-obituary?id=22445802",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Born June 3, 1908 to Clinton and Susan (Hawley) Wheaton in West Bingham, Pennsylvania … Deceased brothers and sisters; Cleo, Merrick, Merle, Clayton, Leeta, Edythe, Mary, Betty, Aroneta and Donald."',
+    detail:
+      'Edythe\'s younger sister, aged 101. She recalled "three super mothers: her birth mother, Susan, who died when she was 8 years old; her step-mother, Anna Smith Wheaton; and her mother-in-law". Living survivors are not repeated here.',
+    personIds: ["edythe-cora-wheaton", "clinton-a-wheaton", "susan-e-hawley"],
+    isNew: true,
+  },
+  {
+    id: "src-north-bingham-cemetery",
+    title: "North Bingham Cemetery, Potter Co., PA (Painted Hills)",
+    domain: "paintedhills.org",
+    url: "https://www.paintedhills.org/POTTER/NBinghamCem.htm",
+    branch: "green-kieff",
+    recordType: "cemetery",
+    usedFor:
+      '"WHEATON, Susan E. (Halley). Spouse of Clinton A. Born 4-1871, died 2-25-1917. Age: 46"; "WHEATON, Ambrose H. … Born 8-1840, died 2-8-1917 - Son of Rufus and Elizabeth Wheaton … Civil War Vet, Co G, 53rd Regt PA Vol"; "WHEATON, Rufus. Spouse of Elizabeth. Born 06-10-1799, died 12-18-1875".',
+    detail:
+      'Clinton A. Wheaton is listed "Born 8-1871, died 6-21-1933"; the death date is wrong (he died 27 Jan 1933). Also Susan C. (Merrick) Wheaton (1842–1892), Ambrose\'s first wife; Elizabeth Wheaton (2 Apr 1801 – 11 Apr 1885); and three infant children of Clinton and Susan: the twins Merle and Merrick (1892) and Cleo (1893).',
+    personIds: [
+      "clinton-a-wheaton",
+      "susan-e-hawley",
+      "ambrose-h-wheaton",
+      "susan-c-merrick",
+      "rufus-wheaton",
+      "elizabeth-wheaton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-bingham-census-wheaton-hawley",
+    title:
+      "Bingham Township, Potter Co., PA, censuses 1850–1920 (Painted Hills transcriptions)",
+    domain: "paintedhills.org",
+    url: "https://www.paintedhills.org/POTTER/1900Census/1900BinghamCensus.htm",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '1900, dwelling 175: "WHEATON - Clinton? A. - Head - … Aug - 1871", "Susan E. - Wife - Apr - 1871", and "Edith C. - Dau - … Jul - 10/12"; next door, James C. Hawley (b. Aug 1842) and William A. Hawley. 1880, home 173: "HAWLEY James - 37", "HAWLEY Betsey - 34", "HAWLEY Susan - 9".',
+    detail:
+      '1910: Clint A. and Susie E. Wheaton with Clayton J., Leeta M., Edith C., Mary E., Bettie C. and Sarah E. 1850 and 1860: Rufus and Elizabeth Wheaton, both born New York, with Ambrose, 10 (1850). The Bingham biographies from the 1890 county history say John Henry\'s daughter Betsey was "Mrs. J.C. Hawley" (https://www.paintedhills.org/POTTER/beersBingham.htm).',
+    personIds: [
+      "edythe-cora-wheaton",
+      "clinton-a-wheaton",
+      "susan-e-hawley",
+      "james-c-hawley",
+      "betsey-henry",
+      "ambrose-h-wheaton",
+      "rufus-wheaton",
+      "elizabeth-wheaton",
+      "john-henry",
+      "susan-a-thompson",
+    ],
+    isNew: true,
+  },
+
   /* ---------------- Murdough & Kemp line ---------------- */
   {
     id: "src-buffalo-directory-1934",
@@ -2417,6 +5162,71 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     usedFor:
       "Ruled out: the snippet's Clarendon is in Virginia, and that Lois (b. about 1924) is 14 years too young.",
     personIds: ["lois-m-kemp"],
+  },
+
+  /* The Murdoughs of Tioga County, Pa. (Dec 2026) */
+  {
+    id: "src-1950-census-buffalo-robert-murdough",
+    title: "1950 census, Buffalo, ED 65-35, sheet 15: Robert C. Murdough",
+    domain: "1950census.archives.gov",
+    url: "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_York/43290879-New_York-117147/43290879-New_York-117147-0016.jpg",
+    branch: "murdough-kemp",
+    recordType: "census",
+    usedFor:
+      '"Murdough, Robert C", head, 39, born Pennsylvania, a rate clerk for a trucking company, at 317 Abbott Rd. (upstairs), with "Louise K." [Lois K.], wife, 40, born New York, and Charles K., son, 7.',
+    detail:
+      'Enumerated 7 Apr 1950. It shows that Robert was born in Pennsylvania about 1910–11, so Roy Sr.\'s family came to Buffalo from Pennsylvania. His brother Roy B. "Ben" Jr., 31, born New York, a WWII veteran, is in ED 65-66.',
+    personIds: [
+      "robert-c-murdough",
+      "lois-m-kemp",
+      "charles-k-murdough",
+      "roy-b-murdough-sr",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-pa-soldiers-orphan-schools-1895",
+    title:
+      "Pennsylvania Soldiers' Orphan Schools, annual reports 1895–98: the Murdough children",
+    domain: "archive.org",
+    url: "https://archive.org/details/annualreportofpe00penn_9/page/n417/mode/2up",
+    branch: "murdough-kemp",
+    recordType: "reference",
+    usedFor:
+      'Tioga County list, 1895, pp. 64–65: "Murdough, Roy B., Mar. 29, 1880, Aug. 16, 1893, Industrial", with Edith B. (b. 22 Apr 1881) and Chester P. (b. 21 May 1883); father "Chester P. Murdough, [Pvt.], E, 35th, [Pa.]", dead; mother living; application by "Addie L. Smith, Mainesburg".',
+    detail:
+      'The 1896 report (https://archive.org/details/annualreportofpe00penn_10/page/n89/mode/2up) repeats Roy and Edith, with the applicant as "Ada L. Smith". Children of dead Civil War soldiers were schooled at state expense; Roy was at the Industrial School (Scotland, Franklin Co.) and at Harford. That this Roy is our Roy rests on the rare name, the birth date (which fits his age at death) and Robert\'s Pennsylvania birth, so it is Likely.',
+    personIds: ["roy-b-murdough-sr", "chester-p-murdough", "adelaide-l-holden"],
+    isNew: true,
+  },
+  {
+    id: "src-scranton-tribune-1895-roy-murdough",
+    title: "Scranton Tribune, 1895: Roy Murdough at the Harford orphan school",
+    domain: "panewsarchive.psu.edu",
+    url: "https://panewsarchive.psu.edu/lccn/sn84026355/1895-02-26/ed-1/seq-3/",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '26 Feb 1895, p. 3, "Left Harford School. Six Truants from the Orphan\'s School Are at Large": "Six boys escaped from the Soldiers\' Orphan school, at Harford, Susquehanna county, on Sunday night. Their names are Bert Bath, of Pittston; Arthur Gardner, Earl Keely, Claude Thompson, Roy Murdough and Joseph McCandless."',
+    detail:
+      '25 May 1895, p. 5, "Day Spent at Harford" (https://panewsarchive.psu.edu/lccn/sn84026355/1895-05-25/ed-1/seq-5/): at the school\'s examination-day operetta "Fair Fatima", "Blue Beard … Roy Murdough". Also on Chronicling America.',
+    personIds: ["roy-b-murdough-sr"],
+    isNew: true,
+  },
+  {
+    id: "src-tioga-murdough-holden-records",
+    title:
+      "Tri-Counties transcriptions: Chester P. Murdough and Addie L. Holden",
+    domain: "joycetice.com",
+    url: "https://www.joycetice.com/marriage/tcobt348.htm",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      'Wellsboro Agitator, 22 Apr 1879: "Murdough-Holden. At Corning, NY, April 6, 1879, by Rev. J. V. Benham, Chester P. Murdough and Addie L. Holden, both of Mansfield, Pa."',
+    detail:
+      'Also: Prospect Cemetery, Mansfield, "Smith | Adelaide Holden | 1844 | 1908 | w/o Chester P. Murdough & A. J. Smith" (https://www.joycetice.com/cemt/prospectb02.htm); Troy Gazette-Register, 5 Jun 1902, "Miss Edith Murdough of Towanda, is visiting her mother, Mrs. A. J. Smith at Mainesburg"; and the 1957 obituary of Chester Percy Murdough of Los Angeles, "formerly a Mainesburg boy … survived by a sister, Edith at home and several nephews". Transcriptions only; another abstract dates the wedding 9 April.',
+    personIds: ["chester-p-murdough", "adelaide-l-holden", "roy-b-murdough-sr"],
+    isNew: true,
   },
 
   /* ---------------- Maulucci & Pelosi line ---------------- */
@@ -2740,6 +5550,176 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     ],
   },
 
+  /* Accadia, Ruvo del Monte and Buffalo (Dec 2026) */
+  {
+    id: "src-accadia-1888-paolo-maulucci",
+    title: "Accadia (Foggia) births 1888, act no. 189: Paolo Maulucci",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36024959/Lay31VA",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      'Registered 25 Nov 1888: born at 9:23 a.m. on the 24th, in the house at via P[a]lazzo no. 2[7], "da Maria Teresa Marinaccio di anni trenta, giornaliera, moglie di Donato Maulucci, di anni quarantatre, vaccaro, ambi domiciliati in Accadia", a boy named Paolo.',
+    detail:
+      "Italian civil registration (Stato civile italiano, Archivio di Stato di Foggia), image 115 of 131. The midwife Maddalena Fratello [or Fridello] reported the birth because the father was away. Witnesses Giuseppe Palumbo, 35, and Pietro Zanelli [or Zannelli], 28; Rose Maulucci, Donato's second wife, was born a Zanelli. The birth date is exactly Paul's.",
+    personIds: [
+      "paul-maulucci",
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-1929-donato-maulucci",
+    title:
+      "Buffalo Courier-Express and Evening News, 1929: Donato Maulucci's death and will",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201929/Buffalo%20NY%20Courier%20Express%201929%20-%207518.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "obituary",
+    usedFor:
+      '27 Aug 1929: "MAULUCCI—In this city, Aug. 25, 1929, Donato, beloved husband of Rose (nee Zanelli), father of Michael, Paul, Pasquale, John, Joseph, Anthony, Carl, Mary, Angeline and Concetta. Funeral … from the family residence, 1470 East Delavan avenue … and from St. Gerard Church … Burial at Mount Calvary Cemetery."',
+    detail:
+      "His will (Evening News, 23 Sep 1929, https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201929/Buffalo%20NY%20Evening%20News%201929%20d%20-%205291.pdf) leaves the estate to the widow for life, then $1000 each to \"the sons, Pa[olo] Maulucci, 221 Virginia street, and Michael Maulucci\", with the rest divided among Rose's children. 221 Virginia St. was Paul's house, so the testator is Paul's father.",
+    personIds: ["donato-tony-maulucci", "paul-maulucci", "rose-maulucci"],
+    isNew: true,
+  },
+  {
+    id: "src-evening-news-1945-rose-maulucci",
+    title: "Buffalo Evening News, 23 Feb 1945, p. 28: Rose (Zanelli) Maulucci",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201945/Buffalo%20NY%20Evening%20News%201945%20-%200509.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "obituary",
+    usedFor:
+      '"MAULUCCI—Rose (nee Zanelli) Maulucci, Feb. 21, 1945, beloved wife of the late Donato; mother of Pasquale, John, Joseph, Mrs. Virginia Chiesi, Mrs. Leo Algiati, Anthony, Pvt. Carl, U.S.A., somewhere in England, and Concetta; stepmother of Michael and Paul."',
+    detail:
+      "Funeral from 1470 East Delavan Ave. and St. Lawrence Church. It proves Rose was Paul's stepmother, not his mother. The 1956 death notice of Paul's half-sister Mary C. (Maulucci) Chiesi (Evening News, 20 Apr 1956) again lists Michael and Paul among her brothers.",
+    personIds: ["rose-maulucci", "paul-maulucci", "donato-tony-maulucci"],
+    isNew: true,
+  },
+  {
+    id: "src-courier-express-1980-paul-maulucci",
+    title: "Buffalo Courier-Express, 13 Jan 1980: Paul Maulucci",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201980/Buffalo%20NY%20Courier%20Express%201980%20a%2006160_2.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "obituary",
+    usedFor:
+      '"MAULUCCI — Paul, of Buffalo, N.Y., January 12, 1980; beloved husband of Briget Pelosi; devoted father of Daniel (Jean) Maulucci; Mrs. Clayton (Marie) Kennedy; son of the late Donato and Mari[e] Maulucci; grandfather of eight grandchildren and ten great-grandchildren".',
+    detail:
+      "Perna Funeral Home, Hertel Ave.; Mass of Christian Burial at Blessed Sacrament Chapel, Delaware Ave.; interment Mt. Calvary Cemetery. His surviving half-siblings: Angeline Olgiati, Joseph, Anthony and Concetta Maulucci. The page has no masthead; the date comes from the insertion code and the page's other notices.",
+    personIds: [
+      "paul-maulucci",
+      "bridget-pelosi",
+      "daniel-rocco-maulucci",
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-courier-express-pelosi-notices",
+    title: "Buffalo Courier-Express, 1935 and 1948: Donato and Margaret Pelosi",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201935/Buffalo%20NY%20Courier%20Express%201935%20-%206691.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "obituary",
+    usedFor:
+      '16 Aug 1935: "PELOSI—In Buffalo, August 13, 1935, Donato, beloved husband of Margaret Carnevale; father of Mrs. Frank Maraschiello, Mrs. Paul Maulucci, Mrs. Joseph Mambrea, Mrs. John Petock and Pasquale Pelosi. Funeral will be held from the family residence, 221 Virginia Street … and from St. Anthony\'s Church". 20 Dec 1948: "PELOSI—Margaret Pelosi (nee Carnevale) in Buffalo, N. Y., December 19, 1948, wife of the late Donato Pelosi; mother of … Mrs. Paul Maulucci".',
+    detail:
+      "The 1948 notice is at https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201948/Buffalo%20NY%20Courier%20Express%201948%20a%20-%200824.pdf: funeral from the Rubino funeral home, 202 Niagara St., and St. Anthony's Church. These are the first primary records of Margaret's maiden name. Bridget's sister Josephine (Pelosi) Maraschiello's 1977 notice confirms the five siblings.",
+    personIds: [
+      "donato-daniel-pelosi",
+      "margherita-carnevale",
+      "bridget-pelosi",
+      "paul-maulucci",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-courier-express-1939-paul-caretaker",
+    title:
+      'Buffalo Courier-Express, 19 Aug 1939, p. 7: "Burglars Loot Two Homes in North Buffalo"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201939/Buffalo%20NY%20Courier%20Express%201939%20-%204189.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "newspaper",
+    usedFor:
+      '"The Notingham Terrace burglary was reported by Paul Maulucci, 242 Virginia Street, caretaker for Clinton R. Wyckoff."',
+    detail:
+      "Likely Paul: the name, the street and the gardening work fit, but the house number is 242, not the family's 221.",
+    personIds: ["paul-maulucci"],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-daniel-maulucci-business",
+    title: "Buffalo papers, 1943–75: Daniel R. Maulucci and Seneca Plating Co.",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201950/Buffalo%20NY%20Evening%20News%201950%20c%20-%205516.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "directory",
+    usedFor:
+      'Business names, Evening News, 11 Oct 1950: "Seneca Plating Co., 1121 Seneca—Daniel Maul[u]cci." The Courier-Express of 12 Apr 1966 names "the Seneca Plating Co., operated by the building owner, Daniel R. Maulucci".',
+    detail:
+      'Also: an NLRB complaint against D-N-X Engine Corp. alleging it "discharged Albert Nappo, Daniel Maulucci and Leonard Cislo because of union membership" (Courier-Express, 28 Nov 1943, https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201943/Buffalo%20NY%20Courier%20Express%201943%20-%208533.pdf); judgments against "Daniel R. Maulucci, doing business as Seneca Plating Co." (1954, 1960); a fire at the 2½-story building at 1121 Seneca St. on 11 Apr 1966; and an arson fire on 19 Jan 1975 that did $25,000 of damage, when the firm was chrome-plating seat-belt buckles (https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201975/Buffalo%20NY%20Courier%20Express%201975%2000242.pdf).',
+    personIds: ["daniel-rocco-maulucci", "jean-cislo"],
+    isNew: true,
+  },
+  {
+    id: "src-front-page-1991-daniel-maulucci",
+    title:
+      'The Front Page (Lackawanna–Blasdell), 13 Feb 1991, p. 18: "Daniel R. Maulucci, Retired Businessman"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Blasdall%20NY%20Front%20Page/Blasdall%20NY%20Front%20Page%201991/Blasdall%20NY%20Front%20Page%201991%2000064_1.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "obituary",
+    usedFor:
+      '"Born in Buffalo, Maulucci was a graduate of the former Hutchinson Central High School. An accomplished drummer, he played in several area dance bands during the 1920s and \'30s. He was particularly proud of his Italian heritage … a member of the Lake Erie Italian Club in Lackawanna. Maulucci founded Seneca Plating, a metal-polishing business, in the early 1950s. He retired in 1982."',
+    detail:
+      "He died at Millard Fillmore Hospital on Wednesday 6 Feb 1991 after a long illness, aged 76. Survivors: his wife Jean Cislo Maulucci, daughters Beatrice J. Quinn, Barbara A. Murdough and Diane M. Gabioud, son Rev. David D. Maulucci, his mother Bridget Pelosi Maulucci, his sister Marie Kennedy, 14 grandchildren and four great-grandchildren.",
+    personIds: [
+      "daniel-rocco-maulucci",
+      "jean-cislo",
+      "bridget-pelosi",
+      "barbara-ann-maulucci",
+      "beatrice-quinn",
+      "diana-gabioud",
+      "david-daniel-maulucci",
+      "marie-maulucci-kennedy",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-1943-donald-p-maulucci",
+    title:
+      "Buffalo Evening News, 28 Oct 1943, p. 18: Pvt. Donald P. Maulucci killed",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201943/Buffalo%20NY%20Evening%20News%201943%20a%20-%200937.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "military",
+    usedFor:
+      '"Pvt. Donald P. Maulucci, son of Mr. and Mrs. Rocke Maulucci and brother of Miss Mary Maulucci of 14 Lafayette Ave., was killed in the North African Area, which includes Italy."',
+    detail:
+      "Settles the old question: the soldier was the son of Rocco Maulucci, not of Paul and Bridget, so he was not Daniel's brother.",
+    personIds: ["paul-maulucci"],
+    isNew: true,
+  },
+  {
+    id: "src-courier-express-1950-marie-maulucci",
+    title: 'Buffalo Courier-Express, 8 Jan 1950, p. 17-D: "Will Entertain"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201950/Buffalo%20NY%20Courier%20Express%201950%20-%200324.pdf",
+    branch: "maulucci-pelosi",
+    recordType: "newspaper",
+    usedFor:
+      '"Miss Henrietta Petock will entertain 20 guests at a luncheon today at Castle Inn Restaurant in Delaware Ave. to compliment Miss Marie M. Maulucci of Elmwood Ave., who will be married on January 21st to Clayton W. Kennedy, Jr., of Boston, Mass."',
+    detail:
+      "Henrietta Petock was presumably Marie's first cousin, a daughter of Bridget's sister Carrie (Mrs. John Petock).",
+    personIds: ["marie-maulucci-kennedy", "clayton-w-kennedy-jr"],
+    isNew: true,
+  },
+
   /* ---------------- Cislo line ---------------- */
   {
     id: "src-ssaci-cislo",
@@ -2799,6 +5779,96 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     recordType: "compiled-tree",
     usedFor: "Stella Cislo (1891–1970); her children include Jean Maulucci.",
     personIds: ["stella-zacharyasz"],
+  },
+
+  /* The Cislos and Zacharyaszes (Dec 2026) */
+  {
+    id: "src-evening-news-1951-john-cislo",
+    title: "Buffalo Evening News, 15 Nov 1951, p. 52: John Cislo",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201950/Buffalo%20NY%20Evening%20News%201951%20a%20-%201775.pdf",
+    branch: "cislo",
+    recordType: "obituary",
+    usedFor:
+      '"CISLO—John, Nov. 13, 1951, beloved husband of Stella (nee Zacharyasz); father of Walter, Leonard, Mrs. Bertha Dobala, Mrs. Jean Maulucci, Mrs. Viola Pokorski, Edward, Mrs. Mary LaPenna, Bernard, Mrs Florence Radominski, Mrs. Dorothy Cochrane, Mrs. Cecelia Polchlopek and John Jr.; brother of Mrs. Henrietta Stec and Mrs. Tekla Augustyn. Funeral from his late residence, 1261 Seneca, … and from Corpus Christi Church at 9. Burial in St. Stanislaus Cemetery."',
+    detail:
+      "First printed 14 Nov 1951. It proves John's death date (NY Death Index #67120). His sister Tekla (Cislo) Augustyn's 1962 notice (Courier-Express, 12 Aug 1962) names her as \"sister of Mrs. Henrietta Stec and the late John Cislo\"; she too was buried from Corpus Christi Church.",
+    personIds: [
+      "john-cislo",
+      "stella-zacharyasz",
+      "jean-cislo",
+      "florence-radominski",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-courier-express-1970-stella-cislo",
+    title:
+      "Buffalo Courier-Express, 27 Sep 1970, p. 32: Stella (Zacharyasz) Cislo",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201970/Buffalo%20NY%20Courier%20Express%201970%20c%20-%206925.pdf",
+    branch: "cislo",
+    recordType: "obituary",
+    usedFor:
+      '"CISLO—Stella (nee Zacharyasz), of Seneca St., Sept. 24, 1970, wife of the late John; dear mother of Walter (Lillian), Bernice Dobala, Mrs. Daniel (Jean) Maulucci, … and the late Leonard (Mary) Cislo; grandmother of 32 grandchildren and 28 great-grandchildren; sister of Stanley and Frances Burkowski, Victoria Musialowski, Walter (Mary) Zacharyasz."',
+    detail:
+      "Funeral from the Pacer Funeral Home, Sycamore St., and St. Monica's Church. Her siblings are the same four named in her father Michael Zacharyasz's 1933 will.",
+    personIds: [
+      "stella-zacharyasz",
+      "john-cislo",
+      "jean-cislo",
+      "michael-zacharyasz",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-evening-news-1933-zacharyasz-estate",
+    title:
+      'Buffalo Evening News, 9 Feb 1933, p. 13: "Children to Share Zacharyasz Estate"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201933/Buffalo%20NY%20Evening%20News%201933%20c%20-%200995.pdf",
+    branch: "cislo",
+    recordType: "newspaper",
+    usedFor:
+      '"Children of Michael Zacharyasz share his $9000 estate, his will filed Thursday for probate with Surrogate Louis B. Hart, stipulates. Mr. Zacharyasz died Jan. 28. Franciszka Burkowska, daughter, Lockport, receives $2500. Stanislawa Cislo, daughter, 191 Fillmore avenue, receives $500. Stanislaus Zacharyasz, 152 Miller avenue, Wladyslaw Zacharyasz, 105 Miller avenue, sons, and Wiktorya Musialowski, 1275 Walden avenue, daughter, receive $2000 each."',
+    detail:
+      'Stella is Stanisława; her four co-heirs are exactly the siblings in her 1970 obituary, and the later death notices of Stanley (1976), Walter (1977) and Frances Burkowski (1981) name "the late Stella Cislo" as their sister. The State death index has Micheal Zacharyasz, Buffalo, 28 Jan 1933, cert. 1379. The Cislos\' 1934 and 1937 address was 100 Fillmore Ave., so "191" may be a misprint.',
+    personIds: ["michael-zacharyasz", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-zacharyasz-records",
+    title:
+      "Buffalo directories and legal notices: Michael Zachariasz, 1902–1926",
+    domain: "archive.org",
+    url: "https://archive.org/details/1902-buffalo-ny-directory/page/n1259/mode/1up",
+    branch: "cislo",
+    recordType: "directory",
+    usedFor:
+      '"Zachariasz Michael lab. r. 27 Concord" (1902); "Zachariasz Michael, lab. r. 45 Newton" (1903); "Zacharyacz Michael lab r 485 Lovejoy" (1906). The Buffalo Evening News of 23 Jun 1926 lists among discharged mortgages "John Cislo to Michael Zacharyasz, June 1, 1920".',
+    detail:
+      "The only Michael of the surname, in any spelling, in those directories; all three streets are on the Polish East Side. Likely Stella's father, as is the 1920 mortgage, in which John Cislo borrowed from him (1926 page: https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201926/Buffalo%20NY%20Evening%20News%201926%20b%20np%20-%204015.pdf).",
+    personIds: ["michael-zacharyasz", "john-cislo"],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-cislo-family-notices",
+    title: "Buffalo papers, 1937–81: Cislo and Zacharyasz family notices",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201958/Buffalo%20NY%20Evening%20News%201958%20a%20-%202591.pdf",
+    branch: "cislo",
+    recordType: "obituary",
+    usedFor:
+      'Leonard Cislo, 1958: "son of Stella (nee Zacharyasz) and the late John Cislo; brother of Walter, Mrs. Bernice Dobala, Mrs. Jane Maulucci, Mrs. Viola Pokorski …". Frances Burkowski, 1981: "Frances (nee Zacharyasz) … sister of Victoria Zachary and the late Stella (late John) Cislo, Stanley and Walter (late Mary) Zacharyasz".',
+    detail:
+      "Also the marriage licence of John Pokorski and Viola Cislo, both of 100 Fillmore Ave. (Evening News, 14 Sep 1937), and the 1950 census, which records Stella's brother Walter (\"Ladislaus\") Zacharyasz, 49, as born in Poland and naturalized, proprietor of an ornamental iron shop, but her brother Stanley M., 54, a coal dealer, as born in New York. Frances's notice is at https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201981/Buffalo%20NY%20Courier%20Express%201981%2011648_1.pdf.",
+    personIds: [
+      "stella-zacharyasz",
+      "john-cislo",
+      "jean-cislo",
+      "michael-zacharyasz",
+    ],
+    isNew: true,
   },
 
   /* ---------------- Ireland ---------------- */
