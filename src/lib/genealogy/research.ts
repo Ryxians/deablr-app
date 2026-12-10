@@ -1410,10 +1410,13 @@ export const RESEARCH_QUESTS: Array<ResearchQuest> = [
     title: "Find the Cislo and Zacharyasz home villages in Poland",
     priority: 3,
     branch: "cislo",
-    status: "open",
+    status: "in-progress",
     goal: "No record found yet names a village, district or parish in Europe for John Cislo, Stella Zacharyasz or her father Michael. Find one, and find Stella's mother.",
     steps: [
-      "Order Michael Zacharyasz's 1933 death certificate (Buffalo, cert. 1379) and John Cislo's (1951, #67120): they ask for the father's and mother's names and birthplaces.",
+      "Done (Dec 2026, round three): John Cislo's 1942 draft card gives \"DATE OF BIRTH 4 24 1888 … PLACE OF BIRTH Mielec Poland\". Stella's brother Stanley was born in Buffalo on 2 Nov 1896; the 1940 census gives Stella's birthplace as Poland.",
+      "Mielec (Podkarpackie): the Catholic parish of Mielec's baptisms for 1888 (24 Apr 1888, Jan Cisło), via the diocese of Tarnów archive or FamilySearch films; Geneteka indexes few Mielec births of 1888–92.",
+      "John Cislo's naturalization: an index card for a John Cislo naturalized at the federal court in Buffalo in 1923 (petition 6780) may be his; the petition would name his ship, arrival and wife.",
+      "Order Michael Zacharyasz's 1933 death certificate (Buffalo, cert. 1379) and John Cislo's (1951, #67120): they ask for the father's and mother's names and birthplaces. Stanley's November 1896 Buffalo baptism should name Stella's mother.",
       "Read Michael's will and probate file (Erie County Surrogate's Court, February 1933): petitions often name the testator's birthplace and all heirs.",
       "Find John's and Michael's naturalization papers (Erie County courts or the U.S. District Court at Buffalo); papers after 1906 give the town of birth and the ship.",
       'Done (Dec 2026, round two): John and Stella married at Buffalo on 6 Oct 1909 (NY State marriage index, certificate 20373). The 1950 census (ED 65-240, indexed as "Ceslo") has John born in Poland and naturalized, and Stella\'s birthplace corrected from Poland to New York.',
@@ -2663,6 +2666,19 @@ export const RESEARCH_LOG: Array<ResearchLogEntry> = [
     sourceIds: [
       "src-accadia-1875-donato-maria-teresa-marriage",
       "src-accadia-1877-1878-maulucci-births",
+    ],
+  },
+  {
+    id: "log-r3-cislo-mielec",
+    branch: "cislo",
+    kind: "found",
+    date: ROUND_THREE,
+    text: "John Cislo's 1942 draft card gives his birth as 24 Apr 1888 at Mielec, Poland (Austrian Galicia), with \"Stella wife\" at the same address: the first record to name the family's home town. The 1940 census has John and \"Stanislawa\" both born in Poland and naturalized. Stella's brother Stanley was born in Buffalo in 1896, and the Mary Zacharyasz who died in 1926, aged 26, is ruled out as Stella's mother.",
+    personIds: ["john-cislo", "stella-zacharyasz", "michael-zacharyasz"],
+    sourceIds: [
+      "src-wwii-draft-card-john-cislo",
+      "src-1940-census-buffalo-cislo",
+      "src-zacharyasz-buffalo-1896-1902",
     ],
   },
   /* Deep dive: George, Irene and the Davis family */

@@ -367,7 +367,8 @@ describe("privacy", () => {
       RESEARCH_LOG,
       EDITORIAL_CALLOUTS,
     ])
-    // Find a Grave memorial and photo ids and newspapers.com page ids are
+    // Find a Grave memorial and photo ids, newspapers.com page ids and
+    // National Archives catalog ids are
     // nine digits long but are not SSNs. Only these exact ids, and only
     // inside those sites' URLs, are exempt: any other nine-digit number,
     // in a URL or in display text, still fails.
@@ -384,9 +385,12 @@ describe("privacy", () => {
       "845825980", // News and Citizen, 10 Sep 1998, p. 1
       "535409370", // Rutland Herald, 16 Jun 1999, p. 14
       "218609171", // Find a Grave memorial: Elizabeth (Cleary) Clarke
+      "260476290", // National Archives catalog: John Cislo's 1942 draft card
+      "260305120", // National Archives catalog: Stanley Zacharyasz's draft card
+      "133545646", // National Archives catalog: 1940 census, ED 64-130
     ])
     const RECORD_URL =
-      /https:\/\/(?:www\.findagrave\.com\/memorial\/|images\.findagrave\.com\/photos\/\d{4}\/\d{3}\/|www\.newspapers\.com\/image\/)(\d{9})(?!\d)/g
+      /https:\/\/(?:www\.findagrave\.com\/memorial\/|images\.findagrave\.com\/photos\/\d{4}\/\d{3}\/|www\.newspapers\.com\/image\/|catalog\.archives\.gov\/id\/)(\d{9})(?!\d)/g
     const exempted = [...everything.matchAll(RECORD_URL)].map((m) => m[1])
     for (const id of exempted) expect(RECORD_IDS.has(id), id).toBe(true)
     expect(new Set(exempted)).toEqual(RECORD_IDS)

@@ -3686,6 +3686,73 @@ const MAULUCCI_RECORDS_3: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Round three: Mielec, and the Zacharyaszes in Buffalo               */
+/* ------------------------------------------------------------------ */
+
+const CISLO_RECORDS_3: Array<SnapshotAsset> = [
+  record("1942_WWII_Draft_Card_John_Cislo_born_24_Apr_1888_Mielec_Poland.jpg", {
+    id: "snap-1942-draft-card-john-cislo",
+    title:
+      "WWII draft card, 1942: John Cislo, born 24 Apr 1888 at Mielec, Poland",
+    caption: `Fourth Registration, serial U-2394: "JOHN CISLO … 195 Orlando St. Bf Erie N.Y. … AGE IN YEARS 53 … DATE OF BIRTH 4 24 1888 … PLACE OF BIRTH Mielec Poland … Stella wife same address … Lackawanna Steel Co." Image: National Archives (public domain).`,
+    kind: "record",
+    year: 1942,
+    branch: "cislo",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    originalUrl: "https://catalog.archives.gov/id/260476290",
+    sourceIds: ["src-wwii-draft-card-john-cislo"],
+    alt: "WWII draft registration card for John Cislo, born April 24, 1888, Mielec, Poland, wife Stella.",
+  }),
+  record(
+    "1940_Census_Buffalo_ED64-130_sh5B_John_and_Stanislawa_Cislo_100-104_Fillmore.jpg",
+    {
+      id: "snap-1940-census-buffalo-cislo",
+      title: "1940 census, Buffalo: John and Stanislawa Cislo",
+      caption: `ED 64-130, sheet 5B, 100–104 Fillmore Ave.: "Cislo, John", head, 50, born Poland, naturalized, foreman at a radiator factory; "Stanislawa", wife, 49, born Poland, naturalized. The children's lines are not shown. Image: National Archives.`,
+      kind: "census",
+      year: 1940,
+      branch: "cislo",
+      personIds: ["john-cislo", "stella-zacharyasz"],
+      originalUrl: "https://catalog.archives.gov/id/133545646",
+      sourceIds: ["src-1940-census-buffalo-cislo"],
+      alt: "1940 census rows for John Cislo, 50, and his wife Stanislawa, 49, both born in Poland.",
+    }
+  ),
+  record(
+    "1920_Buffalo_Courier_Michael_Zacharyasz_deed_and_mortgage_John_Cislo_Lovejoy.jpg",
+    {
+      id: "snap-1920-buffalo-courier-zacharyasz-cislo-deed",
+      title: "Buffalo Courier, 8 Jun 1920: Michael Zacharyasz to John Cislo",
+      caption: `"DEEDS—CITY … Michael Zacharyasz to John Cislo, Lovejoy, south side, 100 ft. of Hilton, 33x100." and "MORTGAGES—CITY … John Cislo to Michael Zacnaryasz, Lovejoy, e. of Hilton". John bought his father-in-law's Lovejoy St. lot. ${FULTON}`,
+      kind: "newspaper",
+      year: 1920,
+      branch: "cislo",
+      personIds: ["john-cislo", "michael-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier/Buffalo%20Ny%20Courier%201920/Buffalo%20Ny%20Courier%201920%20-%204345.pdf",
+      sourceIds: ["src-buffalo-courier-1920-zacharyasz-cislo-deed"],
+      alt: "Real-estate column listing a deed from Michael Zacharyasz to John Cislo and a mortgage back.",
+    }
+  ),
+  record(
+    "1902_Buffalo_Review_Discharge_of_Mortgages_Mary_H_Foster_to_Michael_Zachariasz.jpg",
+    {
+      id: "snap-1902-buffalo-review-michael-zachariasz",
+      title: "Buffalo Review, 18 Jun 1902: a mortgage to Michael Zachariasz",
+      caption: `"Discharge of Mortgages. Mary H. Foster to Michael Zachariasz. May 1902." Michael held property in Buffalo by 1902. ${FULTON}`,
+      kind: "newspaper",
+      year: 1902,
+      branch: "cislo",
+      personIds: ["michael-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Review/Buffalo%20NY%20Review1902/Buffalo%20NY%20Review%201902%2008540.pdf",
+      sourceIds: ["src-zacharyasz-buffalo-1896-1902"],
+      alt: "County transcripts column listing the discharge of a mortgage between Mary H. Foster and Michael Zachariasz.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -4273,6 +4340,7 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...DAVIS_RECORDS_3,
   ...KIEFF_RECORDS_3,
   ...MAULUCCI_RECORDS_3,
+  ...CISLO_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -9161,6 +9229,66 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
       "paul-maulucci",
       "giuseppe-marinaccio",
     ],
+    isNew: true,
+  },
+  {
+    id: "src-wwii-draft-card-john-cislo",
+    title:
+      "WWII draft registration (Fourth Registration, 1942): John Cislo, Buffalo",
+    domain: "catalog.archives.gov",
+    url: "https://catalog.archives.gov/id/260476290",
+    branch: "cislo",
+    recordType: "military",
+    usedFor:
+      '"JOHN CISLO … 195 Orlando St. Bf Erie N.Y. … AGE IN YEARS 53 … DATE OF BIRTH 4 24 1888 … PLACE OF BIRTH Mielec Poland … Stella wife same address … Lackawanna Steel Co."',
+    detail:
+      "Serial U-2394, Local Board 59, Erie Co., registered April 1942 (National Archives, RG 147). The card names his wife Stella, so it is our John. Mielec was a district town in Austrian Galicia, now in Podkarpackie, Poland: the first record found that names the Cislo family's home.",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-1940-census-buffalo-cislo",
+    title:
+      "1940 census, Buffalo, ED 64-130, sheet 5B: John and Stanislawa Cislo, 100–104 Fillmore Ave.",
+    domain: "catalog.archives.gov",
+    url: "https://catalog.archives.gov/id/133545646",
+    branch: "cislo",
+    recordType: "census",
+    usedFor:
+      '"Cislo, John | head | M | W | 50 | M | … | 7 | Poland | Na" and "Stanislawa | wife | F | W | 49 | M | … | 2 | Poland | Na", in the same house as in 1935, rent $13.',
+    detail:
+      "Both born in Poland and naturalized. Stella's birthplace is Poland here and in the 1950 census's first entry, corrected there to N.Y.; her brother Stanley was born in Buffalo in 1896 and her brother Walter in Poland about 1900, so the family went back and forth. The children's lines are not shown.",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-courier-1920-zacharyasz-cislo-deed",
+    title:
+      "Buffalo Courier, 8 Jun 1920: Michael Zacharyasz to John Cislo, Lovejoy St.",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier/Buffalo%20Ny%20Courier%201920/Buffalo%20Ny%20Courier%201920%20-%204345.pdf",
+    branch: "cislo",
+    recordType: "newspaper",
+    usedFor:
+      'Deeds: "Michael Zacharyasz to John Cislo, Lovejoy, south side, 100 ft. of Hilton, 33x100." Mortgages: "John Cislo to Michael Zacnaryasz, Lovejoy, e. of Hilton, $2.30" (the amount is cut off in print).',
+    detail:
+      "John bought a lot on the south side of Lovejoy St., east of Hilton St., from his father-in-law and gave him a mortgage back; it was discharged in 1926, when the Cislos bought at Fillmore Ave.",
+    personIds: ["john-cislo", "michael-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-zacharyasz-buffalo-1896-1902",
+    title:
+      "Buffalo, 1896–1902: Michael Zachariasz's early years (1942 draft card of Stanley M. Zacharyasz; Buffalo Review, 18 Jun 1902)",
+    domain: "catalog.archives.gov",
+    url: "https://catalog.archives.gov/id/260305120",
+    branch: "cislo",
+    recordType: "military",
+    usedFor:
+      'Stanley M. Zacharyasz, 1942: "DATE OF BIRTH Nov. 2 - 1896 | PLACE OF BIRTH BUFFALO N.Y." Buffalo Review, 18 Jun 1902, Discharge of Mortgages: "Mary H. Foster to Michael Zachariasz. May 1902."',
+    detail:
+      "Stella's brother was born in Buffalo in 1896, so Michael was in Buffalo by then, six years before his first directory entry, and owned property by 1902. The Mary Zacharyasz who died in 1926, aged 26, was Stanley's first wife, not Stella's mother. 1902 page: https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Review/Buffalo%20NY%20Review1902/Buffalo%20NY%20Review%201902%2008540.pdf",
+    personIds: ["michael-zacharyasz", "stella-zacharyasz"],
     isNew: true,
   },
 ]
