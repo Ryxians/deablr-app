@@ -907,11 +907,12 @@ describe("the Dean line", () => {
       "patrick-dean",
       "bridget-omalley",
     ])
-    // The Irish origin is not found: no parents above Patrick and Bridget.
+    // No parents above Patrick and Bridget; his brother Anthony's 1901
+    // obituary makes County Mayo their likely home.
     expect(getParentsOf("patrick-dean")).toEqual([])
     expect(getParentsOf("bridget-omalley")).toEqual([])
     expect(getPersonById("patrick-dean")?.bioNotes?.[0]).toContain(
-      "His Irish home is not found"
+      "County Mayo (Likely)"
     )
     for (const [parent, child] of [
       ["frank-b-dean", "george-dean"],
@@ -1048,11 +1049,12 @@ describe("the Dean line", () => {
     expect(mack).toContain("Francis E. Dean (1906–1979)")
     expect(mack).toContain("Charles D. Dean (1911–1995)")
     expect(searchPeople("Francis E. Dean")).toEqual([])
-    // The parallel Anthony P. Dean family is a warning, not kin.
+    // Anthony P. Dean was Patrick's brother (his 1901 obituary); his family
+    // stays a same-name caution because the cousins reuse the same names.
     const anthony = SAME_NAME_WARNINGS.find(
       (w) => w.id === "warn-anthony-p-dean-family"
     )
-    expect(anthony?.detail).toContain("no record shows any kinship")
+    expect(anthony?.detail).toContain("Anthony was Patrick's younger brother")
     expect(anthony?.personIds).toContain("patrick-dean")
   })
 
@@ -1185,12 +1187,14 @@ describe("the Dean line", () => {
     for (const id of [
       "q-dean-death-certificates",
       "q-mccormick-parents",
-      "q-patrick-dean-origin",
       "q-dean-1850-census",
     ]) {
       expect(quest(id)?.priority, id).toBe(3)
       expect(quest(id)?.status, id).toBe("open")
     }
+    // County Mayo, from Anthony's obituary, moves the origin quest up.
+    expect(quest("q-patrick-dean-origin")?.priority).toBe(2)
+    expect(quest("q-patrick-dean-origin")?.status).toBe("in-progress")
     expect(quest("q-dean-1940-census")?.steps.join(" ")).toContain(
       "FamilySearch"
     )
@@ -1573,8 +1577,11 @@ describe("card text", () => {
     expect(lifespanLabel(getPersonById("robert-c-murdough") as Person)).toBe(
       "c. 1911–1982"
     )
+    expect(
+      lifespanLabel(getPersonById("mother-of-dennis-okeeffe") as Person)
+    ).toBe("Not yet identified")
     expect(lifespanLabel(getPersonById("father-of-lois-kemp") as Person)).toBe(
-      "Not yet identified"
+      "d. 29 May 1937"
     )
     expect(lifespanLabel(getPersonById("linda-a-green") as Person)).toBe(
       "b. 1945 · Living"
@@ -1726,8 +1733,10 @@ describe.each([
     // Bounds raised when the Dean line grew by three generations (Frank,
     // Michael and Patrick, with their siblings in the extended view), and
     // again for the Dec 2026 deep dive (the Shines, Greens, Wheatons,
-    // Hawleys, Murdoughs of Tioga Co., Marinaccio and Zacharyasz).
-    expect(layout.canvasWidth).toBeLessThan(includeExtended ? 15000 : 7000)
+    // Hawleys, Murdoughs of Tioga Co., Marinaccio and Zacharyasz), and for
+    // round two (Moses Davis, the Marinaccio and Maulucci grandparents,
+    // Samuel and Ruth Green, the Wesleys and the Hambletons).
+    expect(layout.canvasWidth).toBeLessThan(includeExtended ? 15000 : 8000)
   })
 
   it("is deterministic", () => {
@@ -1757,7 +1766,8 @@ describe.each([
     expect(byUnion.get("u-charles-kim")?.stroke).toBe("dotted")
     expect(byUnion.get("u-george-irene")?.marker?.kind).toBe("separation")
     expect(byUnion.get("u-david-linda")?.stroke).toBe("solid")
-    expect(byUnion.get("u-kemp-parents")?.stroke).toBe("dotted")
+    expect(byUnion.get("u-kemp-parents")?.stroke).toBe("solid")
+    expect(byUnion.get("u-pember-hambleton")?.stroke).toBe("dashed")
     expect(byUnion.get("u-lester-margaret")?.stroke).toBe("solid")
     expect(byUnion.get("u-lester-margaret")?.marker?.kind).toBe("separation")
     expect(byUnion.get("u-elmer-edythe")?.stroke).toBe("solid")
@@ -2140,6 +2150,10 @@ describe("the Dec 2026 deep dive", () => {
       ["maria-teresa-marinaccio", "paul-maulucci"],
       ["donato-tony-maulucci", "paul-maulucci"],
       ["michael-zacharyasz", "stella-zacharyasz"],
+      // Roy's 1945 death notice names his orphan-school brother and sister.
+      ["chester-p-murdough", "roy-b-murdough-sr"],
+      // The original 1917 page has Ambrose's and Susie's obituaries together.
+      ["ambrose-h-wheaton", "clinton-a-wheaton"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "proven"
@@ -2149,10 +2163,10 @@ describe("the Dec 2026 deep dive", () => {
     for (const [parent, child] of [
       ["patrick-shine", "dennis-shine"],
       ["jeremiah-okeefe", "honora-okeefe"],
-      ["ambrose-h-wheaton", "clinton-a-wheaton"],
+      ["susan-c-merrick", "clinton-a-wheaton"],
       ["james-c-hawley", "susan-e-hawley"],
       ["rufus-wheaton", "ambrose-h-wheaton"],
-      ["chester-p-murdough", "roy-b-murdough-sr"],
+      ["adelaide-l-holden", "roy-b-murdough-sr"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "likely"
@@ -2186,7 +2200,9 @@ describe("the Dec 2026 deep dive", () => {
     expect(getPersonById("george-dean")?.occupation).toContain(
       "U.S. Marine Corps"
     )
-    expect(getPersonById("father-of-irene-davis")?.isPlaceholder).toBe(true)
+    // Round two names Irene's father as Harry Davis (Likely), keeping the URL.
+    expect(getPersonById("father-of-irene-davis")?.name).toBe("Harry Davis")
+    expect(getPersonById("father-of-irene-davis")?.status).toBe("likely")
   })
 
   it("ships every new record image with a source and an original", () => {
@@ -2223,6 +2239,106 @@ describe("the Dec 2026 deep dive", () => {
       for (const id of s.personIds) {
         expect(getPersonById(id), `${s.id} → ${id}`).toBeDefined()
       }
+    }
+  })
+})
+
+describe("round two of the deep dive (Dec 2026)", () => {
+  const parentsOf = (id: string) => ids(getParentsOf(id))
+  const linkTo = (parentId: string, childId: string) =>
+    PARENT_CHILD_LINKS.find(
+      (l) => l.parentId === parentId && l.childId === childId
+    )
+  const union = (id: string) => UNIONS.find((u) => u.id === id)
+
+  it("adds the grandparents the new records name", () => {
+    expect(parentsOf("maria-teresa-marinaccio")).toEqual([
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ])
+    expect(parentsOf("donato-tony-maulucci")).toEqual([
+      "michele-maulucci",
+      "maria-lanza",
+    ])
+    expect(parentsOf("oliver-montrose-green")).toEqual([
+      "samuel-green",
+      "ruth-eudy",
+    ])
+    expect(parentsOf("ruth-murdough")).toEqual([
+      "libern-wesley",
+      "belle-wesley-peffer",
+    ])
+    expect(parentsOf("mother-of-lois-kemp")).toEqual([
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+    ])
+    for (const id of [
+      "giuseppe-marinaccio",
+      "michele-maulucci",
+      "samuel-green",
+      "libern-wesley",
+      "pember-hambleton",
+    ]) {
+      expect(isDirectAncestor(id), id).toBe(true)
+      expect(getPersonById(id)?.isAncestralCore, id).toBe(true)
+    }
+  })
+
+  it("grades each round-two link by its record", () => {
+    // A death act and a death notice name these parents outright.
+    for (const [parent, child] of [
+      ["giuseppe-marinaccio", "maria-teresa-marinaccio"],
+      ["concetta-paoletta", "maria-teresa-marinaccio"],
+      ["libern-wesley", "ruth-murdough"],
+      ["belle-wesley-peffer", "ruth-murdough"],
+      ["father-of-lois-kemp", "lois-m-kemp"],
+    ]) {
+      expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
+        "proven"
+      )
+    }
+    // A sibling's obituary, an unstated remarriage and an aunt's notice
+    // make these Likely.
+    for (const [parent, child] of [
+      ["samuel-green", "oliver-montrose-green"],
+      ["michele-maulucci", "donato-tony-maulucci"],
+      ["mother-of-lois-kemp", "lois-m-kemp"],
+      ["pember-hambleton", "mother-of-lois-kemp"],
+    ]) {
+      expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
+        "likely"
+      )
+    }
+  })
+
+  it("names Lois's father and dates the Buffalo weddings", () => {
+    const charles = getPersonById("father-of-lois-kemp")
+    expect(charles?.name).toBe("Charles W. Kemp")
+    expect(charles?.isPlaceholder).toBeFalsy()
+    expect(getPersonById("mother-of-lois-kemp")?.name).toBe(
+      "Alice M. (Hambleton) Kemp"
+    )
+    expect(getPersonById("ruth-murdough")?.maidenName).toBe("Wesley")
+    expect(union("u-john-stella")?.dateDisplay).toBe("6 Oct 1909")
+    expect(union("u-daniel-jean")?.dateDisplay).toBe("4 Sep 1937")
+    expect(union("u-donato-rose-maulucci")?.dateDisplay).toBe("6 Jan 1896")
+  })
+
+  it("corrects the dates the originals overturned", () => {
+    expect(getPersonById("susan-e-hawley")?.datesDisplay).toBe(
+      "Apr 1871 – 15 Feb 1917"
+    )
+    expect(getPersonById("maria-teresa-marinaccio")?.deathYear).toBe(1893)
+    expect(
+      getPersonById("donato-tony-maulucci")?.bioNotes?.join(" ")
+    ).not.toContain("A lead: the 1845")
+    expect(getPersonById("ambrose-h-wheaton")?.status).toBe("proven")
+    expect(getPersonById("chester-p-murdough")?.status).toBe("proven")
+  })
+
+  it("leaves the possibly living Cislo daughter's 1931 birth notice out", () => {
+    for (const s of SNAPSHOTS) {
+      expect(s.id).not.toMatch(/1931.*cislo/)
     }
   })
 })
