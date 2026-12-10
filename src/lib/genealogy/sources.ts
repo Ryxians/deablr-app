@@ -1765,6 +1765,1994 @@ const CISLO_RECORDS: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Andover round two: Patrick's brother and the 1870 census           */
+/* ------------------------------------------------------------------ */
+
+const ANDOVER_RECORDS_2: Array<SnapshotAsset> = [
+  record("1901_Andover_News_p1_Anthony_P_Dean_obituary_brother_Patrick.jpg", {
+    id: "snap-1901-andover-news-anthony-dean",
+    title: 'Andover News, 6 Feb 1901, p. 1: "Anthony Dean"',
+    caption: `"After a short illness, Anthony Dean died Jan. 29, 1901, at the home of his daughter, Mrs. J. A. O'Leary. He was born in Ballana, County Mayo, Ireland, in 1822, and came to America, accompanied by his wife, about 55 years ago, landing in Quebec, Canada, whence he shortly removed to the vicinity of Binghamton, where he worked for a few years on the Erie railroad then in course of construction. Mr. Dean was one of the pioneer settlers of this town, coming here in 1850 or '51, to the home of his brother Patrick, now deceased, who had settled on what is now the old Dyer estate. Buying land near by, in the then forest, his first work was the clearing of the plot of ground on which to erect a dwelling, the first road to which was made by marking the trees with an ax. … ‘Uncle Anthony’ was a man of sterling worth and integrity, honored and respected by all. He is survived by one brother residing in Wisconsin, an invalid wife and seven children … Interment in St. John's Cemetery." Anthony was Patrick Dean's brother, and the obituary gives their home county: Mayo. ${FULTON}`,
+    kind: "newspaper",
+    year: 1901,
+    branch: "dean",
+    personIds: ["patrick-dean", "michael-dean"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201901/Andover%20NY%20News%201901%204774.pdf",
+    sourceIds: ["src-andover-news-1901-anthony-dean-obituary"],
+    alt: "Newspaper obituary headed Anthony Dean, saying he was born in Ballana, County Mayo, and came to Andover to the home of his brother Patrick.",
+  }),
+  record("1870_US_Census_Andover_p26_Patrick_Deane_household.jpg", {
+    id: "snap-1870-census-patrick-deane",
+    title: '1870 census, Andover, p. 26: Patrick "Deane"',
+    caption: `Andover, Allegany Co., post office Whitesville, 18 Jul 1870, dwelling 206: "Deane, Patrick", 60, farmer, real estate $2,500, personal estate $600, born Ireland, cannot read or write; Bridget, 53, keeping house, born Ireland; Anthony, 23, farm laborer; Helen [Ellen], 16; Bartley, 13, at school; Mary, 24, domestic servant. Henry Horan, who married Ellen, is four dwellings up. Image: archive.org.`,
+    kind: "census",
+    year: 1870,
+    branch: "dean",
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "anthony-c-dean",
+      "ellen-dean",
+      "bartley-dean",
+      "mary-dean",
+    ],
+    originalUrl:
+      "https://archive.org/details/populationschedu0904unit/page/n207/mode/1up",
+    sourceIds: ["src-1870-census-andover"],
+    alt: "Handwritten 1870 census rows for Patrick Deane, 60, born Ireland, with Bridget and their children.",
+  }),
+  record("1870_US_Census_Andover_p15_Michael_Deane_household.jpg", {
+    id: "snap-1870-census-michael-deane",
+    title: '1870 census, Andover, p. 15: Michael "Deane"',
+    caption: `13 Jul 1870, dwelling 128: "Deane, Michael", 27, farmer, real estate $2,000, born New York of foreign-born parents; "Terressa", 24, keeping house; Mary E., 4/12, born in January 1870, the future Mrs. Mary Gallagher. Image: archive.org.`,
+    kind: "census",
+    year: 1870,
+    branch: "dean",
+    personIds: ["michael-dean", "teresa-m-mccormick", "mary-e-dean"],
+    originalUrl:
+      "https://archive.org/details/populationschedu0904unit/page/n196/mode/1up",
+    sourceIds: ["src-1870-census-andover"],
+    alt: "Handwritten 1870 census rows for Michael Deane, 27, with Terressa and the baby Mary E.",
+  }),
+  record("1869_Beers_Atlas_Allegany_p25_Andover_Dean_lots_52_68_78.jpg", {
+    id: "snap-1869-beers-atlas-andover-deans",
+    title: "1869 Beers atlas, Andover: the Dean lots",
+    caption: `Detail of the Andover map, south half (Beers atlas of Allegany County, 1869, p. 25), enlarged: "P. Dean" on lot 52, "A. Dean" on lot 68 and "M. Dean" on lot 78. Likely Patrick, his brother Anthony and Michael: the map gives initials only, but P. Dean's and A. Dean's neighbours match their 1870 census neighbours. Image: Allegany County Historical Society gallery.`,
+    kind: "directory",
+    year: 1869,
+    branch: "dean",
+    personIds: ["patrick-dean", "michael-dean"],
+    originalUrl:
+      "https://gallery2.alleganyhistory.org/gallery/Maps/1869%20Allegany%20County%20Atlas/Andover/AndoverTown-South.jpg",
+    sourceIds: ["src-beers-atlas-1869-andover"],
+    alt: "Enlarged detail of an 1869 township map showing the lots of P. Dean, A. Dean and M. Dean in southern Andover.",
+  }),
+  record(
+    "1907_NYS_Marriage_Index_p265_p966_Frank_B_Dean_Margaret_G_Shine.jpg",
+    {
+      id: "snap-1907-marriage-index-dean-shine",
+      title: "1907 NY Marriage Index: Frank B. Dean and Margaret G. Shine",
+      caption: `Groom, p. 265: "Dean | Frank B. | 26 Nov | Wellsville | 28358". Bride, p. 966: "Shine | Margaret G. | 26 Nov | Wellsville | 28358". The shared certificate number fixes the wedding to Tuesday 26 Nov 1907. Image: archive.org (Reclaim the Records).`,
+      kind: "marriage-index",
+      year: 1907,
+      branch: "dean",
+      personIds: ["frank-b-dean", "margaret-shine"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1907/page/n269/mode/1up",
+      sourceIds: ["src-ny-marriage-index-1907"],
+      alt: "Two typed marriage-index lines for Frank B. Dean and Margaret G. Shine, both 26 November, Wellsville, certificate 28358.",
+    }
+  ),
+  record("1909_Andover_News_Horan_family_reunion_and_Ed_Dean_visit.jpg", {
+    id: "snap-1909-andover-news-dean-reunion",
+    title: "Andover News, November 1909: a Dean family reunion",
+    caption: `"A family reunion was enjoyed at the home of Henry Horan, Sunday. Mrs. Horan's brothers Michael and Edward Dean and sisters Mesdame Sheilds and Rourke taking dinner with her. A niece, Mrs. Margaret Marcy was also one of the party." Higher in the same column: "Ed. Dean, of Scranton was the guest of his sister, Mrs. M. Shields and other relatives the first of the week." ${FULTON}`,
+    kind: "newspaper",
+    year: 1909,
+    branch: "dean",
+    personIds: [
+      "michael-dean",
+      "ellen-dean",
+      "edward-dean",
+      "mary-dean",
+      "bridget-dean",
+    ],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201909/Andover%20NY%20News%201909%206717.pdf",
+    sourceIds: ["src-andover-news-1909-dean-reunion"],
+    alt: "Two personals items: a Dean family reunion at Henry Horan's, and Ed. Dean of Scranton visiting his sister Mrs. M. Shields.",
+  }),
+  record("1897_Andover_News_Bridget_Dean_aged_87_recent_deaths.jpg", {
+    id: "snap-1897-andover-news-bridget-aged-87",
+    title: "Andover News, 15 Sep 1897: recent deaths of old people",
+    caption: `"Among recent deaths of old people in Allegany county are those of George Andrews of West Almond, aged 89 years; Mrs. Bridget Dean of Andover, aged 87 years; Samuel Karr of Almond, aged 80 years; Mrs. Ora Rew of Friendship, aged 78 years; and F. M. Janson of Wellsville, aged 74 years." ${FULTON}`,
+    kind: "newspaper",
+    year: 1897,
+    branch: "dean",
+    personIds: ["bridget-omalley"],
+    originalUrl:
+      "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201897/Andover%20NY%20News%201897%203963.pdf",
+    sourceIds: ["src-andover-news-1897-bridget-dean-aged-87"],
+    alt: "Short newspaper item listing recent deaths of old people, including Mrs. Bridget Dean of Andover, aged 87.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
+/* The Davises of Stephens Mills, round two                           */
+/* ------------------------------------------------------------------ */
+
+const DAVIS_RECORDS_2: Array<SnapshotAsset> = [
+  record(
+    "1922_Canisteo_Times_p1_Kathryn_Davis_suing_Harry_Davis_for_separation.jpg",
+    {
+      id: "snap-1922-canisteo-times-davis-separation",
+      title:
+        'Canisteo Times, 25 Oct 1922, p. 1: "Kathryn Davis is suing Harry Davis"',
+      caption: `"SIXTY-ONE CASES IN SUPREME COURT. Supreme court conevened at Corning on Monday. Among the cases on the calendar are: … Kathryn Davis is suing Harry Davis for a separation." Likely Irene's parents: no residence or children are given. ${FULTON}`,
+      kind: "newspaper",
+      year: 1922,
+      branch: "dean",
+      personIds: ["kathryn-davis", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201922-1923/Canisteo%20NY%20Times%201922-1923%20-%200393.pdf",
+      sourceIds: ["src-davis-separation-1922"],
+      alt: "Newspaper list of supreme court cases ending with Kathryn Davis suing Harry Davis for a separation.",
+    }
+  ),
+  record(
+    "1922_Corning_Evening_Leader_Equity_Court_Kathryn_Davis_vs_Harry_Davis.jpg",
+    {
+      id: "snap-1922-corning-leader-davis-separation",
+      title:
+        'Corning Evening Leader, 20 Oct 1922: "Kathryn Davis vs. Harry Davis"',
+      caption: `"EQUITY COURT OPENS MONDAY. Sixty Two Cases Listed for Trial … A special equity term of supreme court with Justice Cunningham presiding, will open here Monday … 51—Kathryn Davis vs. Harry Davis. Separation." A composite: the headline from one column above the entries from the next. ${FULTON}`,
+      kind: "newspaper",
+      year: 1922,
+      branch: "dean",
+      personIds: ["kathryn-davis", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201922%20Oct-Feb/Corning%20NY%20Evening%20%20Leader%201922%20Oct-Feb%201923%20a%20%20Grayscale%20-%200087.pdf",
+      sourceIds: ["src-davis-separation-1922"],
+      alt: "Newspaper trial list with entry 51: Kathryn Davis versus Harry Davis, separation.",
+    }
+  ),
+  record(
+    "1922_Cohocton_Valley_Times_Index_Moses_A_Davis_obituary_sons_Ira_and_Harry.jpg",
+    {
+      id: "snap-1922-cohocton-moses-davis",
+      title: 'Cohocton Valley Times-Index, 22 Mar 1922: "Moses A. Davis"',
+      caption: `"After a long illness, Moses A. Davis died at the home of his son, Ira Davis, about one and one-half miles west of this village, March 17, 1922. Mr. Davis was born January 15, 1849, being 73 years of age at the time of his death. In the year 1871, he was united in marriage to Miss Viola Peterson by Elisha G. Stephens at Stephens Mills. To them were born two children, Ira and Harry Davis. … Beside his wife he is survived by two sons Harry of Hornell and Ira of this place; six grandchildren and one great grandchild." ${FULTON}`,
+      kind: "newspaper",
+      year: 1922,
+      branch: "dean",
+      personIds: ["moses-a-davis", "viola-peterson", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Cohocton%20NY%20Times%20Index/Cohocton%20NY%20Times%20Index%201920-1922/Cohocton%20NY%20Times%20Index%201920-1922%20-%200787.pdf",
+      sourceIds: ["src-moses-a-davis-obituary-1922"],
+      alt: "Newspaper obituary headed Moses A. Davis, naming his wife Viola Peterson and sons Ira and Harry.",
+    }
+  ),
+  record(
+    "1918_Evening_Tribune_Times_Merlin_Leo_and_Irene_Davis_of_Hornell_visit_grandparents_Moses_Davis.jpg",
+    {
+      id: "snap-1918-hornell-tribune-davis-grandparents",
+      title: 'Evening Tribune-Times, 5 Jul 1918: "Merlin, Leo and Irene Davis"',
+      caption: `Stephens Mills column: "Merlin, Leo and Irene Davis of Hornell are visiting their grandparents, Mr. and Mrs. Moses Davis." Irene was seven. A composite: the column head from one column above the continuation in the next. ${FULTON}`,
+      kind: "newspaper",
+      year: 1918,
+      branch: "dean",
+      personIds: [
+        "kathryn-irene-davis",
+        "leo-a-davis",
+        "merlin-j-davis",
+        "moses-a-davis",
+        "viola-peterson",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201918/Hornell%20NY%20Evening%20Tribune%20Times%201918%2000676_1.pdf",
+      sourceIds: ["src-hornell-tribune-davis-grandparents"],
+      alt: "Country-column item: Merlin, Leo and Irene Davis of Hornell visiting their grandparents, Mr. and Mrs. Moses Davis.",
+    }
+  ),
+  record(
+    "1916_Evening_Tribune_Times_p5_Mrs_Moses_Davis_visits_son_Harry_Davis_of_North_Hornell.jpg",
+    {
+      id: "snap-1916-hornell-tribune-harry-davis",
+      title:
+        'Evening Tribune-Times, 9 Nov 1916, p. 5: "her son Harry Davis of North Hornell"',
+      caption: `Stephens Mills column: "Mrs. Moses Davis. spent the week end at the home of her son Harry Davis of North Hornell." Leo and Merlin were "of North Hornell" in 1917. ${FULTON}`,
+      kind: "newspaper",
+      year: 1916,
+      branch: "dean",
+      personIds: ["viola-peterson", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201916/Hornell%20NY%20Evening%20Tribune%20Times%201916%2001255_2.pdf",
+      sourceIds: ["src-hornell-tribune-davis-grandparents"],
+      alt: "Country-column item: Mrs. Moses Davis visits her son Harry Davis of North Hornell.",
+    }
+  ),
+  record(
+    "1917_Evening_Tribune_Times_p10_Leo_and_Merlin_Davis_of_North_Hornell_visit_grandparents_Moses_Davis.jpg",
+    {
+      id: "snap-1917-hornell-tribune-leo-merlin",
+      title:
+        "Evening Tribune-Times, 20 Apr 1917, p. 10: Leo and Merlin of North Hornell",
+      caption: `Stephens Mills column: "Moses Davis and John Wagoner have had a very successful season of sugar making. … Leo and Merlin Davis of North Hornell spent the week end with their grand parents, Moses Davis and also at Edwin Davis's of Maple Hill." ${FULTON}`,
+      kind: "newspaper",
+      year: 1917,
+      branch: "dean",
+      personIds: ["leo-a-davis", "merlin-j-davis", "moses-a-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201917/Hornell%20NY%20Evening%20Tribune%20Times%201917%2000425_1.pdf",
+      sourceIds: ["src-hornell-tribune-davis-grandparents"],
+      alt: "Country-column items about Moses Davis's maple sugaring and his grandsons Leo and Merlin of North Hornell visiting.",
+    }
+  ),
+  record(
+    "1919_Evening_Tribune_Times_p9_Leo_and_Merlin_Davis_visit_grandparents_Mose_Davis.jpg",
+    {
+      id: "snap-1919-hornell-tribune-leo-merlin",
+      title:
+        "Evening Tribune-Times, 10 Jun 1919, p. 9: Leo and Merlin at Stephens Mills",
+      caption: `Stephens Mills column: "Leo and Merlin Davis spent Sunday with their grandparents, Mr. and Mrs. Mose Davis." ${FULTON}`,
+      kind: "newspaper",
+      year: 1919,
+      branch: "dean",
+      personIds: [
+        "leo-a-davis",
+        "merlin-j-davis",
+        "moses-a-davis",
+        "viola-peterson",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201919/Hornell%20NY%20Evening%20Tribune%20Times%201919%2000613_2.pdf",
+      sourceIds: ["src-hornell-tribune-davis-grandparents"],
+      alt: "Country-column item: Leo and Merlin Davis spend Sunday with their grandparents, Mr. and Mrs. Mose Davis.",
+    }
+  ),
+  record(
+    "1931_Steuben_Farmers_Advocate_p3_funeral_of_Mrs_Moses_Davis_at_Fremont.jpg",
+    {
+      id: "snap-1931-advocate-mrs-moses-davis-funeral",
+      title:
+        "Steuben Farmers' Advocate, 7 Oct 1931, p. 3: Mrs. Moses Davis's funeral",
+      caption: `Jones District column: "Several from this place attended the funeral of Mrs. Moses Davis at Fremont Tues. afternoon. … Mr. and Mrs. Homer Jones and family called on Mr. and Mrs. Ira Davis at Fremont, Monday evening." ${FULTON}`,
+      kind: "newspaper",
+      year: 1931,
+      branch: "dean",
+      personIds: ["viola-peterson"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Farmers%20Advocate%201931-1932%20a/Bath%20NY%20Farmers%20Advocate%201931-1932%20-%200392.pdf",
+      sourceIds: ["src-hornell-tribune-davis-grandparents"],
+      alt: "Country-column item about the funeral of Mrs. Moses Davis at Fremont.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round two: Accadia death and marriage acts (Dec 2026)              */
+/* ------------------------------------------------------------------ */
+
+const MAULUCCI_RECORDS_2: Array<SnapshotAsset> = [
+  record("1893_Accadia_Morti_act90_Maria_Teresa_Marinaccio_death.jpg", {
+    id: "snap-1893-accadia-maria-teresa-marinaccio-death",
+    title: "Accadia, 1893: death act of Maria Teresa Marinaccio",
+    caption: `Comune di Accadia, deaths 1893, act no. 90 ("Numero novanta — Marinaccio Maria Teresa"). On 25 Aug 1893 two neighbours reported that at 3:20 p.m. the day before, in the house at Via Palazzo no. 51, "è morta Maria Teresa Marinaccio, di anni trentotto, agricola … nata in Accadia dal fu Giuseppe, agricoltore … e dalla fu Concetta Paoletta … moglie di Donato Maulucci". In English: Maria Teresa Marinaccio, 38, farm worker, born at Accadia to the late Giuseppe, a farmer, and the late Concetta Paoletta, wife of Donato Maulucci, died. Paul was four. Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1893,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "maria-teresa-marinaccio",
+      "donato-tony-maulucci",
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36025060/5Y6zzYm",
+    sourceIds: ["src-accadia-1893-maria-teresa-marinaccio"],
+    alt: "Handwritten Italian civil death record on a printed form, with the margin heading Marinaccio Maria Teresa.",
+  }),
+  record(
+    "1896_Accadia_Matrimoni_act1_Donato_Maulucci_Rosa_Zannella_marriage.jpg",
+    {
+      id: "snap-1896-accadia-donato-rosa-marriage",
+      title: "Accadia, 1896: marriage act of Donato Maulucci and Rosa Zannella",
+      caption: `Comune di Accadia, marriages 1896, act no. 1 ("Numero uno — Maulucci Donato e Zannella Rosa"). On 6 Jan 1896 at 4:30 p.m. "Donato Maulucci, di anni quarantaquattro, contadino … figlio del fu Michele … e della fu Maria Danza" married "Rosa Zannella, di anni ventuno, contadina … figlia del fu Carmine … e di Carmela Grieco". Donato signed at the foot; Rosa could not write. Likely Paul's father's second marriage: the act doesn't mention his first wife, but the bride is the "Rose (nee Zanelli)" of his 1929 death notice. Image: Antenati, Archivio di Stato di Foggia.`,
+      kind: "record",
+      year: 1896,
+      branch: "maulucci-pelosi",
+      personIds: [
+        "donato-tony-maulucci",
+        "rose-maulucci",
+        "michele-maulucci",
+        "maria-danza",
+      ],
+      originalUrl:
+        "https://antenati.cultura.gov.it/ark:/12657/an_ua36025000/022V2Ey",
+      sourceIds: ["src-accadia-1896-donato-rosa-marriage"],
+      alt: "Handwritten Italian civil marriage record on a printed form, signed at the foot by Donato Maulucci and the witnesses.",
+    }
+  ),
+  record(
+    "1896_Accadia_Matrimoni_act1_Donato_Maulucci_Rosa_Zannella_parents_closeup.jpg",
+    {
+      id: "snap-1896-accadia-donato-rosa-marriage-parents",
+      title: "Accadia, 1896: the spouses and their parents (close-up)",
+      caption: `Close-up of the 1896 marriage act: "1° Donato Maulucci, di anni quarantaquattro, contadino, nato in Accadia … figlio del fu Michele … e della fu Maria Danza … 2° Rosa Zannella, di anni ventuno, contadina … figlia del fu Carmine … e di Carmela Grieco". "Fu" means late: both of Donato's parents were dead by 1896. Image: Antenati, Archivio di Stato di Foggia.`,
+      kind: "record",
+      year: 1896,
+      branch: "maulucci-pelosi",
+      personIds: [
+        "donato-tony-maulucci",
+        "rose-maulucci",
+        "michele-maulucci",
+        "maria-danza",
+      ],
+      originalUrl:
+        "https://antenati.cultura.gov.it/ark:/12657/an_ua36025000/022V2Ey",
+      sourceIds: ["src-accadia-1896-donato-rosa-marriage"],
+      alt: "Close-up of handwritten lines naming Donato Maulucci, Rosa Zannella and their parents.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round two: Cislo marriages, Jean's birth and the 1950 census       */
+/* ------------------------------------------------------------------ */
+
+const CISLO_RECORDS_2: Array<SnapshotAsset> = [
+  record(
+    "1909_NY_Marriage_Index_John_Cislo_and_Stella_Zacharyasz_cert_20373.jpg",
+    {
+      id: "snap-1909-ny-marriage-index-cislo-zacharyasz",
+      title: "NY State Marriage Index 1909: John Cislo and Stella Zacharyasz",
+      caption: `The grooms' and brides' indexes for 1909: "CISLO | JOHN | BUFFALO | ZACH | 10 6 | 20373" and "ZACHARYASZ | STELLA | BUFFALO | CISL | 10 6 | 20373". Each names the first letters of the other's surname, with the same date and certificate number: John and Stella married at Buffalo on 6 Oct 1909. The row above John's is an Andrew Cislo, married that July. Image: Reclaim The Records, via archive.org.`,
+      kind: "marriage-index",
+      year: 1909,
+      branch: "cislo",
+      personIds: ["john-cislo", "stella-zacharyasz"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1909_Grooms/page/n96/mode/1up",
+      sourceIds: ["src-ny-marriage-index-1909-cislo"],
+      alt: "Typed index rows for John Cislo and Stella Zacharyasz, both with certificate number 20373.",
+    }
+  ),
+  record(
+    "1915_NY_Birth_Index_p282_Genowefa_Ciste_Cislo_27_Mar_1915_Buffalo.jpg",
+    {
+      id: "snap-1915-ny-birth-index-genowefa-cislo",
+      title: 'NY State Birth Index 1915: "Ciste, Genowefa", 27 Mar, Buffalo',
+      caption: `"Ciste [or Cisto] Genowefa, 27 Mar, Buf, 19480." Likely Jean's birth, registered under her Polish name Genowefa (Jennie) with the surname misspelled: the day and place match, and no Cislo birth is indexed nearby. Image: Reclaim The Records, via archive.org.`,
+      kind: "birth-index",
+      year: 1915,
+      branch: "cislo",
+      personIds: ["jean-cislo"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Birth_Index_1915/page/n286/mode/1up",
+      sourceIds: ["src-ny-birth-index-1915-genowefa-cislo"],
+      alt: "Typed birth index page with the entry Ciste Genowefa, 27 March, Buffalo, certificate 19480.",
+    }
+  ),
+  record(
+    "1926_Buffalo_Evening_News_pNA_Helena_Sobowiec_to_John_Cislo_deed_mortgage_SDivision_Fillmore.jpg",
+    {
+      id: "snap-1926-evening-news-sobowiec-cislo-deed",
+      title: "Buffalo Evening News, 28 Jun 1926: Helena Sobowiec to John Cislo",
+      caption: `Legal Records: "Deeds … Helena Sobowiec to John Cislo, cor. S. Division and Fillmore. Mortgages … John Cislo to Helena Sobowiec, $4000, corner South Division and Fillmore. Bills of Sale … Helena Sobowied to John Cislo, same, same." Likely the purchase of the family home at 100 Fillmore Ave., which stands at that corner; no house number is printed. ${FULTON}`,
+      kind: "newspaper",
+      year: 1926,
+      branch: "cislo",
+      personIds: ["john-cislo"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201926/Buffalo%20NY%20Evening%20News%201926%20b%20np%20-%204857.pdf",
+      sourceIds: ["src-evening-news-1926-sobowiec-cislo-deed"],
+      alt: "Newspaper legal-records column with a deed and a $4,000 mortgage between Helena Sobowiec and John Cislo.",
+    }
+  ),
+  record(
+    "1937_NY_Marriage_Index_Jean_Cislo_and_Daniel_Maulucci_4_Sep_1937_cert_47340.jpg",
+    {
+      id: "snap-1937-ny-marriage-index-maulucci-cislo",
+      title: "NY State Marriage Index 1937: Jean Cislo and Daniel Maulucci",
+      caption: `"Cislo, Jean, 4 Sep, Buf., 47340" and "Maulucci, Daniel, 4 Sep, Buf., 47340": the same day and certificate, so Daniel and Jean married at Buffalo on 4 Sep 1937. Below Jean is her sister Viola, married on 25 Sep 1937. Image: Reclaim The Records, via archive.org.`,
+      kind: "marriage-index",
+      year: 1937,
+      branch: "cislo",
+      personIds: ["jean-cislo", "daniel-rocco-maulucci"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1937/page/n372/mode/1up",
+      sourceIds: ["src-ny-marriage-index-1937-maulucci-cislo"],
+      alt: "Typed index rows for Jean Cislo and Daniel Maulucci, both married 4 September at Buffalo, certificate 47340.",
+    }
+  ),
+  record(
+    "1950_Census_Buffalo_ED65-240_sh74_John_and_Stella_Cislo_1261_Seneca.jpg",
+    {
+      id: "snap-1950-census-buffalo-cislo",
+      title: "1950 census, Buffalo: John and Stella Cislo at 1261 Seneca St.",
+      caption: `ED 65-240, sheet 74, lines 2–3 (19 Apr 1950): "Ceslo, John", head, 62, born Poland, naturalized, a fitter helper for a construction company, and Stella, wife, 57, keeping house, her birthplace written "Pol." and corrected to "N.Y.". The household's other lines are not shown. Image: National Archives, 1950 census.`,
+      kind: "census",
+      year: 1950,
+      branch: "cislo",
+      personIds: ["john-cislo", "stella-zacharyasz"],
+      originalUrl:
+        "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-036241%2F43290879-New_York-036241-0039.jpg/full/1800,/0/default.jpg",
+      sourceIds: ["src-1950-census-buffalo-cislo"],
+      alt: "1950 census form showing only the lines for John Ceslo, 62, and his wife Stella, 57, at 1261 Seneca.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round two: Murdough and Kemp notices (Dec 2026)                    */
+/* ------------------------------------------------------------------ */
+
+const MURDOUGH_RECORDS_2: Array<SnapshotAsset> = [
+  record("1945_Buffalo_Evening_News_p27_Roy_B_Murdough_Sr_death_notice.jpg", {
+    id: "snap-1945-evening-news-roy-murdough-sr",
+    title: "Buffalo Evening News, 20 Nov 1945: Roy B. Murdough Sr.",
+    caption: `"MURDOUGH—Roy B. Murdough Sr., suddenly, Nov. 19, 1945, husband of Ruth Wesley; father of Robert C., Sgt. Kenneth R. and Pfc. Roy B. Jr.; brother of Edith B. and Chester C. of California. Funeral from the family residence, 473 Abbott Rd., Friday afternoon at 2 o'clock. Friends invited. Deceased was a member of Grain Elevator Employes' Union, Local No. 1286." His brother and sister, Chester and Edith B., are the Tioga County orphan-school children; this notice proves Roy's Pennsylvania family. ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "murdough-kemp",
+    personIds: ["roy-b-murdough-sr", "ruth-murdough", "robert-c-murdough"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201945/Buffalo%20NY%20Evening%20News%201945%20-%207317.pdf",
+    sourceIds: ["src-evening-news-1945-roy-murdough-sr"],
+    alt: "Death notice for Roy B. Murdough Sr., husband of Ruth Wesley, naming his sons and his brother and sister.",
+  }),
+  record(
+    "1954_Buffalo_Courier_Express_p25_Ruth_Murdough_Heidinger_death_notice.jpg",
+    {
+      id: "snap-1954-courier-express-ruth-heidinger",
+      title: "Buffalo Courier-Express, 5 Nov 1954: Ruth Murdough Heidinger",
+      caption: `"HEIDINGER—Ruth Murdough Heidinger, formerly of 317 Abbott Rd., Nov. 3, 1954, wife of the late Charles Heidinger; mother of Robert C., Kenneth R., and Roy B. Murdough; daughter of Belle Wesley Peffer and the late Libern Wesley; sister of Mrs. Emerson Yeager, and Mrs. John Hill; survived also by 8 grandchildren." ${FULTON}`,
+      kind: "newspaper",
+      year: 1954,
+      branch: "murdough-kemp",
+      personIds: [
+        "ruth-murdough",
+        "libern-wesley",
+        "belle-wesley-peffer",
+        "robert-c-murdough",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201954/Buffalo%20NY%20Courier%20Express%201954%20a%20%283637%29.pdf",
+      sourceIds: ["src-ruth-murdough-heidinger-1954"],
+      alt: "Death notice for Ruth Murdough Heidinger, naming her sons and her parents Belle Wesley Peffer and Libern Wesley.",
+    }
+  ),
+  record("1954_NYS_Death_Index_p652_Ruth_W_Heidenger.jpg", {
+    id: "snap-1954-death-index-ruth-heidenger",
+    title: "NY State Death Index 1954: Ruth W. Heidenger, Irondequoit",
+    caption: `"HEIDENGER RUTH W, IRONDEQUOIT, 60, Nov 3, 69267." Ruth (Wesley) Murdough Heidinger's death, aged 60, at Irondequoit, Monroe County. Image: Reclaim The Records, via archive.org.`,
+    kind: "death-index",
+    year: 1954,
+    branch: "murdough-kemp",
+    personIds: ["ruth-murdough"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1954/page/n655/mode/1up",
+    sourceIds: ["src-ruth-murdough-heidinger-1954", "src-ny-death-index"],
+    alt: "Typed death index row for Ruth W. Heidenger, age 60, Irondequoit, certificate 69267.",
+  }),
+  record(
+    "1947_Buffalo_Evening_News_p33_Heidinger_Murdough_marriage_license.jpg",
+    {
+      id: "snap-1947-evening-news-heidinger-murdough-licence",
+      title: "Buffalo Evening News, 22 Dec 1947: Heidinger–Murdough licence",
+      caption: `Marriage licences: "Charles J. Heidinger, 30 Melrose, and Ruth W. Murdough, 153 Choate." Ruth's second marriage, two years after Roy's death. ${FULTON}`,
+      kind: "newspaper",
+      year: 1947,
+      branch: "murdough-kemp",
+      personIds: ["ruth-murdough"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201947/Buffalo%20NY%20Evening%20News%201947%20a%20-%200232.pdf",
+      sourceIds: ["src-heidinger-licence-1947-death-1952"],
+      alt: "Marriage licence listing for Charles J. Heidinger and Ruth W. Murdough.",
+    }
+  ),
+  record("1952_Buffalo_Evening_News_p26_Charles_J_Heidinger_death_notice.jpg", {
+    id: "snap-1952-evening-news-charles-heidinger",
+    title: "Buffalo Evening News, 23 Jun 1952: Charles J. Heidinger",
+    caption: `"HEIDINGER—Charles J., June 22, 1952, husband of Ruth Murdough Heidinger; father of Mrs. James McGlynn, Charles J. Jr., Raymond F., Thomas J. and Jean A. Heidinger …" Ruth's second husband. ${FULTON}`,
+    kind: "newspaper",
+    year: 1952,
+    branch: "murdough-kemp",
+    personIds: ["ruth-murdough"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201952/Buffalo%20NY%20Evening%20News%201952%20-%205553.pdf",
+    sourceIds: ["src-heidinger-licence-1947-death-1952"],
+    alt: "Death notice for Charles J. Heidinger, husband of Ruth Murdough Heidinger.",
+  }),
+  record("1937_Buffalo_Courier_Express_p6_Charles_W_Kemp_death_notice.jpg", {
+    id: "snap-1937-courier-express-charles-w-kemp",
+    title: "Buffalo Courier-Express, 30 May 1937: Charles W. Kemp",
+    caption: `"KEMP—May 29, 1937, Charles W., beloved husband of Alice M. Hambleton; father of Robert H., Lois M., Olive M. Kemp of Orchard Park, N. Y., Hazel M. Kemp of East Aurora, N. Y., and Harry U. Kemp of Detroit, Mich. Funeral from the family residence, 12 Harvard Place, Orchard Park, N. Y., Tuesday afternoon at 2 o'clock. Deceased was a member of Zion Lodge No. 514, F. & A. M." Lois's father: "Lois M." is named among his children. ${FULTON}`,
+    kind: "newspaper",
+    year: 1937,
+    branch: "murdough-kemp",
+    personIds: ["father-of-lois-kemp", "mother-of-lois-kemp", "lois-m-kemp"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%204445.pdf",
+    sourceIds: ["src-charles-w-kemp-1937"],
+    alt: "Death notice for Charles W. Kemp, husband of Alice M. Hambleton, naming his children including Lois M.",
+  }),
+  record(
+    "1964_Buffalo_Courier_Express_p18_Olive_Kemp_Broughton_death_notice.jpg",
+    {
+      id: "snap-1964-courier-express-olive-broughton",
+      title: "Buffalo Courier-Express, 21 Jul 1964: Olive Kemp Broughton",
+      caption: `"BROUGHTON—Olive Kemp, of 17 Ferndale Dr., Orchard Park, N. Y., July 18, 1964, wife of Edmund L. Broughton; … sister of Robert H. Kemp and Mrs. Robert (Lois) Murdough; … niece of Mrs. Clarence (Mildred) Sweet." Lois's sister: it joins Charles W. Kemp's family to Mrs. Robert Murdough. ${FULTON}`,
+      kind: "newspaper",
+      year: 1964,
+      branch: "murdough-kemp",
+      personIds: ["lois-m-kemp", "father-of-lois-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201964/Buffalo%20NY%20Courier%20Express%201964%20-%207927.pdf",
+      sourceIds: ["src-olive-kemp-broughton-1964"],
+      alt: "Death notice for Olive Kemp Broughton, sister of Mrs. Robert (Lois) Murdough.",
+    }
+  ),
+  record(
+    "1940_Buffalo_Courier_Express_p24_Jennie_Atterbury_Boy_death_notice.jpg",
+    {
+      id: "snap-1940-courier-express-jennie-atterbury-boy",
+      title: "Buffalo Courier-Express, 14 Mar 1940: Jennie Atterbury Boy",
+      caption: `"BOY—Jennie Atterbury Boy, formerly of Orchard Park, N. Y., March 13, 1940, wife of the late John Boy; sister of the late Mrs. Pember Hambleton, Mrs. William L. Smith, Matilda, William and Mary Atterbury; aunt of Mrs. Gerhard W. Sjoden, Mrs. Charles W. Kemp and Mrs. Clarence W. Sweet." Mrs. Charles W. Kemp was Alice M. (Hambleton) Kemp, so her mother was Likely Jennie's late sister, Mrs. Pember Hambleton. ${FULTON}`,
+      kind: "newspaper",
+      year: 1940,
+      branch: "murdough-kemp",
+      personIds: [
+        "mother-of-lois-kemp",
+        "pember-hambleton",
+        "mrs-pember-hambleton",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201940/Buffalo%20NY%20Courier%20Express%201940%20-%202283.pdf",
+      sourceIds: ["src-jennie-atterbury-boy-1940"],
+      alt: "Death notice for Jennie Atterbury Boy, naming her sister Mrs. Pember Hambleton and her niece Mrs. Charles W. Kemp.",
+    }
+  ),
+  record("1940_NYS_Death_Index_p740_Alice_M_Kemp.jpg", {
+    id: "snap-1940-death-index-alice-m-kemp",
+    title: "NY State Death Index 1940: Alice M. Kemp, Buffalo",
+    caption: `"KEMP ALICE M, BUFFALO, 59Y, AUG 5, 45470." Likely Lois's mother, Charles W. Kemp's widow. Image: Reclaim The Records, via archive.org.`,
+    kind: "death-index",
+    year: 1940,
+    branch: "murdough-kemp",
+    personIds: ["mother-of-lois-kemp"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1940/page/n753/mode/1up",
+    sourceIds: ["src-jennie-atterbury-boy-1940", "src-ny-death-index"],
+    alt: "Typed death index row for Alice M. Kemp, age 59, Buffalo, certificate 45470.",
+  }),
+  record("1939_Buffalo_Evening_News_p25_Murdough_Kemp_marriage_license.jpg", {
+    id: "snap-1939-evening-news-murdough-kemp-licence",
+    title: "Buffalo Evening News, 13 Nov 1939: Murdough–Kemp licence",
+    caption: `Marriage licences: "Robert C. Murdough, 1273 Abbott—Lois M. Kemp, 1117 Abbott." They married eleven days later, on 24 Nov 1939. ${FULTON}`,
+    kind: "newspaper",
+    year: 1939,
+    branch: "murdough-kemp",
+    personIds: ["robert-c-murdough", "lois-m-kemp"],
+    originalUrl:
+      "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201939/Buffalo%20NY%20Evening%20News%201939%20a%20-%204296.pdf",
+    sourceIds: ["src-murdough-kemp-licence-1939"],
+    alt: "Marriage licence listing for Robert C. Murdough and Lois M. Kemp.",
+  }),
+  record(
+    "1982_Buffalo_Courier_Express_pC8_Robert_C_Murdough_death_notice.jpg",
+    {
+      id: "snap-1982-courier-express-robert-murdough",
+      title: "Buffalo Courier-Express, 15 Jun 1982: Robert C. Murdough",
+      caption: `"MURDOUGH — Robert C., of Orchard Park, N.Y., June 13, 1982; beloved husband of Louis Kemp Murdough; father of Charles K. (Barbara) Murdough; grandfather of Charles R., Rebecca L., Michelle M., and Heather M. Murdough; brother of Kenneth (Leta) and Roy (Ben) (Helen) Murdough; also survived by nieces and nephews." ("Louis" is a misprint for Lois.) ${FULTON}`,
+      kind: "newspaper",
+      year: 1982,
+      branch: "murdough-kemp",
+      personIds: ["robert-c-murdough", "lois-m-kemp", "charles-k-murdough"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201982/Buffalo%20NY%20Courier%20Express%201982%2007369_1.pdf",
+      sourceIds: ["src-courier-express-1982-robert-murdough"],
+      alt: "Death notice for Robert C. Murdough of Orchard Park, naming his wife, son, grandchildren and brothers.",
+    }
+  ),
+  record(
+    "1926_Buffalo_Evening_News_School_28_graduation_Robert_C_and_Kenneth_R_Murdough.jpg",
+    {
+      id: "snap-1926-evening-news-school-28-murdough",
+      title: "Buffalo Evening News, 26 Jun 1926: School 28 graduation",
+      caption: `"There were 66 members in the class of which Bessie May Biddlecombe was president, Kenneth Raymond Murdough, vice president …" The graduates included "Kenneth Murdough, Robert C. Murdough": the brothers finished grammar school together in South Buffalo. ${FULTON}`,
+      kind: "newspaper",
+      year: 1926,
+      branch: "murdough-kemp",
+      personIds: ["robert-c-murdough", "kenneth-r-murdough"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201926/Buffalo%20NY%20Evening%20News%201926%20b%20np%20-%204655.pdf",
+      sourceIds: ["src-school-28-graduation-1926"],
+      alt: "Newspaper report of the School 28 graduation listing Kenneth Raymond Murdough and Robert C. Murdough.",
+    }
+  ),
+  record(
+    "1922_Erie_County_Independent_p3_Orchard_Park_Regents_Lois_and_Robert_Kemp.jpg",
+    {
+      id: "snap-1922-erie-county-independent-lois-kemp-regents",
+      title: "Erie County Independent, 29 Jun 1922: Orchard Park Regents",
+      caption: `"The following passed Regents at O. P. H. S. last week: … Lois Kemp, Robert Kemp …" Lois and her brother Robert at Orchard Park High School. ${FULTON}`,
+      kind: "newspaper",
+      year: 1922,
+      branch: "murdough-kemp",
+      personIds: ["lois-m-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Hamburg%20NY%20Erie%20County%20Independent/Hamburg%20NY%20Erie%20County%20Independent%201920-1923%20Grayscale/Hamburg%20NY%20Erie%20County%20Independent%201920-1923%20Grayscale%20-%200929.pdf",
+      sourceIds: ["src-lois-kemp-orchard-park-1922-1928"],
+      alt: "High school notes listing Lois Kemp and Robert Kemp among Orchard Park students who passed Regents exams.",
+    }
+  ),
+  record(
+    "1928_Buffalo_Evening_News_p42_Orchard_Park_Lois_Kemp_Rochester_Dental_Dispensary.jpg",
+    {
+      id: "snap-1928-evening-news-lois-kemp-dental-dispensary",
+      title:
+        "Buffalo Evening News, 13 Sep 1928: Lois Kemp to the Rochester Dental Dispensary",
+      caption: `Orchard Park news: "Among the young people leaving soon for college are: … Lois Kemp, Rochester Dental dispensary … Mrs. Andrew Brown, West Quaker street, is entertaining Thursday evening at her home in honor of Lois Kemp, who leaves soon for Rochester, where she will enter school." ${FULTON}`,
+      kind: "newspaper",
+      year: 1928,
+      branch: "murdough-kemp",
+      personIds: ["lois-m-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201928/Buffalo%20NY%20Evening%20News%201928%20e%20-%200672.pdf",
+      sourceIds: ["src-lois-kemp-orchard-park-1922-1928"],
+      alt: "Orchard Park news column noting Lois Kemp's departure for the Rochester Dental Dispensary.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round two: Greens of Willing, Wheatons of Bingham, Lester's war    */
+/* ------------------------------------------------------------------ */
+
+const GREENE_RECORDS_2: Array<SnapshotAsset> = [
+  record(
+    "1918_Whitesville_News_Yorks_O_M_Green_obituary_Oliver_Montrose_Green.jpg",
+    {
+      id: "snap-1918-whitesville-news-o-m-green",
+      title: "Whitesville News, 3 Jan 1918: Oliver Montrose Green",
+      caption: `"Oliver Montrose Green died at his home near Hallsport, Dec 20, [He] was born in town of Willing, Feb 13, 1857, and had lived nearly all his life in this locality He is survived by a widow and the following children: Mrs Lottie Hotchkiss, Earl and Elmer Green of Hallsport; Edward Green of Wellsville; and Mrs Nellie Loring of this place, also one sister, Mrs Nettie Finch of Machias". The printed 1857 should be 1851. ${FULTON}`,
+      kind: "newspaper",
+      year: 1918,
+      branch: "green-kieff",
+      personIds: [
+        "oliver-montrose-green",
+        "eunice-f-dickinson",
+        "elmer-r-greene",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201916-1918/Whitesville%20NY%20News%201916-1918%20-%200531.pdf",
+      sourceIds: ["src-whitesville-news-1918-o-m-green"],
+      alt: "Short obituary of Oliver Montrose Green in the Yorks column, naming his children and his sister Nettie Finch.",
+    }
+  ),
+  record(
+    "1916_Whitesville_News_Yorks_William_R_Greene_obituary_brother_O_M_Greene_sister_Nettie_Finch.jpg",
+    {
+      id: "snap-1916-whitesville-news-william-r-greene",
+      title: "Whitesville News, 7 Dec 1916: William R. Greene",
+      caption: `"William Riley Greene died at the General hospital at Wellsville, Dec. 1st, aged 69 years. He is survived by a widow and one son; one brother, O. M. Greene of the Vandermark; also a sister, Mrs. Nettie Finch of Machias, N. Y. … He was one of the few remaining veterans of the Civil War." Oliver's brother. ${FULTON}`,
+      kind: "newspaper",
+      year: 1916,
+      branch: "green-kieff",
+      personIds: ["oliver-montrose-green", "samuel-green"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201916-1918/Whitesville%20NY%20News%201916-1918%20-%200087.pdf",
+      sourceIds: ["src-whitesville-news-1916-william-r-greene"],
+      alt: "Obituary of William Riley Greene naming his brother O. M. Greene and sister Nettie Finch.",
+    }
+  ),
+  record(
+    "1929_Cuba_Patriot_p4_Mrs_Jeanette_Finch_obituary_daughter_of_Samuel_and_Ruth_Eudy_Green.jpg",
+    {
+      id: "snap-1929-cuba-patriot-jeanette-finch",
+      title: "Cuba Patriot, 28 Feb 1929: Mrs. Jeanette Finch",
+      caption: `"Mrs. Finch was born in Milton, Wis., July 21, 1852, the daughter of Samuel and Ruth Eudy Green. When a small child she came to Allegany county and had resided in its confines since, except for a 20 years' residence in Machias." Oliver's sister Nettie: her obituary is the only record found that names the parents, Samuel and Ruth (Eudy) Green. ${FULTON}`,
+      kind: "newspaper",
+      year: 1929,
+      branch: "green-kieff",
+      personIds: ["samuel-green", "ruth-eudy", "oliver-montrose-green"],
+      originalUrl:
+        "https://fultonhistory.com/Login_18/Cuba%20NY%20Patriot/Cuba%20NY%20Patriot%201928-1929/Cuba%20NY%20Patriot%201928-1929%20-%200533.pdf",
+      sourceIds: ["src-cuba-patriot-1929-jeanette-finch"],
+      alt: "Obituary of Mrs. Jeanette Finch, born at Milton, Wisconsin, daughter of Samuel and Ruth Eudy Green.",
+    }
+  ),
+  record(
+    "1862_NY_Adjutant_General_roster_136th_NY_Infantry_p797_Samuel_Green_of_Willing.jpg",
+    {
+      id: "snap-1862-ny-roster-samuel-green",
+      title: "NY Adjutant-General's roster, 136th NY Infantry: Samuel Green",
+      caption: `"GREEN, SAMUEL.—Age, 37 years. Enlisted, August 12, 1862, at Willing, to serve three years; mustered in as private, Co. A, September 26, 1862; wounded in action, May 15, 1864, at Resaca, Ga.; discharged for disability, May 15, 1865, at hospital, Jefferson, Ind." Image: NY State Military Museum (DMNA).`,
+      kind: "record",
+      year: 1862,
+      branch: "green-kieff",
+      personIds: ["samuel-green"],
+      originalUrl:
+        "https://dmna.ny.gov/historic/reghist/civil/rosters/Infantry/136th_Infantry_CW_Roster.pdf",
+      sourceIds: ["src-ny-roster-136th-infantry"],
+      alt: "Printed roster entry for Samuel Green, aged 37, enlisted at Willing in 1862, wounded at Resaca.",
+    }
+  ),
+  record(
+    "1943_Whitesville_News_p1_Rev_W_E_Windsor_obituary_married_Eunice_Green_1927_stepsons_Earl_and_Elmer.jpg",
+    {
+      id: "snap-1943-whitesville-news-windsor",
+      title: "Whitesville News, 21 Oct 1943: Rev. W. E. Windsor",
+      caption: `"REV. W. E. WINDSOR DEAD … Rev. Mr. Windsor who was twice married, first in 1876 to Olive Angeline Evans who died in 1916 and in 1927 to Eunice Green, is survived by the latter and the following children: … 2 stepsons, Earl Green of Belmont and Elmer Green of Andover". Eunice (Dickinson) Green's second husband. ${FULTON}`,
+      kind: "newspaper",
+      year: 1943,
+      branch: "green-kieff",
+      personIds: ["eunice-f-dickinson", "elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201942-1946/Whitesville%20NY%20News%201942-1946%20-%200251.pdf",
+      sourceIds: ["src-whitesville-news-1943-windsor"],
+      alt: "Front-page obituary of Rev. W. E. Windsor, who married Eunice Green in 1927, naming his stepsons Earl and Elmer Green.",
+    }
+  ),
+  record(
+    "1917_Corning_Evening_Leader_p4_Bingham_Ambrose_Wheaton_and_Mrs_Susie_Hawley_Wheaton_obituaries.jpg",
+    {
+      id: "snap-1917-corning-leader-wheaton-obituaries",
+      title:
+        "Corning Evening Leader, 16 Feb 1917: Ambrose Wheaton and Susie Hawley Wheaton",
+      caption: `Bingham news: "BINGHAM, Feb. 16.—After a brief illness Ambrose Wheaton passed away at his home near North Bingham, Monday afternoon. Mr. Wheaton was 77 years old, had been a life long resident of Bingham township and was also a soldier in the Civil War. He leaves … three daughters … also one son Clinton Wheaton of West Bingham" Directly below: "Mrs. Susie Hawley Wheaton, wife of Clinton Wheaton died at her home near West Bingham on Thursday morning at 3 o'clock following an illness of only a few days. Mrs. Wheaton was 47 years of age." Father and daughter-in-law died in the same week. ${FULTON}`,
+      kind: "newspaper",
+      year: 1917,
+      branch: "green-kieff",
+      personIds: ["ambrose-h-wheaton", "clinton-a-wheaton", "susan-e-hawley"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201917%20Feb-Jul%20%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201917%20Feb-Jul%20%20%20Grayscale%20-%200097.pdf",
+      sourceIds: ["src-corning-leader-1917-wheaton"],
+      alt: "Two obituaries in one column: Ambrose Wheaton, Civil War soldier, and Mrs. Susie Hawley Wheaton, wife of Clinton.",
+    }
+  ),
+  record(
+    "1933_Corning_Evening_Leader_Vicinity_Deaths_Clinton_Wheaton_obituary.jpg",
+    {
+      id: "snap-1933-corning-leader-clinton-wheaton",
+      title: "Corning Evening Leader, 31 Jan 1933: Clinton Wheaton",
+      caption: `"The body of Clinton Wheaton of West Bingham, Pa., who died Friday in the Blossburg Hospital … Mr. Wheaton was 62 years of age. He was twice married, first to Miss Susie Hawley, to which union 11 children were born, seven of whom survive. His second wife was Mrs. Anna Smith, who survives. He leaves five daughters, Mrs. Ray Rogers, Mrs. Elmer Green …" ${FULTON}`,
+      kind: "newspaper",
+      year: 1933,
+      branch: "green-kieff",
+      personIds: ["clinton-a-wheaton", "susan-e-hawley", "edythe-cora-wheaton"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201932%20Nov-Mar%201933%20%20a%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201932%20Nov-Mar%201933%20%20a%20%20Grayscale%20-%200895.pdf",
+      sourceIds: ["src-corning-leader-1933-clinton-wheaton"],
+      alt: "Obituary of Clinton Wheaton of West Bingham, naming his first wife Susie Hawley and his daughter Mrs. Elmer Green.",
+    }
+  ),
+  record(
+    "1943_Andover_News_p8_Cpl_and_Mrs_Lester_Green_of_Camp_Maxey_Texas.jpg",
+    {
+      id: "snap-1943-andover-news-lester-camp-maxey",
+      title:
+        "Andover News, 10 Jun 1943: Cpl. and Mrs. Lester Green of Camp Maxey",
+      caption: `"Cpl. and Mrs. Lester Green of Camp Maxey, Texas and Mr. and Mrs. Elmer Green were Sunday dinner guests of Mr. and Mrs. Charles Scott." Margaret was with Lester in Texas. ${FULTON}`,
+      kind: "newspaper",
+      year: 1943,
+      branch: "green-kieff",
+      personIds: ["lester-green", "margaret-teresa-kieff", "elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201943/Andover%20NY%20News%201943%208149.pdf",
+      sourceIds: ["src-andover-news-lester-greene-1943-1946"],
+      alt: "Personal item: Cpl. and Mrs. Lester Green of Camp Maxey, Texas, at Sunday dinner.",
+    }
+  ),
+  record(
+    "1944_Andover_News_p1_Pfc_and_Mrs_Lester_L_Greene_of_Camp_Hale_furlough.jpg",
+    {
+      id: "snap-1944-andover-news-lester-camp-hale",
+      title:
+        "Andover News, 4 May 1944: Pfc. and Mrs. Lester L. Greene of Camp Hale",
+      caption: `"Pfc. and Mrs. Lester L. Greene of Camp Hale, Colo., are enjoying a furlough with his parents, Mr. and Mrs. Elmer Greene." ${FULTON}`,
+      kind: "newspaper",
+      year: 1944,
+      branch: "green-kieff",
+      personIds: ["lester-green", "margaret-teresa-kieff", "elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208404.pdf",
+      sourceIds: ["src-andover-news-lester-greene-1943-1946"],
+      alt: "Front-page item: Pfc. and Mrs. Lester L. Greene of Camp Hale, Colorado, on furlough.",
+    }
+  ),
+  record(
+    "1945_Olean_Times_Herald_p7_Andover_Pfc_Lester_Greene_Tilton_Hilton_General_Hospital_Fort_Dix.jpg",
+    {
+      id: "snap-1945-olean-times-herald-lester-tilton",
+      title:
+        "Olean Times Herald, 30 Jun 1945: Pfc. Lester Greene back to Fort Dix",
+      caption: `"PFC. LESTER GREENE has returned to Hilton [Tilton] General Hospital at Fort Dix, N. J., following a visit with his family at Rochambeau Avenue. Pvt. Greene is convalescing from wounds received in the European war area." ${FULTON}`,
+      kind: "newspaper",
+      year: 1945,
+      branch: "green-kieff",
+      personIds: ["lester-green"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201945/Olean%20NY%20Times%20Herald%201945%20%28684%29_2.pdf",
+      sourceIds: ["src-olean-times-herald-1945-lester-tilton"],
+      alt: "Servicemen's news item on Pfc. Lester Greene convalescing at the Fort Dix hospital.",
+    }
+  ),
+  record("1946_Andover_News_Lester_Greene_left_for_Cleveland_Ohio_Apr.jpg", {
+    id: "snap-1946-andover-news-lester-cleveland",
+    title: "Andover News, April 1946: Lester Greene leaves for Cleveland",
+    caption: `"Lester Greene left for Cleveland, Ohio Wednesday morning." No relatives are named, so Likely him. ${FULTON}`,
+    kind: "newspaper",
+    year: 1946,
+    branch: "green-kieff",
+    personIds: ["lester-green"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201946/Andover%20NY%20News%201946%208871.pdf",
+    sourceIds: ["src-andover-news-lester-greene-1943-1946"],
+    alt: "One-line personal: Lester Greene left for Cleveland, Ohio.",
+  }),
+  record(
+    "1946_Andover_News_p8_Mrs_Lester_Green_and_daughter_Linda_of_Rexville_Oct_sister_Leeta_Rogers.jpg",
+    {
+      id: "snap-1946-andover-news-margaret-linda-rexville",
+      title:
+        "Andover News, 31 Oct 1946: Mrs. Lester Green and Linda of Rexville",
+      caption: `"Mrs. Lester Green and daughter Linda of Rexville are spending this week at the home of Mr. and Mrs. Elmer Green. Mrs. Leeta Rogers of Canisteo was a guest of her sister, Mrs. Elmer Greene, on Tuesday." ${FULTON}`,
+      kind: "newspaper",
+      year: 1946,
+      branch: "green-kieff",
+      personIds: ["margaret-teresa-kieff", "linda-a-green", "elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201946/Andover%20NY%20News%201946%209000.pdf",
+      sourceIds: ["src-andover-news-lester-greene-1943-1946"],
+      alt: "Personal items: Mrs. Lester Green and daughter Linda of Rexville visit Mr. and Mrs. Elmer Green.",
+    }
+  ),
+  record(
+    "1973_Andover_News_p7_From_Our_Files_May_1943_Elmer_Green_buys_Rochambeau_Avenue_house.jpg",
+    {
+      id: "snap-1973-andover-news-elmer-rochambeau",
+      title:
+        "Andover News, 1973 reprint of 6 May 1943: Elmer Green buys a house",
+      caption: `"From Our Files — 30 Years Ago — May 6, 1943": "Elmer Green has purchased the Martha Blo[ss] residence on Rochambeau Avenue." ${FULTON}`,
+      kind: "newspaper",
+      year: 1943,
+      branch: "green-kieff",
+      personIds: ["elmer-r-greene"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201973/Andover%20NY%20News%201973%204965.pdf",
+      sourceIds: ["src-andover-news-1973-elmer-rochambeau"],
+      alt: "Reprinted 1943 news item: Elmer Green has purchased a residence on Rochambeau Avenue.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round two: Irish Hill, the McGills and the Kieffs                  */
+/* ------------------------------------------------------------------ */
+
+const KIEFF_RECORDS_2: Array<SnapshotAsset> = [
+  record("1943_Canisteo_Times_p1_William_L_Kieff_killed_in_action.jpg", {
+    id: "snap-1943-canisteo-times-william-l-kieff",
+    title: "Canisteo Times, 25 Feb 1943: Rexville boy killed in war",
+    caption: `"Mr. and Mrs. Ligouri Kieff received a telegram from the War Department Monday stating that their son, Private First Class William L. Kieff had been killed in action Sunday, Dec. 6, 1942, in North Africa. … He was born in West Union, June 13, 1917 … Surviving are his parents, Mr. and Mrs. Ligouri Kieff; 2 brothers, Francis and James Kieff; 4 sisters, Mrs. Richard O'Brien of Greenwood; Mrs. Alex Brown of Rexville; Mrs. Lester Greene of Texas; Miss Betty Kieff, at home." Margaret's brother; "Mrs. Lester Greene of Texas" is Margaret. ${FULTON}`,
+    kind: "newspaper",
+    year: 1943,
+    branch: "green-kieff",
+    personIds: [
+      "margaret-teresa-kieff",
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+    ],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201942-1943/Canisteo%20NY%20Times%201942-1943%20-%200515.pdf",
+    sourceIds: ["src-canisteo-times-1943-william-l-kieff"],
+    alt: "Front-page report that Pfc. William L. Kieff of Rexville was killed in action in North Africa, listing his sisters.",
+  }),
+  record("1930_NYS_Death_Index_p715_Rose_A_McGill_West_Union.jpg", {
+    id: "snap-1930-death-index-rose-a-mcgill",
+    title: "NY State Death Index 1930: Rose A. McGill, West Union",
+    caption: `"McGill, Rose A., 8 Apr, W. Union, 26496." It confirms the tree's 8 Apr 1930; the "very ill" item of 17 Apr was a late country-column report. Image: Reclaim The Records, via archive.org.`,
+    kind: "death-index",
+    year: 1930,
+    branch: "green-kieff",
+    personIds: ["rose-anne-hamilton"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1930/page/n726/mode/1up",
+    sourceIds: ["src-ny-death-index-mcgill-hamilton"],
+    alt: "Typed death index rows for the McGill surname, including Rose A., 8 April, West Union.",
+  }),
+  record("1907_NYS_Death_Index_p370_Margret_Hamilton_Rexville.jpg", {
+    id: "snap-1907-death-index-margret-hamilton",
+    title: "NY State Death Index 1907: Margret Hamilton, Rexville",
+    caption: `"Hamilton, Margret, 27 Jan, Rexville, 4490." Likely Margaret (McKendry) Hamilton: the month is faint, but the certificate numbers on the page put it in January. No age or spouse is given. Image: Reclaim The Records, via archive.org.`,
+    kind: "death-index",
+    year: 1907,
+    branch: "green-kieff",
+    personIds: ["margaret-mckendry"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1907/page/n377/mode/1up",
+    sourceIds: ["src-ny-death-index-mcgill-hamilton"],
+    alt: "Typed death index row for Margret Hamilton, Rexville, certificate 4490.",
+  }),
+  record("1894_NYS_Death_Index_pNA_Mary_A_and_William_McGill.jpg", {
+    id: "snap-1894-death-index-mcgill",
+    title: "NY State Death Index 1894: Mary A. McGill and a William McGill",
+    caption: `"McGill, Mary A., 2 Sep, W. Union, 35844" and, below, "William, 28 Aug, Hornellsville, 35045". Mary A. is James McGill's mother. The Hornellsville William is not shown to be his father, who was Likely alive in October. Image: Reclaim The Records, via archive.org.`,
+    kind: "death-index",
+    year: 1894,
+    branch: "green-kieff",
+    personIds: ["mary-a-mcgill", "william-mcgill"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1894/page/n514/mode/1up",
+    sourceIds: ["src-ny-death-index-mcgill-hamilton"],
+    alt: "Typed death index rows for Mary A. McGill of West Union and William McGill of Hornellsville, 1894.",
+  }),
+  record("1914_NYS_Death_Index_p681_William_McGill_West_Union.jpg", {
+    id: "snap-1914-death-index-william-mcgill",
+    title: "NY State Death Index 1914: William McGill, West Union",
+    caption: `"Mc Gill, William, 2 Jun, W Union, 36551." Likely James McGill's father. Image: Reclaim The Records, via archive.org.`,
+    kind: "death-index",
+    year: 1914,
+    branch: "green-kieff",
+    personIds: ["william-mcgill"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Death_Index_1914/page/n692/mode/1up",
+    sourceIds: ["src-ny-death-index-mcgill-hamilton"],
+    alt: "Typed death index row for William McGill, West Union, 2 June 1914.",
+  }),
+  record("1894_Canisteo_Times_pNA_Mary_A_McGill_to_Wm_McGill_deed.jpg", {
+    id: "snap-1894-canisteo-times-mary-a-mcgill-deed",
+    title: "Canisteo Times, 23 Aug 1894: Mary A. McGill to Wm. McGill",
+    caption: `Deeds recorded: "West Union—… Mary A. McGill to Wm. McGill, land, $1." Ten days before her death. ${FULTON}`,
+    kind: "newspaper",
+    year: 1894,
+    branch: "green-kieff",
+    personIds: ["mary-a-mcgill", "william-mcgill"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201894-1895/Canisteo%20NY%20Times%201894-1895%20-%200272.pdf",
+    sourceIds: ["src-canisteo-times-1894-mcgill-deeds"],
+    alt: "Deeds column listing Mary A. McGill to Wm. McGill, land, one dollar.",
+  }),
+  record("1894_Canisteo_Times_pNA_Wm_McGill_to_Wm_McGill_jr_deed.jpg", {
+    id: "snap-1894-canisteo-times-mcgill-jr-deed",
+    title: "Canisteo Times, 18 Oct 1894: Wm. McGill to Wm. McGill, jr.",
+    caption: `Deeds recorded: "West Union—Wm. McGill to Wm. McGill, jr., land, $2000." William senior was alive after Mary's death. ${FULTON}`,
+    kind: "newspaper",
+    year: 1894,
+    branch: "green-kieff",
+    personIds: ["william-mcgill"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201894-1895/Canisteo%20NY%20Times%201894-1895%20-%200336.pdf",
+    sourceIds: ["src-canisteo-times-1894-mcgill-deeds"],
+    alt: "Deeds column listing Wm. McGill to Wm. McGill, jr., land, two thousand dollars.",
+  }),
+  record("1945_Canisteo_Times_p6_William_McGill_obituary.jpg", {
+    id: "snap-1945-canisteo-times-william-mcgill",
+    title: "Canisteo Times, 10 May 1945: William McGill",
+    caption: `"Funeral services for William McGill, who died at his home Thursday, May 3, after an extended illness, were held Monday … from St. Mary's church … He was 79 years old. He is survived by a brother, John McGill of Hornell; a sister, Miss Rosetta McGill of Rexville; and several nieces and nephews." (The type is set out of order on the page.) James McGill's brother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1945,
+    branch: "green-kieff",
+    personIds: ["james-j-mcgill"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201944-1945/Canisteo%20NY%20Times%201944-1945%20-%200570.pdf",
+    sourceIds: ["src-canisteo-times-1945-william-mcgill"],
+    alt: "Obituary of William McGill of Rexville, naming his brother John and sister Rosetta.",
+  }),
+  record("1956_Canisteo_Times_pNA_Rosetta_McGill_obituary.jpg", {
+    id: "snap-1956-canisteo-times-rosetta-mcgill",
+    title: "Canisteo Times, 3 May 1956: Miss Rosetta McGill",
+    caption: `"Miss Rosetta McGill, formerly of Rexville, died April 25 at the Mullen Nursing Home in Canisteo … She was 89 years old. Born in West Union, she was a lifelong resident of this area. Survivors include four nieces, Mrs. Mary Riefer, Mrs. Helen Hogan and Miss Margaret McGill, all of Hornell, and Mrs. Ligouri Kieff of Canisteo; two nephews, Lewis McGill of Waverly and George McGill of Hornell." Her niece Mrs. Ligouri Kieff is Mary Magdalene (McGill) Kieff. ${FULTON}`,
+    kind: "newspaper",
+    year: 1956,
+    branch: "green-kieff",
+    personIds: ["james-j-mcgill", "mary-magdalene-mcgill"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201957/Canisteo%20NY%20Times%201957%20-%200138.pdf",
+    sourceIds: ["src-canisteo-times-1956-rosetta-mcgill"],
+    alt: "Obituary of Miss Rosetta McGill, naming her niece Mrs. Ligouri Kieff.",
+  }),
+  record("1931_Canisteo_Times_p4_John_McGill_golden_wedding.jpg", {
+    id: "snap-1931-canisteo-times-john-mcgill-golden-wedding",
+    title: "Canisteo Times, 24 Sep 1931: John McGill's golden wedding",
+    caption: `"Mr. and Mrs. John McGill, 72 Jane street, Hornell, observed their golden wedding anniversary Tuesday, Sept. 15 at the home of friends in Rexville. … Mr. and Mrs. McGill started life at Rexville. Present at the dinner given in their honor were three persons who attended the ceremonies 50 years ago. They are William and Rose McGill and Mrs. William Coleman, Rexville." John was James McGill's brother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1931,
+    branch: "green-kieff",
+    personIds: ["james-j-mcgill"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201930-1931/Canisteo%20NY%20Times%201930-1931%20-%200781.pdf",
+    sourceIds: ["src-canisteo-times-1931-john-mcgill-golden-wedding"],
+    alt: "Article on the golden wedding of Mr. and Mrs. John McGill of Hornell, a former Rexville couple.",
+  }),
+  record(
+    "1873_Beers_Atlas_of_Steuben_Co_p123_West_Union_map_District_4_D_Kieff_Hamiltons.jpg",
+    {
+      id: "snap-1873-beers-atlas-west-union-map",
+      title: "1873 Beers atlas, West Union: D. Kieff and the Hamiltons",
+      caption: `School District No. 4, west of Rexville: "D. Kieff" (Likely Dennis O'Keeffe), with "J. D. Hamilton", "T. Birmingham" and "D. Hamilton" close by. A "D. O. Keefe" farmed in the same district.`,
+      kind: "directory",
+      year: 1873,
+      branch: "green-kieff",
+      personIds: ["dennis-okeeffe", "dennis-hamilton", "michael-okieff"],
+      originalUrl:
+        "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~219748~5504753",
+      sourceIds: ["src-beers-atlas-1873-west-union"],
+      credit:
+        "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries (CC BY-NC-SA 3.0).",
+      alt: "Detail of an 1873 township map showing farm names D. Kieff, J. D. Hamilton and D. Hamilton in West Union.",
+    }
+  ),
+  record(
+    "1873_Beers_Atlas_of_Steuben_Co_p123_West_Union_Business_Notices_Kieff_Hamilton.jpg",
+    {
+      id: "snap-1873-beers-atlas-west-union-directory",
+      title: "1873 Beers atlas: West Union business notices",
+      caption: `"Hamilton J. D., Farmer, Dist. No. 4, P. O. Rexville … Kieff D., Farmer, Dist. No. 4, P. O. Rexville." The farmers' directory printed on the West Union plate.`,
+      kind: "directory",
+      year: 1873,
+      branch: "green-kieff",
+      personIds: ["dennis-okeeffe", "dennis-hamilton"],
+      originalUrl:
+        "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~219748~5504753",
+      sourceIds: ["src-beers-atlas-1873-west-union"],
+      credit:
+        "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries (CC BY-NC-SA 3.0).",
+      alt: "Atlas business directory listing Kieff D. and Hamilton J. D., farmers, District 4, Rexville.",
+    }
+  ),
+  record(
+    "1879_Clayton_History_of_Steuben_County_p435_West_Union_Mike_Kieffe_place.jpg",
+    {
+      id: "snap-1879-clayton-west-union-kieffe-place",
+      title:
+        "Clayton's History of Steuben County (1879): the Mike Kieffe place",
+      caption: `"The first settlement was made after the completion of the old Blossburg Railroad, in 1840, by John Shehan, who settled on its highest point, and was joined the year after by Dennis Malone, who made his first clearing on the Mike Kieffe place, on the Whitesville road. These men were both natives of Ireland." Image: archive.org (public domain).`,
+      kind: "record",
+      year: 1879,
+      branch: "green-kieff",
+      personIds: ["michael-okieff", "dennis-okeeffe"],
+      originalUrl:
+        "https://archive.org/details/CUbiodiversity1484882/page/n616/mode/1up",
+      sourceIds: ["src-clayton-1879-west-union"],
+      alt: "Printed county history paragraph about the Big Woods of West Union and the Mike Kieffe place on the Whitesville road.",
+    }
+  ),
+  record("1908_Canisteo_Times_p1_William_E_Kieff_death.jpg", {
+    id: "snap-1908-canisteo-times-william-e-kieff",
+    title: "Canisteo Times, November 1908: William E. Kieff dead",
+    caption: `"William Emmett Kieff, son of Mr. and [Mrs.] Michael Kieff, died at the home of his parents in Rexville Friday morning, November 6, aged 32 years. He leaves a father and mother and four brothers and four sisters." Legouri's brother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1908,
+    branch: "green-kieff",
+    personIds: ["michael-okieff", "mary-c-mcauliffe", "legouri-michael-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201908-1909/Canisteo%20NY%20Times%201908-1909%20-%200372.pdf",
+    sourceIds: ["src-canisteo-times-1908-william-e-kieff"],
+    alt: "Short death notice of William Emmett Kieff, son of Michael Kieff, at Rexville.",
+  }),
+  record("1955_Canisteo_Times_pNA_Harry_Kieff_obituaries.jpg", {
+    id: "snap-1955-canisteo-times-harry-kieff",
+    title: "Canisteo Times, 7 Apr 1955: Harry Kieff",
+    caption: `"Harry Kieff of Rexville died Mar. 30 at the Yanni Nursing Home in Canisteo … He was 70 years old. He was a farmer in Rexville for many years. Survivors include a sister, Mrs. Margaret Skaehill of Delray Beach, Fla.; two brothers, Edmund Kieff of Hornell and Legouri Kieff of Canisteo …" Legouri's brother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1955,
+    branch: "green-kieff",
+    personIds: ["legouri-michael-kieff"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201955/Cohocton%20NY%20Times%20Index%201920-1922%20-%200830%20-%200563.pdf",
+    sourceIds: ["src-canisteo-times-1955-harry-kieff"],
+    alt: "Two obituary notices for Harry Kieff of Rexville, naming his brothers Edmund and Legouri.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: the McCormicks of Greenwood, and Mayo                 */
+/* ------------------------------------------------------------------ */
+
+const DEAN_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1893_Andover_News_p1_TA_McCormick_killed_brother_of_Mrs_Michael_Dean.jpg",
+    {
+      id: "snap-1893-andover-news-ta-mccormick",
+      title: "Andover News, 6 Sep 1893: T. A. McCormick killed by the cars",
+      caption: `"Killed by the Cars. Supervisor T. A. McCormick of West Union, was struck by Erie train 18, at 8:30 o'clock Wednesday morning, near Hodgman's Mill, and instantly killed. … He was postmaster at Rexville, and was well known and highly respected throughout this section. Mr. McCormick was a brother of Mrs. Michael Dean, and a brother-in-law of Mrs. C. McCormick, both of Andover." Teresa (McCormick) Dean's brother. ${FULTON}`,
+      kind: "newspaper",
+      year: 1893,
+      branch: "dean",
+      personIds: ["teresa-m-mccormick"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201893/Andover%20NY%20News%201893%202278.pdf",
+      sourceIds: ["src-andover-news-1893-ta-mccormick"],
+      alt: "Front-page report that Supervisor T. A. McCormick of West Union, a brother of Mrs. Michael Dean, was killed by an Erie train.",
+    }
+  ),
+  record(
+    "1850_census_Greenwood_Steuben_p312_Patrick_McCormick_household_Tereza.jpg",
+    {
+      id: "snap-1850-census-greenwood-mccormick",
+      title: "1850 census, Greenwood: Patrick McCormick's household",
+      caption: `Greenwood, Steuben Co., p. 312, 17 Oct 1850: "Patrick McComick", farmer, born Ireland, with Harriet, John, Mary, Ann, Margaret, James, Monina, "Tereza", 8, Harriet and Theodore, 3. Likely Teresa with her parents and her brother Theodore. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1850,
+      branch: "dean",
+      personIds: [
+        "teresa-m-mccormick",
+        "patrick-mccormick",
+        "harriet-mccormick",
+      ],
+      originalUrl:
+        "https://archive.org/details/populationschedu0599unix/page/n154/mode/1up",
+      sourceIds: ["src-1850-census-greenwood-mccormick"],
+      alt: "Handwritten 1850 census rows for Patrick McCormick's household at Greenwood, including Tereza and Theodore.",
+    }
+  ),
+  record(
+    "1919_Hornell_Evening_Tribune_Times_p6_James_McCormick_funeral_Mack_James_Frank_Dean.jpg",
+    {
+      id: "snap-1919-hornell-tribune-james-mccormick",
+      title: "Evening Tribune-Times, 26 Nov 1919: James McCormick's funeral",
+      caption: `"Solemn requiem high mass was celebrated at Saint Marys church in Rexville on Saturday in honor of James McCormick … who died at his home in Greenwood on November 20th. Mr. McCormick was 78 years old. He was born in the town of Greenwood and had always lived there. … Among those from out of town who attended the funeral were: … Max, James and Frank Dean of Andover … and Mrs. Hattie Broderick … of Hornell." Teresa's brother; Frank Dean, his brothers and their sister Hattie were his nephews and niece. ${FULTON}`,
+      kind: "newspaper",
+      year: 1919,
+      branch: "dean",
+      personIds: ["teresa-m-mccormick", "frank-b-dean"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201919/Hornell%20NY%20Evening%20Tribune%20Times%201919%2001298_1.pdf",
+      sourceIds: ["src-hornell-tribune-1919-james-mccormick"],
+      alt: "Obituary and funeral report for James McCormick of Greenwood, listing Max, James and Frank Dean of Andover among the mourners.",
+    }
+  ),
+  record(
+    "1855_Griffiths_Valuation_Kilcommon_Erris_p24_Tristia_Deane_OMealy_and_Ballina.jpg",
+    {
+      id: "snap-1855-griffiths-kilcommon-deane-omealy",
+      title: "Griffith's Valuation, Kilcommon (Erris), Mayo, 1855",
+      caption: `Parish of Kilcommon, barony of Erris, printed 1855, p. 24: Deanes (Patrick, Michael, James, John) and O'Mealys (Michael, Anthony, Edmond) farming side by side in Tristia, next to Ballina townland. A lead for "Ballana, County Mayo", Anthony P. Dean's birthplace.`,
+      kind: "record",
+      year: 1855,
+      branch: "dean",
+      personIds: ["patrick-dean", "bridget-omalley"],
+      originalUrl: "https://griffiths.librariesireland.ie/page/209032",
+      sourceIds: ["src-griffiths-kilcommon-1855"],
+      credit: "Griffith's Valuation (1855), courtesy of Libraries Ireland.",
+      alt: "Printed valuation page listing Deane and O'Mealy occupiers in Tristia and the start of Ballina townland.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: the Hambletons, Lois's mother and the 1909 wedding    */
+/* ------------------------------------------------------------------ */
+
+const MURDOUGH_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1925_Erie_County_Independent_Jun18_Mrs_Charles_Kemp_and_daughter_Lois_Hambleton_dinner.jpg",
+    {
+      id: "snap-1925-erie-county-independent-kemp-lois",
+      title:
+        "Erie County Independent, 18 Jun 1925: Mrs. Charles Kemp and daughter Lois",
+      caption: `"Mr. and Mrs. Carleton Hambleton, Mr. and Mrs. Pember Hambleton, Mr. and Mrs. George Wasson and Mrs. Charles Kemp and daughter Lois and Olive were dinner guests Sunday of Mr. and Mrs. Clarence Sweet of Buffalo. Mr. Charles Kemp is spending a month in Cleveland on business." The proof that Alice (Hambleton) Kemp was Lois's mother: she, Lois and Olive dine with Alice's parents, the Pember Hambletons. ${FULTON}`,
+      kind: "newspaper",
+      year: 1925,
+      branch: "murdough-kemp",
+      personIds: [
+        "mother-of-lois-kemp",
+        "lois-m-kemp",
+        "pember-hambleton",
+        "mrs-pember-hambleton",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Hamburg%20NY%20Erie%20County%20Independent/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale%20-%200954.pdf",
+      sourceIds: ["src-erie-county-independent-1925-kemp"],
+      alt: "Society item: the Hambletons and Mrs. Charles Kemp and daughter Lois and Olive were Sunday dinner guests of the Clarence Sweets.",
+    }
+  ),
+  record(
+    "1935_Buffalo_Courier_Express_p22_Pember_E_Hambleton_death_notice.jpg",
+    {
+      id: "snap-1935-courier-express-pember-hambleton",
+      title: "Buffalo Courier-Express, 25 Apr 1935: Pember E. Hambleton",
+      caption: `"HAMBLETON—At Orchard Park, N. Y., April 23, 1935, Pember E., husband of the late Minerva Atterbury Hambleton; father of Carlton E., Mrs. Alice Kemp, Mrs. Mildred C. Sweet and the late Raymond G. Hambleton; brother of Mrs. Nettie Belknap and Mrs. Olive Pinkel of Buffalo, N. Y. Funeral from the residence of his daughter, Mrs. Charles A. Kemp, 76 North Buffalo Street, Orchard Park, N. Y. … Deceased was a member of Zion Lodge No. 514, F. & A. M." ("Charles A." is a misprint for Charles W. Kemp.) ${FULTON}`,
+      kind: "newspaper",
+      year: 1935,
+      branch: "murdough-kemp",
+      personIds: [
+        "pember-hambleton",
+        "mrs-pember-hambleton",
+        "mother-of-lois-kemp",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201935/Buffalo%20NY%20Courier%20Express%201935%20-%203813.pdf",
+      sourceIds: ["src-pember-hambleton-1935"],
+      alt: "Death notice of Pember E. Hambleton, husband of the late Minerva Atterbury Hambleton and father of Mrs. Alice Kemp.",
+    }
+  ),
+  record(
+    "1928_Buffalo_Evening_News_Jan24_Minerva_Atterbury_Hambleton_death_notice.jpg",
+    {
+      id: "snap-1928-evening-news-minerva-hambleton",
+      title: "Buffalo Evening News, 24 Jan 1928: Minerva Atterbury Hambleton",
+      caption: `"HAMBLETON—In Orchard Park, N. Y., Jan. 24, 1928, Minerva Atterbury, wife of Pember E. Hambleton, mother of Carlton E. Hambleton, Mrs. Charles W. Kemp and Mrs. Clarence W. Sweet. Funeral from the family residence Thursday afternoon at 2:30 o'clock." ${FULTON}`,
+      kind: "newspaper",
+      year: 1928,
+      branch: "murdough-kemp",
+      personIds: [
+        "mrs-pember-hambleton",
+        "pember-hambleton",
+        "mother-of-lois-kemp",
+      ],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201928/Buffalo%20NY%20Evening%20News%201928%20-%203324.pdf",
+      sourceIds: ["src-minerva-hambleton-1928"],
+      alt: "Death notice of Minerva Atterbury Hambleton, mother of Mrs. Charles W. Kemp.",
+    }
+  ),
+  record("1937_Buffalo_Courier_Express_p1_Charles_W_Kemp_obituary.jpg", {
+    id: "snap-1937-courier-express-charles-w-kemp-obituary",
+    title: "Buffalo Courier-Express, 30 May 1937: Kemp rites Tuesday",
+    caption: `"Funeral services for Charles W. Kemp, 64 years old, wallpaper dealer and salesman, will be held at 2 p. m. Tuesday in the family residence, 12 Harvard Place, Orchard Park. … Born in Buffalo, Mr. Kemp attended public schools here. His first job was with the Adam, Meldrum & Anderson Company. For the last 30 years, he has been connected with the Bailey Wallpaper Company, which has main offices in Cleveland, O. … Burial will be in Woodlawn Cemetery, Orchard Park." ${FULTON}`,
+    kind: "newspaper",
+    year: 1937,
+    branch: "murdough-kemp",
+    personIds: ["father-of-lois-kemp", "mother-of-lois-kemp", "lois-m-kemp"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%204432.pdf",
+    sourceIds: ["src-charles-w-kemp-obituary-1937"],
+    alt: "News obituary of Charles W. Kemp, wallpaper salesman of Orchard Park, born in Buffalo.",
+  }),
+  record(
+    "1940_Buffalo_Courier_Express_Aug8_Alice_M_Kemp_deaths_list_317_Abbott.jpg",
+    {
+      id: "snap-1940-courier-express-alice-kemp-deaths-list",
+      title: "Buffalo Courier-Express, 8 Aug 1940: Alice M. Kemp, 317 Abbott",
+      caption: `Deaths filed up to 7 Aug: "5—Alice M. Kemp, 59, 317 Abbott." She died at the home of her daughter Lois and son-in-law Robert Murdough. ${FULTON}`,
+      kind: "newspaper",
+      year: 1940,
+      branch: "murdough-kemp",
+      personIds: ["mother-of-lois-kemp", "lois-m-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201940/Buffalo%20NY%20Courier%20Express%201940%20-%205724.pdf",
+      sourceIds: ["src-alice-kemp-deaths-list-1940"],
+      alt: "Newspaper deaths list with the line Alice M. Kemp, 59, 317 Abbott.",
+    }
+  ),
+  record(
+    "1937_Buffalo_Courier_Express_Sep10_Carlton_E_Hambleton_obituary.jpg",
+    {
+      id: "snap-1937-courier-express-carlton-hambleton",
+      title: "Buffalo Courier-Express, 10 Sep 1937: Carlton E. Hambleton",
+      caption: `"Funeral services for Carlton E. Hambleton, former mayor of Orchard Park … Born in Websters Corners … He is survived by his wife, Mrs. Mattie Hoag Hambleton, and two sisters, Mrs. Alice Kemp and Mrs. Clarence Sweet, both of Orchard Park." Alice's brother. ${FULTON}`,
+      kind: "newspaper",
+      year: 1937,
+      branch: "murdough-kemp",
+      personIds: ["mother-of-lois-kemp", "pember-hambleton"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%207320.pdf",
+      sourceIds: ["src-hambleton-atterbury-notices"],
+      alt: "News obituary of Carlton E. Hambleton, former mayor of Orchard Park, naming his sisters Mrs. Alice Kemp and Mrs. Clarence Sweet.",
+    }
+  ),
+  record(
+    "1934_Buffalo_Courier_Express_Jul25_Mary_E_Atterbury_death_notice.jpg",
+    {
+      id: "snap-1934-courier-express-mary-e-atterbury",
+      title: "Buffalo Courier-Express, 25 Jul 1934: Mary E. Atterbury",
+      caption: `"ATTERBURY—In Orchard Park, N. Y., July 23, 1934, Mary E., sister of Mrs. Jennie Boy and the late Matilda Atterbury, Mrs. Minerva Hambleton, Mrs. Harriet Smith and William Atterbury. Funeral services at the home of her niece, Mrs. Charles Kemp …" Minerva's sister. ${FULTON}`,
+      kind: "newspaper",
+      year: 1934,
+      branch: "murdough-kemp",
+      personIds: ["mrs-pember-hambleton", "mother-of-lois-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201934/Buffalo%20NY%20Courier%20Express%201934%20a%20-%201390.pdf",
+      sourceIds: ["src-hambleton-atterbury-notices"],
+      alt: "Death notice of Mary E. Atterbury, sister of Mrs. Minerva Hambleton, with the funeral at her niece Mrs. Charles Kemp's.",
+    }
+  ),
+  record(
+    "1946_Buffalo_Courier_Express_Orchard_Park_HS_class_of_1926_reunion_Mrs_Robert_Murdough.jpg",
+    {
+      id: "snap-1946-courier-express-ophs-class-1926",
+      title:
+        "Buffalo Courier-Express, 12 Jul 1946: Orchard Park High School Class of '26",
+      caption: `"The 20th annual class reunion of the Class of '26 of Orchard Park High School will be held tomorrow evening … Mrs. Robert Loveland, chairman of activities, will be assisted by Mrs. Robert Murdough and Mrs. Raymond Dunbar." Likely Lois's class. ${FULTON}`,
+      kind: "newspaper",
+      year: 1946,
+      branch: "murdough-kemp",
+      personIds: ["lois-m-kemp"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201946/Buffalo%20NY%20Courier%20Express%201946%20-%203458.pdf",
+      sourceIds: ["src-ophs-class-1926-reunion"],
+      alt: "Society item on the Orchard Park High School Class of 1926 reunion, naming Mrs. Robert Murdough.",
+    }
+  ),
+  record(
+    "1909_Niagara_Falls_Gazette_Dec7_Roy_Murdough_Ruth_Wesley_marriage_license.jpg",
+    {
+      id: "snap-1909-niagara-gazette-murdough-wesley-licence",
+      title: "Niagara Falls Gazette, 7 Dec 1909: Roy Murdough and Ruth Wesley",
+      caption: `"MARRIAGE LICENSES. Marriage licenses were issued yesterday to … Mr. Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of No. 101 Ferry avenue." ${FULTON}`,
+      kind: "newspaper",
+      year: 1909,
+      branch: "murdough-kemp",
+      personIds: ["roy-b-murdough-sr", "ruth-murdough"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%208/Niagara%20Falls%20NY%20Gazette/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale%20-%200979.pdf",
+      sourceIds: ["src-murdough-wesley-marriage-1909"],
+      alt: "Marriage licence item: Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of 101 Ferry Avenue.",
+    }
+  ),
+  record(
+    "1909_NYS_Marriage_Index_Grooms_p6267_Roy_Murdough_Niagara_Falls.jpg",
+    {
+      id: "snap-1909-ny-marriage-index-murdough",
+      title: "NY State Marriage Index 1909: Roy Murdough, Niagara Falls",
+      caption: `Grooms, p. 6267: "MURDOUCH ROY | NIAGRA F | WESL | 12 6 | 19222": married at Niagara Falls on 6 Dec 1909 to a bride whose surname begins Wesl-. Image: Reclaim The Records, via archive.org.`,
+      kind: "marriage-index",
+      year: 1909,
+      branch: "murdough-kemp",
+      personIds: ["roy-b-murdough-sr", "ruth-murdough"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1909_Grooms/page/n432/mode/1up",
+      sourceIds: ["src-murdough-wesley-marriage-1909"],
+      alt: "Typed marriage index row for Roy Murdouch, Niagara Falls, 6 December, certificate 19222.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: the 1865 census proves Oliver's parents               */
+/* ------------------------------------------------------------------ */
+
+const GREENE_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1865_NY_State_Census_Willing_p13_Samuel_Green_household_son_Oliver_M_and_Isaac_Dickenson_daughter_Eunice_F.jpg",
+    {
+      id: "snap-1865-ny-census-willing-greens-dickinsons",
+      title: "1865 NY state census, Willing: the Greens and the Dickinsons",
+      caption: `Page 13, 14 Jun 1865: "Samuel Green, 40 … Farmer"; "Ruth green, 41, wife"; "William R Green, 18, Son … In the Army"; "Sarah S Green, 16, Daught"; "Oliver M Green, 13, Son"; "Abigal G Green, 12, Daugh, Wis". Next house: "Isaac Dickenson, 28, Steuben, Farmer"; "Harriet M Dickenson, 23, wife"; "Eunice F Dickenson, 11/12, Daugh". Oliver's parents, and his future wife as a baby next door.`,
+      kind: "census",
+      year: 1865,
+      branch: "green-kieff",
+      personIds: [
+        "oliver-montrose-green",
+        "samuel-green",
+        "ruth-eudy",
+        "eunice-f-dickinson",
+        "isaac-dickinson",
+        "harriet-m-dickinson",
+      ],
+      originalUrl:
+        "http://gallery2.alleganyhistory.org/gallery/Census%20Pages/1865%20Census/1865%20Census-Towns%20P-Z/Willing/Willing_389.jpg",
+      sourceIds: ["src-1865-ny-census-willing"],
+      credit: "Allegany County Historical Society census gallery.",
+      alt: "Handwritten 1865 state census rows: Samuel Green's household with son Oliver M., and Isaac Dickenson's with daughter Eunice F.",
+    }
+  ),
+  record(
+    "1880_US_Census_Willing_ED29_p8-9_Samuel_Green_son_Oliver_M_daughter-in-law_Eunice_and_Harriet_Rogers_stepson_George_Dickinson.jpg",
+    {
+      id: "snap-1880-census-willing-greens",
+      title:
+        "1880 census, Willing: Oliver M., son, and Eunice, daughter-in-law",
+      caption: `ED 29, 4 Jun 1880: Samuel Green, 55; Ruth, 56, wife; Oliver M., son, married within the year; and Eunice, 16, "Daughter in law". Next door: John and Harriett Rogers, with "Step Son" George Dickinson, 13. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: [
+        "samuel-green",
+        "ruth-eudy",
+        "oliver-montrose-green",
+        "eunice-f-dickinson",
+        "harriet-m-dickinson",
+      ],
+      originalUrl: "https://archive.org/details/10thcensus0810unit/page/n84",
+      sourceIds: ["src-census-willing-1870-1880"],
+      alt: "Handwritten 1880 census rows for Samuel Green's household and the Rogers family next door.",
+    }
+  ),
+  record(
+    "1870_US_Census_Willing_pp2_and_12_Samuel_Green_household_Oliver_M_and_Harriet_Dickerson_with_Eunice.jpg",
+    {
+      id: "snap-1870-census-willing-greens",
+      title:
+        "1870 census, Willing: Samuel Green's household and Harriet Dickerson",
+      caption: `Samuel Green, Ruth, Oliver M., 19, and Abigal, 17 (born Wisconsin); and, on page 12, "Dickerson, Harriet, 28, Domestic Servt", with Eunice, 5, and George, 2. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1870,
+      branch: "green-kieff",
+      personIds: [
+        "samuel-green",
+        "ruth-eudy",
+        "oliver-montrose-green",
+        "eunice-f-dickinson",
+        "harriet-m-dickinson",
+      ],
+      originalUrl:
+        "https://archive.org/details/populationschedu0905unit/page/n464",
+      sourceIds: ["src-census-willing-1870-1880"],
+      alt: "Handwritten 1870 census rows for the Green household and for Harriet Dickerson with Eunice and George.",
+    }
+  ),
+  record(
+    "1890_Belmont_Dispatch_19_Aug_A_Fiendish_Attempt_dynamite_at_Samuel_Green_house_Beach_Hill_Willing.jpg",
+    {
+      id: "snap-1890-belmont-dispatch-samuel-green",
+      title:
+        "Belmont Dispatch, 19 Aug 1890: a dynamite cartridge at Samuel Green's",
+      caption: `"A Fiendish Attempt. On Monday morning the attention of Samuel Green who lives on Beach Hill, town of Willing, was called by his wife to a peculiar looking article … a dynamite cartridge filled with three pounds of the fearful explosive." The fuse had burned and the cap exploded, but the charge failed. ${FULTON}`,
+      kind: "newspaper",
+      year: 1890,
+      branch: "green-kieff",
+      personIds: ["samuel-green"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Belmont%20NY%20Dispatch/Belmont%20NY%20Weekly%20Dispatch%201889-1913/Belmont%20NY%20Weekly%20Dispatch%201889-1913%20-%200216.pdf",
+      sourceIds: ["src-belmont-dispatch-1890-samuel-green"],
+      alt: "Newspaper item about a failed dynamite attack on Samuel Green's house on Beech Hill, Willing.",
+    }
+  ),
+  record(
+    "1927_NY_State_Marriage_Index_Eunice_Dickinson_and_William_E_Windsor_15_Jun_West_Union_cert_13310.jpg",
+    {
+      id: "snap-1927-ny-marriage-index-windsor-dickinson",
+      title:
+        "NY State Marriage Index 1927: Eunice Dickinson and William E. Windsor",
+      caption: `"Dickinson, Eunice, 15 Jun, W. Union, 13310" and "Windsor, William E., 15 Jun, W. Union, 13310": Eunice's second marriage, indexed under her maiden name. Image: Reclaim The Records, via archive.org.`,
+      kind: "marriage-index",
+      year: 1927,
+      branch: "green-kieff",
+      personIds: ["eunice-f-dickinson"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1927/page/n396",
+      sourceIds: ["src-ny-marriage-index-1927-windsor"],
+      alt: "Typed marriage index rows for Eunice Dickinson and William E. Windsor, 15 June, West Union, certificate 13310.",
+    }
+  ),
+  record(
+    "1955_NY_State_Death_Index_p2772_Eunice_Windsor_Wellsville_age_90_11_Jan_cert_298.jpg",
+    {
+      id: "snap-1955-death-index-eunice-windsor",
+      title: "NY State Death Index 1955: Eunice Windsor, Wellsville",
+      caption: `"WINDSOR | EUNICE | WELLSVILL | 90 | … | 1 11 | 298": Eunice (Dickinson) Green Windsor died at Wellsville on 11 Jan 1955, aged 90. Image: Reclaim The Records, via archive.org.`,
+      kind: "death-index",
+      year: 1955,
+      branch: "green-kieff",
+      personIds: ["eunice-f-dickinson"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Death_Index_1955/page/n1762",
+      sourceIds: ["src-ny-death-index-1955-windsor"],
+      alt: "Typed death index row for Eunice Windsor, Wellsville, age 90, certificate 298.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: Harry Davis proven; the Clarkes of Burns              */
+/* ------------------------------------------------------------------ */
+
+const DAVIS_RECORDS_3: Array<SnapshotAsset> = [
+  record("1903_Canaseraga_Times_Clarke_Davis_wedding_St_Marys.jpg", {
+    id: "snap-1903-canaseraga-times-clarke-davis-wedding",
+    title:
+      "Canaseraga Times, 24 Apr 1903: Kathryn H. Clarke marries Harry Davis",
+    caption: `"—Married, at St. Mary's church, Wednesday morning, by Rev. Frank Meyer, Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns. The best man was M. H. Fitzgerald of Hornellsville and Mae Irene Clarke acted as bride's maid." ${FULTON}`,
+    kind: "newspaper",
+    year: 1903,
+    branch: "dean",
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200417.pdf",
+    sourceIds: ["src-canaseraga-times-1903-clarke-davis-wedding"],
+    alt: "Wedding notice: Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns, married at St. Mary's church.",
+  }),
+  record("1903_NY_Marriage_Index_p169_Clarke_Kathryn_H_Canaseraga_7091.jpg", {
+    id: "snap-1903-ny-marriage-index-clarke",
+    title: "NY State Marriage Index 1903: Clarke, Kathryn H.",
+    caption: `"Clarke, Kathryn H., 22 Apr, Canaseraga, 7091." Image: Reclaim The Records, via archive.org.`,
+    kind: "marriage-index",
+    year: 1903,
+    branch: "dean",
+    personIds: ["kathryn-davis"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Marriage_Index_1903/page/n171/mode/1up",
+    sourceIds: ["src-ny-marriage-index-1903-davis-clarke"],
+    alt: "Typed marriage index row for Kathryn H. Clarke, Canaseraga, certificate 7091.",
+  }),
+  record("1903_NY_Marriage_Index_p227_Davis_Harry_Canaseraga_7091.jpg", {
+    id: "snap-1903-ny-marriage-index-davis",
+    title: "NY State Marriage Index 1903: Davis, Harry",
+    caption: `"Davis, Harry, 22 Apr, Canaseraga, 7091": the same certificate as Kathryn H. Clarke's. Image: Reclaim The Records, via archive.org.`,
+    kind: "marriage-index",
+    year: 1903,
+    branch: "dean",
+    personIds: ["father-of-irene-davis"],
+    originalUrl:
+      "https://archive.org/details/New_York_State_Marriage_Index_1903/page/n230/mode/1up",
+    sourceIds: ["src-ny-marriage-index-1903-davis-clarke"],
+    alt: "Typed marriage index row for Harry Davis, Canaseraga, certificate 7091.",
+  }),
+  record(
+    "1923_Corning_Evening_Leader_p10_Kathryn_Davis_granted_separation_from_Harry_Davis.jpg",
+    {
+      id: "snap-1923-corning-leader-davis-separation",
+      title:
+        "Corning Evening Leader, 23 May 1923: Kathryn Davis granted a separation",
+      caption: `"In supreme court in Hornell this morning, Kathryn Davis, of Hornell was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children. Davis and his wife have not been living together since 1919 when Mrs. Davis alleged, he had left her. She was awarded $12.50 a week alimony and the custody of her three children." ${FULTON}`,
+      kind: "newspaper",
+      year: 1923,
+      branch: "dean",
+      personIds: ["kathryn-davis", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale%20-%201017.pdf",
+      sourceIds: ["src-corning-leader-1923-davis-separation"],
+      alt: "Court news: Kathryn Davis of Hornell granted a separation from her husband Harry Davis, married at Canaseraga in 1903.",
+    }
+  ),
+  record(
+    "1930_Wayland_Register_p1_Mrs_Elizabeth_Clark_obituary_mother_of_Kathryn_Davis.jpg",
+    {
+      id: "snap-1930-wayland-register-elizabeth-clark",
+      title: "Wayland Register, 22 May 1930: Mrs. Elizabeth Clark",
+      caption: `"Mrs. Elizabeth Clark died at her home, 203 East Naples street, Tuesday evening, May 20th, after several months' illness. She was born in Queens county, Ireland, January 1, 1848. Immigrating to this country at the age of fourteen, she has always lived in New York state. … Mrs. Clark was the mother of twelve children, nine of whom are living. They are James Clark and Mrs. Kathryn Davis of Hornell, Elizabeth Clark and Mrs. Mary Hargrove of Rochester, Mrs. Anna Welch of Buffalo, Michael Clark of Canaseraga, Mrs. Burt Wallace and Mrs. Dorr Swick of Wayland and Francis Clark at home." ${FULTON}`,
+      kind: "newspaper",
+      year: 1930,
+      branch: "dean",
+      personIds: ["elizabeth-cleary", "kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Wayland%20NY%20Register/Wayland%20NY%20Register%201928-1931/Wayland%20NY%20Register%201928-1931%20-%200634.pdf",
+      sourceIds: ["src-wayland-register-1930-elizabeth-clark"],
+      alt: "Obituary of Mrs. Elizabeth Clark, born in Queens County, Ireland, naming her daughter Mrs. Kathryn Davis of Hornell.",
+    }
+  ),
+  record(
+    "1931_Hornell_Evening_Tribune_Times_p5_Viola_Peterson_Davis_obituary.jpg",
+    {
+      id: "snap-1931-hornell-tribune-viola-davis",
+      title: "Evening Tribune-Times, 28 Sep 1931: Mrs. Viola Peterson Davis",
+      caption: `"Mrs. Viola Peterson Davis, 76 years old, mother of Ira Davis of Fremont, died there Sunday after a long period of ill health. … Her sons, Ira of Fremont and Harry of Lansing, Mich., six grandchildren; two great grandchildren and a sister, Mrs. Del F[a]ssett of Canaseraga, survive." ${FULTON}`,
+      kind: "newspaper",
+      year: 1931,
+      branch: "dean",
+      personIds: ["viola-peterson", "father-of-irene-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201931/Hornell%20NY%20Evening%20Tribune%20Times%201931%2001343_2.pdf",
+      sourceIds: ["src-hornell-tribune-1931-viola-davis"],
+      alt: "Obituary of Mrs. Viola Peterson Davis, 76, naming her sons Ira of Fremont and Harry of Lansing, Michigan.",
+    }
+  ),
+  record("1901_Canaseraga_Times_Burns_No2_Moses_and_Harry_Davis.jpg", {
+    id: "snap-1901-canaseraga-times-moses-harry-davis",
+    title: "Canaseraga Times, 30 Aug 1901: Moses and Harry Davis at Burns",
+    caption: `Burns No. 2 column: "Harry Davis was on the sick list last week … Mr. and Mrs. Moses Davis and Harry Davis attended the Davis re-union last week at Glenwood. A good time was enjoyed by about one hundred, it being the sixth re-union." ${FULTON}`,
+    kind: "newspaper",
+    year: 1901,
+    branch: "dean",
+    personIds: ["moses-a-davis", "viola-peterson", "father-of-irene-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200073.pdf",
+    sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+    alt: "Country column items about Moses Davis and his son Harry Davis of Burns.",
+  }),
+  record("1904_Canaseraga_Times_Burns_Harry_Davis_moved_to_Hornellsville.jpg", {
+    id: "snap-1904-canaseraga-times-harry-davis-moved",
+    title: "Canaseraga Times, 27 May 1904: the Davises move to Hornellsville",
+    caption: `Burns column: "Mr. and Mrs. Harry Davis have moved to Hornellsville." ${FULTON}`,
+    kind: "newspaper",
+    year: 1904,
+    branch: "dean",
+    personIds: ["father-of-irene-davis", "kathryn-davis"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201903-1905/Canaseraga%20NY%20Times%201903-1905%20-%200234.pdf",
+    sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+    alt: "One-line item: Mr. and Mrs. Harry Davis have moved to Hornellsville.",
+  }),
+  record(
+    "1907-09_Canaseraga_Times_Burns_Mr_and_Mrs_Harry_Davis_visiting_her_sister_Mrs_B_E_Wallace.jpg",
+    {
+      id: "snap-1908-canaseraga-times-davis-wallace",
+      title:
+        "Canaseraga Times, about 1907–09: visiting her sister, Mrs. B. E. Wallace",
+      caption: `Burns column: "Mr. and Mrs. Harry Davis of Hornell are visiting her sister, Mrs. B. E. Wallace." ${FULTON}`,
+      kind: "newspaper",
+      year: 1908,
+      branch: "dean",
+      personIds: ["father-of-irene-davis", "kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201907-1909/Canaseraga%20NY%20Times%201907-1909%20sp%20-%200803.pdf",
+      sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+      alt: "Country column item: Mr. and Mrs. Harry Davis of Hornell visiting her sister.",
+    }
+  ),
+  record("1899_Canaseraga_Times_Mrs_Michael_Clark_of_Burns_house_fire.jpg", {
+    id: "snap-1899-canaseraga-times-mrs-michael-clark-fire",
+    title: "Canaseraga Times, 17 Nov 1899: Mrs. Michael Clark's house burns",
+    caption: `"Sunday evening about six o'clock the residence of Mrs. Michael Clark, of Burns, was entirely destroyed by fire, together with nearly all its contents." Likely Kathryn's widowed mother. ${FULTON}`,
+    kind: "newspaper",
+    year: 1899,
+    branch: "dean",
+    personIds: ["elizabeth-cleary", "michael-clarke"],
+    originalUrl:
+      "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201899-1901/Canaseraga%20NY%20Times%201899-1901%20-%200117.pdf",
+    sourceIds: ["src-canaseraga-times-davis-clark-burns"],
+    alt: "Local item reporting that the residence of Mrs. Michael Clark of Burns burned.",
+  }),
+  record(
+    "1907_Steuben_Farmers_Advocate_Howard_Mrs_Moses_Davis_formerly_Viola_Peterson_of_this_place.jpg",
+    {
+      id: "snap-1907-steuben-advocate-viola-peterson-howard",
+      title:
+        "Steuben Farmers' Advocate, 25 Sep 1907: formerly Miss Viola Peterson",
+      caption: `Howard column: "Mr. and Mrs. Moses Davis, of Hornell, was shaking hands with quite a few of his old friends here Saturday. Mrs. Davis was formerly Miss Viola Peterson, of this place but she has not been here for a number of years." ${FULTON}`,
+      kind: "newspaper",
+      year: 1907,
+      branch: "dean",
+      personIds: ["viola-peterson", "moses-a-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Farmers%20Advocate%201907-1909/Bath%20NY%20Farmers%20Advocate%201907-1909%20-%200171.pdf",
+      sourceIds: ["src-steuben-advocate-1907-viola-peterson"],
+      alt: "Howard correspondence: Mrs. Moses Davis was formerly Miss Viola Peterson of this place.",
+    }
+  ),
+  record(
+    "1975_Genesee_Country_Express_p4_Mrs_Dorr_May_Swick_obituary_sister_Kathryn_Davis.jpg",
+    {
+      id: "snap-1975-genesee-express-swick-obituary",
+      title: "Genesee Country Express, 31 Jul 1975: Mrs. Dorr W. Swick",
+      caption: `"Mrs. Dorr (May) Swick, formerly of 7 Water St., in Wayland, died Friday (July 25, 1975) … She was 89. … a sister, Mrs. Kathryn Davis of Hornell". Kathryn's sister and 1903 bridesmaid. ${FULTON}`,
+      kind: "newspaper",
+      year: 1975,
+      branch: "dean",
+      personIds: ["kathryn-davis"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Dansville%20NY%20Genesee%20County%20Express/Dansville%20NY%20Genesee%20County%20Express%201975/Dansville%20NY%20Genesee%20County%20Express%201975%20-%200509.pdf",
+      sourceIds: ["src-swick-obituary-1975"],
+      alt: "Obituary of Mrs. Dorr (May) Swick naming her sister Mrs. Kathryn Davis of Hornell.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: the McGills, Hamiltons and McAuliffes in the census   */
+/* ------------------------------------------------------------------ */
+
+const KIEFF_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1900_US_Census_West_Union_ED114_sheet6A_William_McGill_widower_b1831_Ireland.jpg",
+    {
+      id: "snap-1900-census-west-union-william-mcgill",
+      title: "1900 census, West Union: William McGill, widower, born 1831",
+      caption: `ED 114, sheet 6A, 13 Jun 1900: "McGill William, Head, Nov 1831, 68, Wd, Ireland … 1855, 45, Na, Farmer", with William Jr. and Rose. James McGill's father, alive and widowed in 1900. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1900,
+      branch: "green-kieff",
+      personIds: ["william-mcgill"],
+      originalUrl:
+        "https://archive.org/details/12thcensusofpopu1164unit/page/n630/mode/1up",
+      sourceIds: ["src-census-west-union-mcgill"],
+      alt: "Handwritten 1900 census rows for William McGill, widower, born November 1831 in Ireland, with his son and daughter.",
+    }
+  ),
+  record(
+    "1880_US_Census_West_Union_ED199_p15_McGill_William_Mary_sons_John_James_William_Rosetta.jpg",
+    {
+      id: "snap-1880-census-west-union-mcgill",
+      title: "1880 census, West Union: William and Mary McGill and family",
+      caption: `ED 199, p. 15: William, 47, farmer, and Mary, 47, both born in Ireland, with John, 20, James, 18, William, 16, and Rosetta, 12. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: ["william-mcgill", "mary-a-mcgill", "james-j-mcgill"],
+      originalUrl:
+        "https://archive.org/details/10thcensus0934unit/page/n469/mode/1up",
+      sourceIds: ["src-census-west-union-mcgill"],
+      alt: "Handwritten 1880 census rows for the McGill household of West Union.",
+    }
+  ),
+  record(
+    "1870_US_Census_West_Union_pp20-21_McGill_William_Mary_A_and_children.jpg",
+    {
+      id: "snap-1870-census-west-union-mcgill",
+      title: "1870 census, West Union: William and Mary A. McGill",
+      caption: `pp. 20–21: William McGill, 35, farmer, and "Mary A.", 34, both born in Ireland, with John, James, William, Rosetta and a daughter born in April 1870. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1870,
+      branch: "green-kieff",
+      personIds: ["william-mcgill", "mary-a-mcgill", "james-j-mcgill"],
+      originalUrl:
+        "https://archive.org/details/populationschedu1096unit/page/n516/mode/1up",
+      sourceIds: ["src-census-west-union-mcgill"],
+      alt: "Handwritten 1870 census rows for William and Mary A. McGill and their children, across a page break.",
+    }
+  ),
+  record(
+    "1880_US_Census_West_Union_ED199_p21_Hamilton_Dennis_Margaret_daughter_Rosanna.jpg",
+    {
+      id: "snap-1880-census-west-union-hamilton",
+      title: "1880 census, West Union: Dennis and Margaret Hamilton",
+      caption: `ED 199, p. 21: "Hamilton Denis, 55", farmer, and Margaret, 55, both born in Ireland, with Catherine, 19, Rosanna, 16, and Francis, 14. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: ["dennis-hamilton", "margaret-mckendry", "rose-anne-hamilton"],
+      originalUrl:
+        "https://archive.org/details/10thcensus0934unit/page/n475/mode/1up",
+      sourceIds: ["src-1880-census-west-union-hamilton-kieff"],
+      alt: "Handwritten 1880 census rows for Dennis and Margaret Hamilton with Rosanna.",
+    }
+  ),
+  record(
+    "1880_US_Census_West_Union_ED199_p5_Kieff_Mary_widow_son_John_D_and_Michael_household.jpg",
+    {
+      id: "snap-1880-census-west-union-kieff",
+      title:
+        "1880 census, West Union: the widowed Mary Kieff and Michael's family",
+      caption: `ED 199, p. 5: "Kieff Mary, 70", widowed, born Ireland, with "John D, 46, Son"; next door "Kieffe Michael, 37", Mary, 32, and their children Gertrude, Stephen J., William, Frank and Mary. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: ["mary-dunne", "michael-okieff", "mary-c-mcauliffe"],
+      originalUrl:
+        "https://archive.org/details/10thcensus0934unit/page/n459/mode/1up",
+      sourceIds: ["src-1880-census-west-union-hamilton-kieff"],
+      alt: "Handwritten 1880 census rows for the widow Mary Kieff with her son John D. and Michael Kieffe's household.",
+    }
+  ),
+  record(
+    "1860_US_Census_Eldred_McKean_PA_p87_McAuliff_Michael_Bridget_daughter_Mary_and_Michael_Doyle_Helen.jpg",
+    {
+      id: "snap-1860-census-eldred-mcauliffe",
+      title: "1860 census, Eldred Twp., Pa.: Michael and Bridget McAuliff",
+      caption: `p. 87: Michael McAuliff, 40, farmer, and Bridget, 35, both born in Ireland, with nine children including Mary, 11; Michael and Helen (O'Keeffe) Doyle two doors away. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1860,
+      branch: "green-kieff",
+      personIds: ["michael-mcauliffe", "bridget-regan", "mary-c-mcauliffe"],
+      originalUrl:
+        "https://archive.org/details/populationschedu1138unix/page/n99/mode/1up",
+      sourceIds: ["src-1860-census-eldred-mcauliffe"],
+      alt: "Handwritten 1860 census rows for the McAuliff and Doyle households in Eldred Township.",
+    }
+  ),
+  record(
+    "1887_12_29_Canisteo_Times_deed_Harden_to_Mary_A_McGill_West_Union_10_acres.jpg",
+    {
+      id: "snap-1887-canisteo-times-mary-a-mcgill-deed",
+      title: "Canisteo Times, 29 Dec 1887: ten acres to Mary A. McGill",
+      caption: `Real-estate transfers: "West Union.—Mr. Harden to Mary A. McGill, 10 acres, $344.13." ${FULTON}`,
+      kind: "newspaper",
+      year: 1887,
+      branch: "green-kieff",
+      personIds: ["mary-a-mcgill"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201886-1888/Canisteo%20NY%20Times%201886-1888%20-%200414.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "Transfers column: Mr. Harden to Mary A. McGill, 10 acres.",
+    }
+  ),
+  record(
+    "1892_07_18_Bath_Steuben_Advocate_JJ_McGill_of_Rexville_opens_restaurant_in_Hornellsville.jpg",
+    {
+      id: "snap-1892-steuben-advocate-jj-mcgill-restaurant",
+      title: "Steuben Advocate, 18 Jul 1892: J. J. McGill opens a restaurant",
+      caption: `"J. J. McGill of Rexville, has opened a restaurant in Hornellsville." ${FULTON}`,
+      kind: "newspaper",
+      year: 1892,
+      branch: "green-kieff",
+      personIds: ["james-j-mcgill"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Stuben%20Advocate%201892-1894/Bath%20NY%20Stuben%20Advocate%201892-1894%20-%200105.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "Local item: J. J. McGill of Rexville has opened a restaurant in Hornellsville.",
+    }
+  ),
+  record(
+    "c1900_03_Whitesville_Allegany_County_News_JJ_McGill_from_Rexville_rents_Clark_White_farm.jpg",
+    {
+      id: "snap-1900-allegany-news-jj-mcgill-farm",
+      title: "Allegany County News, about Mar 1900: J. J. McGill rents a farm",
+      caption: `"J. J. McGill from Rexville has rented the farm of Clark White on West Main street and has moved into the house vacated by Lee Tucker." ${FULTON}`,
+      kind: "newspaper",
+      year: 1900,
+      branch: "green-kieff",
+      personIds: ["james-j-mcgill"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201897-1900/Whitesville%20NY%20News%201897-1900%20-%200498.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "Local item: J. J. McGill from Rexville has rented the farm of Clark White.",
+    }
+  ),
+  record(
+    "c1900_08_Whitesville_Allegany_County_News_Mrs_Michael_McAuliff_falls_at_daughter_Mrs_John_Ryans_Coudersport.jpg",
+    {
+      id: "snap-1900-allegany-news-mrs-mcauliff-fall",
+      title: "Allegany County News, Aug 1900: Mrs. Michael McAuliff's fall",
+      caption: `"Mrs. Michael McAuliff who resides with her daughter, Mrs. John Ryan of Coudersport, fell down stairs at their residence early last Tuesday morning, and suffered a bad fracture of both arms and her right leg. Dr. O. T. Ellison relieved her sufferings as much as possible but it is doubtful if she recovers as she is 78 years of age." She died on 7 Sep 1900. ${FULTON}`,
+      kind: "newspaper",
+      year: 1900,
+      branch: "green-kieff",
+      personIds: ["bridget-regan"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201900-1902/Whitesville%20NY%20News%201900-1902%20-%200078.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "News item: Mrs. Michael McAuliff, 78, badly hurt in a fall at her daughter's home in Coudersport.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: Donato's birth and first marriage                     */
+/* ------------------------------------------------------------------ */
+
+const MAULUCCI_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1851_Accadia_Nati_act37_Donato_Maulucci_margin_and_parents_closeup.jpg",
+    {
+      id: "snap-1851-accadia-donato-birth-closeup",
+      title:
+        "Accadia, 1851: Donato Maulucci's birth act, with his 1896 marriage in the margin",
+      caption: `Act no. 37, 3 Mar 1851. Margin: "Addì 6 gennaio 96 il controscritto si coniugò con Zannella Rosa" (on 6 Jan 1896 the person named opposite married Rosa Zannella). The act: Michele Maulucci, 34, shepherd, presented a boy born to him and "Maria Danza sua moglie legittima, d'anni trentotto". Image: Antenati, Archivio di Stato di Avellino.`,
+      kind: "record",
+      year: 1851,
+      branch: "maulucci-pelosi",
+      personIds: ["donato-tony-maulucci", "michele-maulucci", "maria-danza"],
+      originalUrl:
+        "https://antenati.cultura.gov.it/ark:/12657/an_ua347539/LmqovWa",
+      sourceIds: ["src-accadia-1851-donato-birth"],
+      alt: "Close-up of a handwritten 1851 birth act with a later marginal note of the 1896 marriage.",
+    }
+  ),
+  record("1851_Accadia_Nati_act37_Donato_Maulucci_birth.jpg", {
+    id: "snap-1851-accadia-donato-birth",
+    title: "Accadia, 1851: birth act of Donato Maulucci (whole act)",
+    caption: `Accadia births 1851, act no. 37 (Fol. 37), on the printed form of the Kingdom of the Two Sicilies, with the baptism notation of the same day in the right column. Image: Antenati, Archivio di Stato di Avellino.`,
+    kind: "record",
+    year: 1851,
+    branch: "maulucci-pelosi",
+    personIds: ["donato-tony-maulucci", "michele-maulucci", "maria-danza"],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua347539/LmqovWa",
+    sourceIds: ["src-accadia-1851-donato-birth"],
+    alt: "Handwritten 1851 Italian civil birth record on a printed form.",
+  }),
+  record("1875_Accadia_Matrimoni_act41_spouses_and_parents_closeup.jpg", {
+    id: "snap-1875-accadia-donato-maria-teresa-marriage-closeup",
+    title: "Accadia, 1875: Donato Maulucci marries Maria Teresa Marinaccio",
+    caption: `Act no. 41, 6 Nov 1875: "Donato Maulucci, di anni ventiquattro, pastore … figlio di Michele … e di Maria Danza" and "Maria Teresa Marinaccio, di anni venti, giornaliera … figlia di Giuseppe … e di Concetta Paoletta". Paul's parents' wedding. Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1875,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "michele-maulucci",
+      "maria-danza",
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024979/wXOdOm1",
+    sourceIds: ["src-accadia-1875-donato-maria-teresa-marriage"],
+    alt: "Close-up of handwritten lines naming Donato Maulucci, Maria Teresa Marinaccio and their parents.",
+  }),
+  record(
+    "1875_Accadia_Matrimoni_act41_Donato_Maulucci_Maria_Teresa_Marinaccio_marriage.jpg",
+    {
+      id: "snap-1875-accadia-donato-maria-teresa-marriage",
+      title: "Accadia, 1875: marriage act no. 41 (whole act)",
+      caption: `The whole marriage act of Donato Maulucci and Maria Teresa Marinaccio, Accadia, 6 Nov 1875; banns on 22 and 29 Aug 1875; the spouses could not write. Image: Antenati, Archivio di Stato di Foggia.`,
+      kind: "record",
+      year: 1875,
+      branch: "maulucci-pelosi",
+      personIds: ["donato-tony-maulucci", "maria-teresa-marinaccio"],
+      originalUrl:
+        "https://antenati.cultura.gov.it/ark:/12657/an_ua36024979/wXOdOm1",
+      sourceIds: ["src-accadia-1875-donato-maria-teresa-marriage"],
+      alt: "Handwritten 1875 Italian civil marriage record on a printed form.",
+    }
+  ),
+  record("1878_Accadia_Nati_act178_Michele_Maulucci_birth.jpg", {
+    id: "snap-1878-accadia-michele-maulucci-birth",
+    title: "Accadia, 1878: birth act of Michele Maulucci, Paul's brother",
+    caption: `Act no. 178, 16 Oct 1878: Donato Maulucci, 27, cowherd, reported that at via Palazzo no. 27 "da Maria Teresa Marinaccio sua moglie, di anni ventitre" a boy, Michele, was born. A witness was Giuseppe Marinaccio, 60. Donato signed. Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1878,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "giuseppe-marinaccio",
+    ],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024949/LN4qyMJ",
+    sourceIds: ["src-accadia-1877-1878-maulucci-births"],
+    alt: "Handwritten 1878 Italian civil birth record for Michele Maulucci.",
+  }),
+  record("1877_Accadia_Nati_act38_Maria_Maulucci_birth.jpg", {
+    id: "snap-1877-accadia-maria-maulucci-birth",
+    title: "Accadia, 1877: birth act of Maria Maulucci, Paul's elder sister",
+    caption: `Act no. 38, 16 Feb 1877: Donato Maulucci, pastore, reported the birth of a girl, Maria, to "Maria Teresa Marinaccio sua moglie, di anni ventidue". Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1877,
+    branch: "maulucci-pelosi",
+    personIds: ["donato-tony-maulucci", "maria-teresa-marinaccio"],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024948/5xk32jO",
+    sourceIds: ["src-accadia-1877-1878-maulucci-births"],
+    alt: "Handwritten 1877 Italian civil birth record for Maria Maulucci.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
+/* Round three: Mielec, and the Zacharyaszes in Buffalo               */
+/* ------------------------------------------------------------------ */
+
+const CISLO_RECORDS_3: Array<SnapshotAsset> = [
+  record("1942_WWII_Draft_Card_John_Cislo_born_24_Apr_1888_Mielec_Poland.jpg", {
+    id: "snap-1942-draft-card-john-cislo",
+    title:
+      "WWII draft card, 1942: John Cislo, born 24 Apr 1888 at Mielec, Poland",
+    caption: `Fourth Registration, serial U-2394: "JOHN CISLO … 195 Orlando St. Bf Erie N.Y. … AGE IN YEARS 53 … DATE OF BIRTH 4 24 1888 … PLACE OF BIRTH Mielec Poland … Stella wife same address … Lackawanna Steel Co." Image: National Archives (public domain).`,
+    kind: "record",
+    year: 1942,
+    branch: "cislo",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    originalUrl: "https://catalog.archives.gov/id/260476290",
+    sourceIds: ["src-wwii-draft-card-john-cislo"],
+    alt: "WWII draft registration card for John Cislo, born April 24, 1888, Mielec, Poland, wife Stella.",
+  }),
+  record(
+    "1940_Census_Buffalo_ED64-130_sh5B_John_and_Stanislawa_Cislo_100-104_Fillmore.jpg",
+    {
+      id: "snap-1940-census-buffalo-cislo",
+      title: "1940 census, Buffalo: John and Stanislawa Cislo",
+      caption: `ED 64-130, sheet 5B, 100–104 Fillmore Ave.: "Cislo, John", head, 50, born Poland, naturalized, foreman at a radiator factory; "Stanislawa", wife, 49, born Poland, naturalized. The children's lines are not shown. Image: National Archives.`,
+      kind: "census",
+      year: 1940,
+      branch: "cislo",
+      personIds: ["john-cislo", "stella-zacharyasz"],
+      originalUrl: "https://catalog.archives.gov/id/133545646",
+      sourceIds: ["src-1940-census-buffalo-cislo"],
+      alt: "1940 census rows for John Cislo, 50, and his wife Stanislawa, 49, both born in Poland.",
+    }
+  ),
+  record(
+    "1920_Buffalo_Courier_Michael_Zacharyasz_deed_and_mortgage_John_Cislo_Lovejoy.jpg",
+    {
+      id: "snap-1920-buffalo-courier-zacharyasz-cislo-deed",
+      title: "Buffalo Courier, 8 Jun 1920: Michael Zacharyasz to John Cislo",
+      caption: `"DEEDS—CITY … Michael Zacharyasz to John Cislo, Lovejoy, south side, 100 ft. of Hilton, 33x100." and "MORTGAGES—CITY … John Cislo to Michael Zacnaryasz, Lovejoy, e. of Hilton". John bought his father-in-law's Lovejoy St. lot. ${FULTON}`,
+      kind: "newspaper",
+      year: 1920,
+      branch: "cislo",
+      personIds: ["john-cislo", "michael-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier/Buffalo%20Ny%20Courier%201920/Buffalo%20Ny%20Courier%201920%20-%204345.pdf",
+      sourceIds: ["src-buffalo-courier-1920-zacharyasz-cislo-deed"],
+      alt: "Real-estate column listing a deed from Michael Zacharyasz to John Cislo and a mortgage back.",
+    }
+  ),
+  record(
+    "1902_Buffalo_Review_Discharge_of_Mortgages_Mary_H_Foster_to_Michael_Zachariasz.jpg",
+    {
+      id: "snap-1902-buffalo-review-michael-zachariasz",
+      title: "Buffalo Review, 18 Jun 1902: a mortgage to Michael Zachariasz",
+      caption: `"Discharge of Mortgages. Mary H. Foster to Michael Zachariasz. May 1902." Michael held property in Buffalo by 1902. ${FULTON}`,
+      kind: "newspaper",
+      year: 1902,
+      branch: "cislo",
+      personIds: ["michael-zacharyasz"],
+      originalUrl:
+        "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Review/Buffalo%20NY%20Review1902/Buffalo%20NY%20Review%201902%2008540.pdf",
+      sourceIds: ["src-zacharyasz-buffalo-1896-1902"],
+      alt: "County transcripts column listing the discharge of a mortgage between Mary H. Foster and Michael Zachariasz.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -2339,6 +4327,20 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...MURDOUGH_RECORDS,
   ...MAULUCCI_RECORDS,
   ...CISLO_RECORDS,
+  ...ANDOVER_RECORDS_2,
+  ...DAVIS_RECORDS_2,
+  ...MAULUCCI_RECORDS_2,
+  ...CISLO_RECORDS_2,
+  ...MURDOUGH_RECORDS_2,
+  ...GREENE_RECORDS_2,
+  ...KIEFF_RECORDS_2,
+  ...DEAN_RECORDS_3,
+  ...MURDOUGH_RECORDS_3,
+  ...GREENE_RECORDS_3,
+  ...DAVIS_RECORDS_3,
+  ...KIEFF_RECORDS_3,
+  ...MAULUCCI_RECORDS_3,
+  ...CISLO_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -3736,6 +5738,164 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     detail:
       "The paper gives no relationships. David Dean of Corning, married, about 40 miles from Hornell, is likely David P. Dean, Frank's grandson.",
     personIds: ["frank-b-dean", "david-phillip-dean"],
+    isNew: true,
+  },
+
+  /* Round two (Dec 2026): Patrick's brother, the 1870 census, and the Davises */
+  {
+    id: "src-andover-news-1901-anthony-dean-obituary",
+    title: 'Andover News, 6 Feb 1901, p. 1: "Anthony Dean"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201901/Andover%20NY%20News%201901%204774.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"He was born in Ballana, County Mayo, Ireland, in 1822, and came to America, accompanied by his wife, about 55 years ago, landing in Quebec, Canada … Mr. Dean was one of the pioneer settlers of this town, coming here in 1850 or \'51, to the home of his brother Patrick, now deceased, who had settled on what is now the old Dyer estate."',
+    detail:
+      "Anthony P. Dean died 29 Jan 1901 at his daughter Mrs. J. A. O'Leary's. He was \"survived by one brother residing in Wisconsin\", his wife and seven children, Patrick, William, Barthy, John and Mrs. J. A. O'Leary of Andover and Michael and Mrs. J. D. Magner of Wellsville. The only Patrick Dean at Andover in 1850 was Jared's ancestor, and \"now deceased\" fits his death in 1890; Anthony's son Patrick A. was living. The paper prints \"Ballana\", not Ballina. The sons' 1924 obituaries (Andover News files 1273 and 0869) add nothing on Mayo, but Michael Dean's daughter Mrs. Hattie Broderick was among the relatives at P. A. Dean's funeral, and Mrs. Frank Dean and Henry Horan attended Michael Dean of Wellsville's.",
+    personIds: ["patrick-dean", "michael-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-1870-census-andover",
+    title:
+      "1870 census, Andover, Allegany Co., pages 15 and 26: the Deane households",
+    domain: "archive.org",
+    url: "https://archive.org/details/populationschedu0904unit/page/n207/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Page 26 (18 Jul 1870), dwelling 206: "Deane, Patrick", 60, farmer, real estate $2,500, born Ireland; Bridget, 53; Anthony, 23; Helen [Ellen], 16; Bartley, 13; Mary, 24, domestic servant. Page 15 (13 Jul 1870), dwelling 128: "Deane, Michael", 27, farmer, real estate $2,000; "Terressa", 24; Mary E., 4/12, born in January.',
+    detail:
+      "Post office Whitesville. Page 15 is at https://archive.org/details/populationschedu0904unit/page/n196/mode/1up. Anthony P. Dean, 48, born Ireland, $5,400, is on page 17 with Margaret and their children.",
+    personIds: [
+      "patrick-dean",
+      "bridget-omalley",
+      "michael-dean",
+      "teresa-m-mccormick",
+      "anthony-c-dean",
+      "ellen-dean",
+      "bartley-dean",
+      "mary-dean",
+      "mary-e-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-beers-atlas-1869-andover",
+    title:
+      "1869 Beers atlas of Allegany County, p. 25: Andover, south half (ACHS gallery)",
+    domain: "gallery2.alleganyhistory.org",
+    url: "https://gallery2.alleganyhistory.org/gallery/Maps/1869%20Allegany%20County%20Atlas/Andover/AndoverTown-South.jpg",
+    branch: "dean",
+    recordType: "reference",
+    usedFor:
+      'The map labels "P. Dean" on lot 52, "A. Dean" on lot 68 and "M. Dean" on lot 78 in southern Andover.',
+    detail:
+      "Initials only, so Likely. P. Dean's neighbours on the map match Patrick's neighbours in the 1870 census, and A. Dean's match Anthony P.'s. M. Dean's lot is the weakest match for Michael.",
+    personIds: ["patrick-dean", "michael-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1907",
+    title:
+      "New York State Marriage Index 1907, pp. 265 and 966: Frank B. Dean and Margaret G. Shine",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1907/page/n269/mode/1up",
+    branch: "dean",
+    recordType: "marriage-index",
+    usedFor:
+      '"Dean | Frank B. | 26 Nov | Wellsville | 28358" (p. 265) and "Shine | Margaret G. | 26 Nov | Wellsville | 28358" (p. 966, https://archive.org/details/New_York_State_Marriage_Index_1907/page/n981/mode/1up).',
+    detail:
+      "The same date, place and certificate number, so one marriage: Tuesday 26 Nov 1907, as the Andover News implied.",
+    personIds: ["frank-b-dean", "margaret-shine"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1909-dean-reunion",
+    title:
+      "Andover News, November 1909: a Dean family reunion at Henry Horan's",
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201909/Andover%20NY%20News%201909%206717.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"A family reunion was enjoyed at the home of Henry Horan, Sunday. Mrs. Horan\'s brothers Michael and Edward Dean and sisters Mesdame Sheilds and Rourke taking dinner with her." In the same column: "Ed. Dean, of Scranton was the guest of his sister, Mrs. M. Shields".',
+    detail:
+      "Issue of the week ending 12 Nov 1909. Patrick and Bridget's five surviving children together. Michael Shields, Mrs. Shields's husband and a G.A.R. veteran, died that autumn; the funeral notices are in files 6720 and 6719.",
+    personIds: [
+      "michael-dean",
+      "ellen-dean",
+      "edward-dean",
+      "mary-dean",
+      "bridget-dean",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1897-bridget-dean-aged-87",
+    title:
+      'Andover News, 15 Sep 1897: "Mrs. Bridget Dean of Andover, aged 87 years"',
+    domain: "fultonhistory.com",
+    url: "https://www.fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201897/Andover%20NY%20News%201897%203963.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Among recent deaths of old people in Allegany county are those of … Mrs. Bridget Dean of Andover, aged 87 years".',
+    detail:
+      "No county is given. Fultonhistory's own 1897 Andover News folder lacks the front pages for 18 Aug – 15 Sep 1897, so its copy of the 25 Aug obituary was not found.",
+    personIds: ["bridget-omalley"],
+    isNew: true,
+  },
+  {
+    id: "src-davis-separation-1922",
+    title:
+      'Canisteo Times and Corning Evening Leader, October 1922: "Kathryn Davis vs. Harry Davis. Separation."',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201922-1923/Canisteo%20NY%20Times%201922-1923%20-%200393.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      'Canisteo Times, 25 Oct 1922, p. 1, "Sixty-One Cases in Supreme Court": "Kathryn Davis is suing Harry Davis for a separation." Corning Evening Leader, 20 Oct 1922, trial list for the equity term at Corning: "51—Kathryn Davis vs. Harry Davis. Separation."',
+    detail:
+      'Neither item gives a residence or children, so on its own it does not prove this is Irene\'s mother. It fits: Kathryn was "married" with no husband at home in 1930 and a widow in 1950, and Harry Davis, son of Moses Davis, lived at North Hornell. Corning item: https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201922%20Oct-Feb/Corning%20NY%20Evening%20%20Leader%201922%20Oct-Feb%201923%20a%20%20Grayscale%20-%200087.pdf',
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-moses-a-davis-obituary-1922",
+    title: 'Cohocton Valley Times-Index, 22 Mar 1922: "Moses A. Davis"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Cohocton%20NY%20Times%20Index/Cohocton%20NY%20Times%20Index%201920-1922/Cohocton%20NY%20Times%20Index%201920-1922%20-%200787.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mr. Davis was born January 15, 1849 … In the year 1871, he was united in marriage to Miss Viola Peterson by Elisha G. Stephens at Stephens Mills. To them were born two children, Ira and Harry Davis … Beside his wife he is survived by two sons Harry of Hornell and Ira of this place; six grandchildren".',
+    detail:
+      "He died 17 Mar 1922 at his son Ira's home near Haskinville and was buried at Stephens Mills. The same obituary ran in the Steuben Farmers' Advocate of 29 Mar 1922, p. 6. A January 1922 deed reads \"Fremont—Moses Davis to Ira F. Davis, land $1\". Ira married about 1893 and was still married in 1925, so Harry is the son who fits Kathryn's husband.",
+    personIds: ["moses-a-davis", "viola-peterson", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-davis-grandparents",
+    title:
+      "Evening Tribune-Times, Hornell, 1916–19: the Davis children and their grandparents at Stephens Mills",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201918/Hornell%20NY%20Evening%20Tribune%20Times%201918%2000676_1.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '5 Jul 1918: "Merlin, Leo and Irene Davis of Hornell are visiting their grandparents, Mr. and Mrs. Moses Davis." 9 Nov 1916: "Mrs. Moses Davis. spent the week end at the home of her son Harry Davis of North Hornell."',
+    detail:
+      'Also 20 Apr 1917 ("Leo and Merlin Davis of North Hornell spent the week end with their grand parents, Moses Davis") and 10 Jun 1919 ("Leo and Merlin Davis spent Sunday with their grandparents, Mr. and Mrs. Mose Davis"). All from the Stephens Mills column. The three names together, in the right town, make a namesake family very unlikely, though no item names the children\'s parents. Mrs. Moses Davis\'s funeral was at Fremont in early October 1931 (Steuben Farmers\' Advocate, 7 Oct 1931).',
+    personIds: [
+      "kathryn-irene-davis",
+      "leo-a-davis",
+      "merlin-j-davis",
+      "moses-a-davis",
+      "viola-peterson",
+      "father-of-irene-davis",
+    ],
     isNew: true,
   },
 
@@ -5888,5 +8048,1247 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
       "bridget-regan",
       "james-mckendry",
     ],
+  },
+  {
+    id: "src-accadia-1893-maria-teresa-marinaccio",
+    title: "Accadia (Foggia) deaths 1893, act no. 90: Maria Teresa Marinaccio",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36025060/5Y6zzYm",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      'Registered 25 Aug 1893: at 3:20 p.m. the day before, "nella casa posta in Via Palazzo, al numero cinquantuno, è morta Maria Teresa Marinaccio, di anni trentotto, agricola, residente in Accadia, nata in Accadia dal fu Giuseppe, agricoltore … e dalla fu Concetta Paoletta, agricola … moglie di Donato Maulucci".',
+    detail:
+      'Italian civil registration (Stato civile italiano, Archivio di Stato di Foggia), Registro 123, stamped page 24; the annual index has "Marinaccio Maria Teresa fu Giuseppe — 90". Reported by Lorenzo Nigro, 49, street sweeper, and Pasquale Maulucci, about 46, shepherd, whose kinship is not stated. She was "moglie" (wife), not widow, so Donato was living.',
+    personIds: [
+      "maria-teresa-marinaccio",
+      "donato-tony-maulucci",
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1896-donato-rosa-marriage",
+    title:
+      "Accadia (Foggia) marriages 1896, act no. 1: Donato Maulucci and Rosa Zannella",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36025000/022V2Ey",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '6 Jan 1896, 4:30 p.m., Accadia town hall: "Donato Maulucci, di anni quarantaquattro, contadino, nato in Accadia … figlio del fu Michele … e della fu Maria Danza" married "Rosa Zannella, di anni ventuno, contadina, nata in Accadia … figlia del fu Carmine … e di Carmela Grieco". Banns on 22 and 29 Dec 1895.',
+    detail:
+      'Registro 63, stamped page 2. The groom signed; the bride could not write. The 1851 birth act and the 1875 marriage act both write "Maria Danza" with a clear D. The form has no field for a previous marriage, and the Dec 1895 banns file, which would name his first wife, is not on Antenati, but the tie to Paul\'s father is now proven by his 1851 birth act, whose margin records this marriage, and his 1875 marriage to Maria Teresa Marinaccio, which names the same parents. The bride also matches "Rose (nee Zanelli)", Donato was widowed in 1893, his first son was Michael (after Michele) and Rose\'s son Carmine bears her father\'s name.',
+    personIds: [
+      "donato-tony-maulucci",
+      "rose-maulucci",
+      "michele-maulucci",
+      "maria-danza",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1909-cislo",
+    title:
+      "New York State Marriage Index 1909, grooms p. 5809 and brides p. 3226: John Cislo and Stella Zacharyasz",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1909_Grooms/page/n96/mode/1up",
+    branch: "cislo",
+    recordType: "marriage-index",
+    usedFor:
+      'Grooms: "CISLO | JOHN | BUFFALO | ZACH | 10 6 | 20373". Brides (https://archive.org/details/New_York_State_Marriage_Index_1909_Brides/page/n741/mode/1up): "ZACHARYASZ | STELLA | BUFFALO | CISL | 10 6 | 20373".',
+    detail:
+      "Each entry gives the first four letters of the spouse's surname, and both share the date (6 Oct 1909) and certificate number 20373, so they are one marriage. Buffalo is the place of marriage, not a residence. An Andrew Cislo also married at Buffalo on 26 Jul 1909 (cert. 11253); nothing links him to John.",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1937-maulucci-cislo",
+    title:
+      "New York State Marriage Index 1937, pp. 366 and 1396: Jean Cislo and Daniel Maulucci",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1937/page/n372/mode/1up",
+    branch: "cislo",
+    recordType: "marriage-index",
+    usedFor:
+      '"Cislo | Jean | 4 Sep | Buf. | 47340" (p. 366) and "Maulucci | Daniel | 4 Sep | Buf. | 47340" (p. 1396, https://archive.org/details/New_York_State_Marriage_Index_1937/page/n1419/mode/1up).',
+    detail:
+      "The same date, place and certificate number, so one marriage. The next line on p. 366 is Jean's sister Viola Cislo, married at Buffalo on 25 Sep 1937 (cert. 46839), three weeks later.",
+    personIds: ["jean-cislo", "daniel-rocco-maulucci"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-birth-index-1915-genowefa-cislo",
+    title:
+      'New York State Birth Index 1915, p. 282: "Ciste, Genowefa", 27 Mar, Buffalo',
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Birth_Index_1915/page/n286/mode/1up",
+    branch: "cislo",
+    recordType: "vital-index",
+    usedFor: '"Ciste [or Cisto] | Genowefa | 27 Mar | Buf | 19480".',
+    detail:
+      "The surname is misspelled and the index names no parents, so Likely: the day and place are Jean's, Genowefa is the Polish name anglicized as Jennie (her name in the 1934 directory), and no correctly spelled Cislo birth is on the neighbouring pages. It supports 1915 over the 1916 in the Social Security index.",
+    personIds: ["jean-cislo"],
+    isNew: true,
+  },
+  {
+    id: "src-evening-news-1926-sobowiec-cislo-deed",
+    title:
+      "Buffalo Evening News, 28 Jun 1926, Legal Records: Helena Sobowiec to John Cislo",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201926/Buffalo%20NY%20Evening%20News%201926%20b%20np%20-%204857.pdf",
+    branch: "cislo",
+    recordType: "newspaper",
+    usedFor:
+      'Deeds: "Helena Sobowiec to John Cislo, cor. S. Division and Fillmore." Mortgages: "John Cislo to Helena Sobowiec, $4000, corner South Division and Fillmore." Bills of sale: "Helena Sobowied [sic] to John Cislo, same, same" ($1, Buffalo).',
+    detail:
+      "No house number is given, but 100 Fillmore Ave., the family's address in 1931–37, stands at the end of South Division St., so this is Likely the purchase of the family home. The same month the 1920 mortgage from John Cislo to Michael Zacharyasz was discharged.",
+    personIds: ["john-cislo"],
+    isNew: true,
+  },
+  {
+    id: "src-1950-census-buffalo-cislo",
+    title:
+      '1950 census, Buffalo, ED 65-240, sheet 74: John and Stella "Ceslo", 1261 Seneca St.',
+    domain: "1950census.archives.gov",
+    url: "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-036241%2F43290879-New_York-036241-0039.jpg/full/1800,/0/default.jpg",
+    branch: "cislo",
+    recordType: "census",
+    usedFor:
+      'Lines 2–3, enumerated 19 Apr 1950 on a call-back (sheet 26 has "No one at home"): "Ceslo, John", head, 62, married, born Poland, naturalized, fitter helper, construction company; Stella, wife, 57, married, born "Pol." struck out and replaced by "N.Y.".',
+    detail:
+      "Indexed as Ceslo, which is why name searches missed them; earlier work reported them as not found. 1261 Seneca (lower flat) is the address in John's 1951 death notice. Two of their children also lived there; their lines are not shown. Stella's New York birthplace conflicts with her brother Walter's Polish one, so it is not settled.",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-evening-news-1945-roy-murdough-sr",
+    title: "Buffalo Evening News, 20 Nov 1945, p. 27: Roy B. Murdough Sr.",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201945/Buffalo%20NY%20Evening%20News%201945%20-%207317.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      "\"MURDOUGH—Roy B. Murdough Sr., suddenly, Nov. 19, 1945, husband of Ruth Wesley; father of Robert C., Sgt. Kenneth R. and Pfc. Roy B. Jr.; brother of Edith B. and Chester C. of California. Funeral from the family residence, 473 Abbott Rd., Friday afternoon at 2 o'clock. Friends invited. Deceased was a member of Grain Elevator Employes' Union, Local No. 1286.\"",
+    detail:
+      'Repeated on 21 Nov 1945, p. 19, where the deaths list reads "Roy B. Murdough, 65, 473 Abbott". The paper prints "Chester C.", but a brother Chester in California and a sister Edith B. match the orphan-school children Roy B., Edith B. and Chester P. Murdough of Tioga County, Pa., and Chester Percy Murdough, who died at Los Angeles in 1957. That proves Roy\'s Pennsylvania origin.',
+    personIds: [
+      "roy-b-murdough-sr",
+      "ruth-murdough",
+      "robert-c-murdough",
+      "chester-p-murdough",
+      "adelaide-l-holden",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ruth-murdough-heidinger-1954",
+    title:
+      "Buffalo Courier-Express, 5 Nov 1954, p. 25: Ruth Murdough Heidinger",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201954/Buffalo%20NY%20Courier%20Express%201954%20a%20%283637%29.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"HEIDINGER—Ruth Murdough Heidinger, formerly of 317 Abbott Rd., Nov. 3, 1954, wife of the late Charles Heidinger; mother of Robert C., Kenneth R., and Roy B. Murdough; daughter of Belle Wesley Peffer and the late Libern Wesley; sister of Mrs. Emerson Yeager, and Mrs. John Hill; survived also by 8 grandchildren."',
+    detail:
+      'Printed three times (Evening News 4 Nov; Courier-Express 5 and 6 Nov 1954). The State death index has "Heidenger, Ruth W.", 60, died at Irondequoit, Monroe Co., on 3 Nov 1954, cert. 69267 (https://archive.org/details/New_York_State_Death_Index_1954/page/n655/mode/1up). She had remarried Charles J. Heidinger: their licence ("Charles J. Heidinger, 30 Melrose, and Ruth W. Murdough, 153 Choate") was filed by 22 Dec 1947, and he died on 22 Jun 1952.',
+    personIds: [
+      "ruth-murdough",
+      "libern-wesley",
+      "belle-wesley-peffer",
+      "robert-c-murdough",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-heidinger-licence-1947-death-1952",
+    title:
+      "Buffalo Evening News, 22 Dec 1947 and 23 Jun 1952: Charles J. Heidinger and Ruth W. Murdough",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201947/Buffalo%20NY%20Evening%20News%201947%20a%20-%200232.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      'Marriage licences, 22 Dec 1947, p. 33: "Charles J. Heidinger, 30 Melrose, and Ruth W. Murdough, 153 Choate." Death notice, 23 Jun 1952, p. 26: "HEIDINGER—Charles J., June 22, 1952, husband of Ruth Murdough Heidinger …"',
+    detail:
+      "Ruth's second husband, a widower with five children of his own. The 1952 notice: https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201952/Buffalo%20NY%20Evening%20News%201952%20-%205553.pdf",
+    personIds: ["ruth-murdough"],
+    isNew: true,
+  },
+  {
+    id: "src-charles-w-kemp-1937",
+    title: "Buffalo Courier-Express, 30 May 1937: Charles W. Kemp",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%204445.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"KEMP—May 29, 1937, Charles W., beloved husband of Alice M. Hambleton; father of Robert H., Lois M., Olive M. Kemp of Orchard Park, N. Y., Hazel M. Kemp of East Aurora, N. Y., and Harry U. Kemp of Detroit, Mich. Funeral from the family residence, 12 Harvard Place, Orchard Park, N. Y., Tuesday afternoon at 2 o\'clock. Deceased was a member of Zion Lodge No. 514, F. & A. M."',
+    detail:
+      'Printed three times (Evening News 29 May; Courier-Express 30 and 31 May 1937). "Lois M." of Orchard Park, with her brother Robert H., is Lois M. Kemp, who married Robert C. Murdough in 1939: her sister Olive\'s 1964 notice calls Olive "sister of Robert H. Kemp and Mrs. Robert (Lois) Murdough". NY death index #30511.',
+    personIds: ["father-of-lois-kemp", "mother-of-lois-kemp", "lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-olive-kemp-broughton-1964",
+    title: "Buffalo Courier-Express, 21 Jul 1964, p. 18: Olive Kemp Broughton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201964/Buffalo%20NY%20Courier%20Express%201964%20-%207927.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"BROUGHTON—Olive Kemp, of 17 Ferndale Dr., Orchard Park, N. Y., July 18, 1964, wife of Edmund L. Broughton … sister of Robert H. Kemp and Mrs. Robert (Lois) Murdough … niece of Mrs. Clarence (Mildred) Sweet."',
+    detail:
+      "Lois's sister. It ties the Orchard Park Kemps of Charles W.'s 1937 notice to Mrs. Robert (Lois) Murdough, and Mildred Sweet, her aunt, was Alice Kemp's sister.",
+    personIds: ["lois-m-kemp", "father-of-lois-kemp", "robert-c-murdough"],
+    isNew: true,
+  },
+  {
+    id: "src-jennie-atterbury-boy-1940",
+    title: "Buffalo Courier-Express, 14 Mar 1940, p. 24: Jennie Atterbury Boy",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201940/Buffalo%20NY%20Courier%20Express%201940%20-%202283.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"BOY—Jennie Atterbury Boy, formerly of Orchard Park, N. Y., March 13, 1940, wife of the late John Boy; sister of the late Mrs. Pember Hambleton, Mrs. William L. Smith, Matilda, William and Mary Atterbury; aunt of Mrs. Gerhard W. Sjoden, Mrs. Charles W. Kemp and Mrs. Clarence W. Sweet."',
+    detail:
+      'Mrs. Charles W. Kemp (Alice M., née Hambleton) was Jennie\'s niece, and the only Hambleton among Jennie\'s sisters is "the late Mrs. Pember Hambleton": so Pember Hambleton and his Atterbury wife were Likely Alice\'s parents. The State death index has "Kemp, Alice M.", 59, died at Buffalo on 5 Aug 1940, cert. 45470 (https://archive.org/details/New_York_State_Death_Index_1940/page/n753/mode/1up).',
+    personIds: [
+      "mother-of-lois-kemp",
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-murdough-kemp-licence-1939",
+    title:
+      "Buffalo Evening News, 13 Nov 1939, p. 25: Robert C. Murdough and Lois M. Kemp",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201939/Buffalo%20NY%20Evening%20News%201939%20a%20-%204296.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      'Marriage licences: "Robert C. Murdough, 1273 Abbott—Lois M. Kemp, 1117 Abbott."',
+    detail:
+      "1273 Abbott Rd. was his parents' house in 1934. They married on 24 Nov 1939.",
+    personIds: ["robert-c-murdough", "lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-courier-express-1982-robert-murdough",
+    title: "Buffalo Courier-Express, 15 Jun 1982, p. C-8: Robert C. Murdough",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201982/Buffalo%20NY%20Courier%20Express%201982%2007369_1.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"MURDOUGH — Robert C., of Orchard Park, N.Y., June 13, 1982; beloved husband of Louis Kemp Murdough; father of Charles K. (Barbara) Murdough; grandfather of Charles R., Rebecca L., Michelle M., and Heather M. Murdough; brother of Kenneth (Leta) and Roy (Ben) (Helen) Murdough; also survived by nieces and nephews."',
+    detail:
+      '"Louis" is a misprint for Lois. Funeral from the F. E. Brown Sons Funeral Home, Orchard Park.',
+    personIds: ["robert-c-murdough", "lois-m-kemp", "charles-k-murdough"],
+    isNew: true,
+  },
+  {
+    id: "src-school-28-graduation-1926",
+    title:
+      'Buffalo Evening News, 26 Jun 1926: "Captain Mellen Speaks at School 28 Exercises"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201926/Buffalo%20NY%20Evening%20News%201926%20b%20np%20-%204655.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      "\"There were 66 members in the class of which Bessie May Biddlecombe was president, Kenneth Raymond Murdough, vice president … the declamation of Bok's 'Transformation of an Island,' by Kenneth Murdough … The graduates are: … Kenneth Murdough, Robert C. Murdough …\"",
+    detail:
+      "School 28's eighth-grade graduation, held at South Park High School. Parents are not named, but both brothers' names together make it them.",
+    personIds: ["robert-c-murdough", "kenneth-r-murdough"],
+    isNew: true,
+  },
+  {
+    id: "src-lois-kemp-orchard-park-1922-1928",
+    title:
+      "Erie County Independent and Buffalo Evening News, 1922–28: Lois Kemp of Orchard Park",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Hamburg%20NY%20Erie%20County%20Independent/Hamburg%20NY%20Erie%20County%20Independent%201920-1923%20Grayscale/Hamburg%20NY%20Erie%20County%20Independent%201920-1923%20Grayscale%20-%200929.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      'Erie County Independent, 29 Jun 1922, p. 3: "The following passed Regents at O. P. H. S. last week: … Lois Kemp, Robert Kemp …" Buffalo Evening News, 13 Sep 1928, p. 42 (Orchard Park): "Among the young people leaving soon for college are: … Lois Kemp, Rochester Dental dispensary".',
+    detail:
+      'The Erie County Independent added that "Miss Lois Kemp has entered the Rochester Dental dispensary at Rochester, N. Y." (about 20 Sep 1928). 1928 item: https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201928/Buffalo%20NY%20Evening%20News%201928%20e%20-%200672.pdf',
+    personIds: ["lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-whitesville-news-1918-o-m-green",
+    title: 'Whitesville News, 3 Jan 1918, Yorks column: "O M Green"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201916-1918/Whitesville%20NY%20News%201916-1918%20-%200531.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Oliver Montrose Green died at his home near Hallsport, Dec 20, [He] was born in town of Willing, Feb 13, 1857, and had lived nearly all his life in this locality He is survived by a widow and the following children: Mrs Lottie Hotchkiss, Earl and Elmer Green of Hallsport; Edward Green of Wellsville; and Mrs Nellie Loring of this place, also one sister, Mrs Nettie Finch of Machias".',
+    detail:
+      "The printed birth year 1857 is a slip: his gravestone, the 1860 census (aged 9) and his sons' birth records give 1851. It names no parents; the sister it names, Nettie Finch, is the link to Samuel and Ruth Green.",
+    personIds: [
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+      "elmer-r-greene",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-whitesville-news-1916-william-r-greene",
+    title: 'Whitesville News, 7 Dec 1916, Yorks column: "William R. Greene"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201916-1918/Whitesville%20NY%20News%201916-1918%20-%200087.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"William Riley Greene died at the General hospital at Wellsville, Dec. 1st, aged 69 years. He is survived by a widow and one son; one brother, O. M. Greene of the Vandermark; also a sister, Mrs. Nettie Finch of Machias, N. Y. … He was one of the few remaining veterans of the Civil War."',
+    detail:
+      "Oliver's elder brother, aged 13 in Samuel and Ruth Green's 1860 Willing household. Like Oliver's obituary, it names their sister Nettie Finch but not their parents.",
+    personIds: ["oliver-montrose-green", "samuel-green"],
+    isNew: true,
+  },
+  {
+    id: "src-cuba-patriot-1929-jeanette-finch",
+    title:
+      'Patriot and Free Press, Cuba, 28 Feb 1929, p. 4: "Mrs. Jeanette Finch"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Login_18/Cuba%20NY%20Patriot/Cuba%20NY%20Patriot%201928-1929/Cuba%20NY%20Patriot%201928-1929%20-%200533.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Finch was born in Milton, Wis., July 21, 1852, the daughter of Samuel and Ruth Eudy Green. When a small child she came to Allegany county and had resided in its confines since, except for a 20 years\' residence in Machias."',
+    detail:
+      "She died at Cuba Memorial Hospital on 13 Feb 1929 and was buried at Yorks Corners. Oliver's and William's obituaries both name \"Mrs. Nettie Finch of Machias\" as their sister, and both boys are in Samuel and Ruth's 1860 household, so Samuel and Ruth (Eudy) Green are Likely Oliver's parents too. Ruth's maiden name, Eudy, is known only from this obituary.",
+    personIds: ["samuel-green", "ruth-eudy", "oliver-montrose-green"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-roster-136th-infantry",
+    title:
+      "Report of the Adjutant-General of the State of New York: roster of the 136th NY Infantry, p. 797",
+    domain: "dmna.ny.gov",
+    url: "https://dmna.ny.gov/historic/reghist/civil/rosters/Infantry/136th_Infantry_CW_Roster.pdf",
+    branch: "green-kieff",
+    recordType: "military",
+    usedFor:
+      '"GREEN, SAMUEL.—Age, 37 years. Enlisted, August 12, 1862, at Willing, to serve three years; mustered in as private, Co. A, September 26, 1862; wounded in action, May 15, 1864, at Resaca, Ga.; discharged for disability, May 15, 1865, at hospital, Jefferson, Ind."',
+    detail:
+      "Roster PDF page 49 (NY State Military Museum). His age fits the Samuel Green, 36, of Willing in 1860; the Yorks Corners stone gives Co. G.",
+    personIds: ["samuel-green"],
+    isNew: true,
+  },
+  {
+    id: "src-whitesville-news-1943-windsor",
+    title: 'Whitesville News, 21 Oct 1943, p. 1: "Rev. W. E. Windsor Dead"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201942-1946/Whitesville%20NY%20News%201942-1946%20-%200251.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Rev. Mr. Windsor who was twice married, first in 1876 to Olive Angeline Evans who died in 1916 and in 1927 to Eunice Green, is survived by the latter and the following children: … 2 stepsons, Earl Green of Belmont and Elmer Green of Andover".',
+    detail:
+      'Rev. W. E. Windsor, a Methodist preacher "known as \'The Bark-peeler\'", was born at Franklinville on 16 Jul 1855 and died in the Proctor District, Wellsville, on 15 Oct 1943. Eunice was living on 2 Mar 1952, when "Mrs. Eunice Windsor" of Wellsville was a guest at Willing\'s centennial dinner (Olean Times Herald, 3 Mar 1952, p. 3).',
+    personIds: ["eunice-f-dickinson", "elmer-r-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-corning-leader-1917-wheaton",
+    title:
+      "Corning Evening Leader, 16 Feb 1917, p. 4, Bingham: Ambrose Wheaton and Mrs. Susie Hawley Wheaton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201917%20Feb-Jul%20%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201917%20Feb-Jul%20%20%20Grayscale%20-%200097.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"BINGHAM, Feb. 16.—After a brief illness Ambrose Wheaton passed away at his home near North Bingham, Monday afternoon. Mr. Wheaton was 77 years old, had been a life long resident of Bingham township and was also a soldier in the Civil War. He leaves … three daughters … also one son Clinton Wheaton of West Bingham". "Mrs. Susie Hawley Wheaton, wife of Clinton Wheaton died at her home near West Bingham on Thursday morning at 3 o\'clock following an illness of only a few days. Mrs. Wheaton was 47 years of age."',
+    detail:
+      "The original page: until now only a transcription of Ambrose's obituary had been read. Susie's obituary in the same column fixes her death as Thursday 15 Feb 1917, not the cemetery list's 25 Feb, and places Clinton's wife and father side by side.",
+    personIds: ["ambrose-h-wheaton", "clinton-a-wheaton", "susan-e-hawley"],
+    isNew: true,
+  },
+  {
+    id: "src-corning-leader-1933-clinton-wheaton",
+    title:
+      'Corning Evening Leader, 31 Jan 1933, Vicinity Deaths: "Clinton Wheaton"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201932%20Nov-Mar%201933%20%20a%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201932%20Nov-Mar%201933%20%20a%20%20Grayscale%20-%200895.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"The body of Clinton Wheaton of West Bingham, Pa., who died Friday in the Blossburg Hospital … Mr. Wheaton was 62 years of age. He was twice married, first to Miss Susie Hawley, to which union 11 children were born, seven of whom survive. His second wife was Mrs. Anna Smith, who survives. He leaves five daughters, Mrs. Ray Rogers, Mrs. Elmer Green …"',
+    detail:
+      "The original of the obituary known until now from Tri-County Clippings.",
+    personIds: ["clinton-a-wheaton", "susan-e-hawley", "edythe-cora-wheaton"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-lester-greene-1943-1946",
+    title: "Andover News, 1943–46: Lester and Mrs. Lester Greene",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201943/Andover%20NY%20News%201943%208149.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '10 Jun 1943, p. 8: "Cpl. and Mrs. Lester Green of Camp Maxey, Texas and Mr. and Mrs. Elmer Green were Sunday dinner guests …" 4 May 1944, p. 1: "Pfc. and Mrs. Lester L. Greene of Camp Hale, Colo., are enjoying a furlough with his parents, Mr. and Mrs. Elmer Greene." April 1946: "Lester Greene left for Cleveland, Ohio Wednesday morning." 31 Oct 1946, p. 8: "Mrs. Lester Green and daughter Linda of Rexville are spending this week at the home of Mr. and Mrs. Elmer Green."',
+    detail:
+      'Also 21 Oct 1943 (still a corporal) and 18 May 1944 (back to Camp Hale after a 15-day furlough). In August 1945 Margaret and the baby moved to an apartment in Wellsville; from September 1946 the paper calls her "of Rexville" and she visits his parents without him, so the couple had Likely parted by then. Files: 1944 https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201944/Andover%20NY%20News%201944%208404.pdf; April 1946 https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201946/Andover%20NY%20News%201946%208871.pdf; October 1946 https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201946/Andover%20NY%20News%201946%209000.pdf.',
+    personIds: ["lester-green", "margaret-teresa-kieff", "elmer-r-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-olean-times-herald-1945-lester-tilton",
+    title:
+      'Olean Times Herald, 30 Jun 1945, p. 7: "Pfc. Lester Greene" returns to hospital',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2024/Olean%20NY%20Times%20Herald/Olean%20NY%20Times%20Herald%201945/Olean%20NY%20Times%20Herald%201945%20%28684%29_2.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"PFC. LESTER GREENE has returned to Hilton General Hospital at Fort Dix, N. J., following a visit with his family at Rochambeau Avenue. Pvt. Greene is convalescing from wounds received in the European war area."',
+    detail:
+      '"Hilton" is a misprint for Tilton General Hospital, the Army hospital at Fort Dix.',
+    personIds: ["lester-green"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1973-elmer-rochambeau",
+    title:
+      'Andover News, 16 May 1973, p. 7: "From Our Files — 30 Years Ago — May 6, 1943"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201973/Andover%20NY%20News%201973%204965.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"Elmer Green has purchased the Martha Blo[ss] residence on Rochambeau Avenue."',
+    detail:
+      "A reprint; the original 6 May 1943 issue was not seen, so Likely. The family was on Rochambeau Ave. in 1945 and 1950.",
+    personIds: ["elmer-r-greene"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1943-william-l-kieff",
+    title: 'Canisteo Times, 25 Feb 1943, p. 1: "Rexville Boy Killed in War"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201942-1943/Canisteo%20NY%20Times%201942-1943%20-%200515.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"Mr. and Mrs. Ligouri Kieff received a telegram from the War Department Monday stating that their son, Private First Class William L. Kieff had been killed in action Sunday, Dec. 6, 1942, in North Africa. … He was born in West Union, June 13, 1917 … Surviving are his parents, Mr. and Mrs. Ligouri Kieff; 2 brothers, Francis and James Kieff; 4 sisters, Mrs. Richard O\'Brien of Greenwood; Mrs. Alex Brown of Rexville; Mrs. Lester Greene of Texas; Miss Betty Kieff, at home."',
+    detail:
+      'Legouri\'s 1961 obituary names the same four daughters, with "Mrs. Victor Cleveland" in place of Mrs. Lester Greene, so "Mrs. Lester Greene of Texas" is Margaret: the first record found to give her first husband\'s first name. He served with Co. A, 6th Armored Infantry, and had trained at Fort Knox.',
+    personIds: [
+      "margaret-teresa-kieff",
+      "legouri-michael-kieff",
+      "mary-magdalene-mcgill",
+      "lester-green",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ny-death-index-mcgill-hamilton",
+    title:
+      "New York State Death Index, 1894–1930: the McGills and Hamiltons of West Union",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Death_Index_1930/page/n726/mode/1up",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      '1930, p. 715: "McGill, Rose A., 8 Apr, W. Union, 26496". 1907, p. 370: "Hamilton, Margret, 27 Jan, Rexville, 4490". 1894: "McGill, Mary A., 2 Sep, W. Union, 35844" and "William, 28 Aug, Hornellsville, 35045". 1914, p. 681: "Mc Gill, William, 2 Jun, W Union, 36551".',
+    detail:
+      'Read from the typed page images (1907: https://archive.org/details/New_York_State_Death_Index_1907/page/n377/mode/1up; 1894: https://archive.org/details/New_York_State_Death_Index_1894/page/n514/mode/1up; 1914: https://archive.org/details/New_York_State_Death_Index_1914/page/n692/mode/1up). The 1907 month is faint and looks like "Jun", but the certificate numbers on the page put 4490 in January. The 1894 Hornellsville William is not shown to be James McGill\'s father: a William McGill was alive to sell land to "Wm. McGill, jr." that October, and the 1914 West Union death is the likelier one.',
+    personIds: [
+      "rose-anne-hamilton",
+      "margaret-mckendry",
+      "mary-a-mcgill",
+      "william-mcgill",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1894-mcgill-deeds",
+    title: "Canisteo Times, 23 Aug and 18 Oct 1894: McGill deeds, West Union",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201894-1895/Canisteo%20NY%20Times%201894-1895%20-%200272.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '23 Aug 1894: "West Union—… Mary A. McGill to Wm. McGill, land, $1." 18 Oct 1894: "West Union—Wm. McGill to Wm. McGill, jr., land, $2000."',
+    detail:
+      "Deeds recorded, copied from the Hammondsport Herald. Mary A. McGill died on 2 Sep 1894, ten days after the first. October item: https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201894-1895/Canisteo%20NY%20Times%201894-1895%20-%200336.pdf",
+    personIds: ["mary-a-mcgill", "william-mcgill"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1945-william-mcgill",
+    title: 'Canisteo Times, 10 May 1945, p. 6: "William McGill"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201944-1945/Canisteo%20NY%20Times%201944-1945%20-%200570.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Funeral services for William McGill, who died at his home Thursday, May 3, after an extended illness, were held Monday … from St. Mary\'s church … He was 79 years old. He is survived by a brother, John McGill of Hornell; a sister, Miss Rosetta McGill of Rexville; and several nieces and nephews."',
+    detail:
+      'James J. McGill\'s brother William B. McGill (c. 1866–1945), indexed as "William S.", 79, West Union, 3 May 1945, cert. 30075. Probably the "Wm. McGill, jr." of 1894. The type is set out of order on the page.',
+    personIds: ["james-j-mcgill", "william-mcgill"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1956-rosetta-mcgill",
+    title: 'Canisteo Times, 3 May 1956: "Miss Rosetta McGill"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201957/Canisteo%20NY%20Times%201957%20-%200138.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Miss Rosetta McGill, formerly of Rexville, died April 25 at the Mullen Nursing Home in Canisteo … She was 89 years old. Born in West Union, she was a lifelong resident of this area. Survivors include four nieces, Mrs. Mary Riefer, Mrs. Helen Hogan and Miss Margaret McGill, all of Hornell, and Mrs. Ligouri Kieff of Canisteo; two nephews, Lewis McGill of Waverly and George McGill of Hornell."',
+    detail:
+      "\"Mrs. Ligouri Kieff\" (Mary Magdalene McGill) as her niece proves Rosetta was James J. McGill's sister. The other nieces and nephews are John McGill's children. Filed by fultonhistory in its 1957 folder.",
+    personIds: ["james-j-mcgill", "mary-magdalene-mcgill", "william-mcgill"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1931-john-mcgill-golden-wedding",
+    title:
+      'Canisteo Times, 24 Sep 1931, p. 4: "Golden Wedding of Former Rexville Couple"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201930-1931/Canisteo%20NY%20Times%201930-1931%20-%200781.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"Mr. and Mrs. John McGill, 72 Jane street, Hornell, observed their golden wedding anniversary Tuesday, Sept. 15 at the home of friends in Rexville. … Mr. and Mrs. McGill started life at Rexville. Present at the dinner given in their honor were three persons who attended the ceremonies 50 years ago. They are William and Rose McGill and Mrs. William Coleman, Rexville."',
+    detail:
+      "James's brother John (c. 1858–1954), married about 15 Sep 1881. His seven children are the nieces and nephews in Rosetta's 1956 obituary. \"William and Rose McGill\" are William B. and Rosetta.",
+    personIds: ["james-j-mcgill"],
+    isNew: true,
+  },
+  {
+    id: "src-beers-atlas-1873-west-union",
+    title:
+      "1873 Beers atlas of Steuben County, p. 123: West Union (David Rumsey Map Collection)",
+    domain: "davidrumsey.com",
+    url: "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~219748~5504753",
+    branch: "green-kieff",
+    recordType: "reference",
+    usedFor:
+      'Map, School District No. 4 west of Rexville: "D. Kieff", with "J. D. Hamilton", "T. Birmingham" and a "D. Hamilton" nearby. Business notices: "Kieff D., Farmer, Dist. No. 4, P. O. Rexville" and "Hamilton J. D., Farmer, Dist. No. 4, P. O. Rexville".',
+    detail:
+      'D. G. Beers & Co., Atlas of Steuben Co., New York (1873); Rumsey list no. 1568.054, CC BY-NC-SA 3.0. "D. Kieff" is Likely Dennis O\'Keeffe, but the same district also has a "D. O. Keefe" (lot 26). Clayton\'s 1879 history makes J. D. Hamilton the son of a Daniel Hamilton, so the D. Hamiltons need care.',
+    personIds: ["dennis-okeeffe", "dennis-hamilton", "michael-okieff"],
+    isNew: true,
+  },
+  {
+    id: "src-clayton-1879-west-union",
+    title:
+      "W. W. Clayton, History of Steuben County, New York (1879), p. 435: Town of West Union",
+    domain: "archive.org",
+    url: "https://archive.org/details/CUbiodiversity1484882/page/n616/mode/1up",
+    branch: "green-kieff",
+    recordType: "reference",
+    usedFor:
+      '"The first settlement was made after the completion of the old Blossburg Railroad, in 1840, by John Shehan, who settled on its highest point, and was joined the year after by Dennis Malone, who made his first clearing on the Mike Kieffe place, on the Whitesville road. These men were both natives of Ireland."',
+    detail:
+      'The high central ridge of West Union, "the Big Woods", where the Irish Hill settlers farmed. Public domain (Cornell copy).',
+    personIds: ["michael-okieff", "dennis-okeeffe"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1908-william-e-kieff",
+    title: 'Canisteo Times, November 1908, p. 1: "William E. Kieff Dead"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201908-1909/Canisteo%20NY%20Times%201908-1909%20-%200372.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"William Emmett Kieff, son of Mr. and [Mrs.] Michael Kieff, died at the home of his parents in Rexville Friday morning, November 6, aged 32 years. He leaves a father and mother and four brothers and four sisters."',
+    detail:
+      "Legouri's brother. The Greenwood Times ran the same news (\"Died in Rexville\"), with the funeral at St. Mary's on Monday, 9 Nov.",
+    personIds: ["michael-okieff", "mary-c-mcauliffe", "legouri-michael-kieff"],
+    isNew: true,
+  },
+  {
+    id: "src-canisteo-times-1955-harry-kieff",
+    title: 'Canisteo Times, 7 Apr 1955: "Harry Kieff"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201955/Cohocton%20NY%20Times%20Index%201920-1922%20-%200830%20-%200563.pdf",
+    branch: "green-kieff",
+    recordType: "obituary",
+    usedFor:
+      '"Harry Kieff of Rexville died Mar. 30 at the Yanni Nursing Home in Canisteo … He was 70 years old. He was a farmer in Rexville for many years. Survivors include a sister, Mrs. Margaret Skaehill of Delray Beach, Fla.; two brothers, Edmund Kieff of Hornell and Legouri Kieff of Canisteo".',
+    detail:
+      "Legouri's brother, the one child who kept the \"O'\" in family memory. Fultonhistory misfiles the page under the Cohocton Times Index; the issue is dated from its front page.",
+    personIds: ["legouri-michael-kieff", "michael-okieff"],
+    isNew: true,
+  },
+  {
+    id: "src-andover-news-1893-ta-mccormick",
+    title: 'Andover News, 6 Sep 1893, p. 1: "Killed by the Cars"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Andover%20NY%20News/Andover%20NY%20News%201893/Andover%20NY%20News%201893%202278.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      "\"Supervisor T. A. McCormick of West Union, was struck by Erie train 18, at 8:30 o'clock Wednesday morning, near Hodgman's Mill, and instantly killed. … He was postmaster at Rexville, and was well known and highly respected throughout this section. Mr. McCormick was a brother of Mrs. Michael Dean, and a brother-in-law of Mrs. C. McCormick, both of Andover.\"",
+    detail:
+      'Supervisor Theodore A. McCormick of West Union, postmaster at Rexville. "Mrs. Michael Dean" of Andover in 1893 is Teresa (McCormick) Dean, Michael\'s only wife: a second, independent proof of her maiden name, and her brother.',
+    personIds: ["teresa-m-mccormick", "patrick-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-1850-census-greenwood-mccormick",
+    title:
+      "1850 census, Greenwood, Steuben Co., p. 312: Patrick McCormick's household",
+    domain: "archive.org",
+    url: "https://archive.org/details/populationschedu0599unix/page/n154/mode/1up",
+    branch: "dean",
+    recordType: "census",
+    usedFor:
+      'Dwelling 1741, family 1772 (17 Oct 1850): "Patrick McComick", farmer, real estate $1,500, born Ireland; Harriet, 34, Ireland; John, 17, Ireland; Mary, 15, Ireland; Ann, 14, N. York; Margaret, 12; James, 11; Monina, 9; "Tereza", 8; Harriet, 6; Theodore, 3.',
+    detail:
+      'NARA M432 reel 599. The census states no relationships. Tereza is 8 here (born about 1842), three years older than her 1845 obituary birth date, but she sits beside Theodore, whom the 1893 report calls her brother, and her siblings Ann, James and Monina are named as a family in 1904 and 1919. Patrick\'s age is written over the surname and reads "34", which cannot be right for the father of a 17-year-old.',
+    personIds: ["teresa-m-mccormick", "patrick-mccormick", "harriet-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1919-james-mccormick",
+    title:
+      'Evening Tribune-Times, Hornell, 26 Nov 1919, p. 6: "James McCormick"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201919/Hornell%20NY%20Evening%20Tribune%20Times%201919%2001298_1.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Solemn requiem high mass was celebrated at Saint Marys church in Rexville on Saturday in honor of James McCormick … who died at his home in Greenwood on November 20th. Mr. McCormick was 78 years old. He was born in the town of Greenwood and had always lived there. … Among those from out of town who attended the funeral were: … Max, James and Frank Dean of Andover … and Mrs. Hattie Broderick … of Hornell."',
+    detail:
+      "Teresa's brother James, of Greenwood (about 1841–1919). Four of Teresa's children, Mack, James and Frank Dean and Hattie (Mrs. George T.) Broderick, came as mourners beside his nephews the Rev. F. Higginbotham and the Maxwells.",
+    personIds: ["teresa-m-mccormick", "frank-b-dean", "patrick-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-greenwood-times-1904-ann-maxwell",
+    title: 'Greenwood Times, April 1904: "Death of Mrs. Ann Maxwell"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Greenwood%20NY%20Times/Greenwood%20NY%20Times%201903-1904/Greenwood%20NY%20Times%201903-1904%20-%200519.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Deceased was a sister of James McCormick of Greenwood, Mrs. Patrick McCormick of Rexville, Mrs. Monina Higginbotham of Lima, Ohio, Eliza McCormick (now Sister Angelica) and Mrs. Ellen Maxwell of Buffalo."',
+    detail:
+      'Ann (McCormick) Maxwell of West Union died on Easter morning (3 Apr 1904). Her sisters\' names match the 1850 Greenwood household. The Maxwells are the probable family of Rev. Charles Maxwell, "a nephew of Mrs. Dean" at Michael Dean\'s 1913 funeral. An estate notice of 1893–96 names Ann and Edward Maxwell administrators of "the $800 estate of Patrick McCormick of West Union".',
+    personIds: ["teresa-m-mccormick", "patrick-mccormick"],
+    isNew: true,
+  },
+  {
+    id: "src-griffiths-kilcommon-1855",
+    title:
+      "Griffith's Valuation, Co. Mayo, parish of Kilcommon (Erris), printed 1855, p. 24: Tristia and Ballina",
+    domain: "griffiths.librariesireland.ie",
+    url: "https://griffiths.librariesireland.ie/page/209032",
+    branch: "dean",
+    recordType: "reference",
+    usedFor:
+      'In Tristia: "Patrick Deane", "Michael Deane", "Michael O\'Mealy", "Anthony O\'Mealy", "James Deane", "Edmond O\'Mealy", "Patrick Deane" and "John Deane"; then "BALLINA. (Ord. S. 26.)", where Mary O\'Mealy holds land.',
+    detail:
+      "A lead for Anthony's \"Ballana\": Mayo has no townland spelled Ballana, and of 176 Mayo Dean or Deane occupiers in Griffith's index, 96 are in Kilcommon (Erris) and none in Kilmoremoy, the parish of Ballina town. Deanes and O'Mealys (the Erris spelling of O'Malley) farmed side by side 2.6 km from Ballina townland. Griffith's lists occupiers about 1855, a decade after the family left, so this narrows the search but proves nothing.",
+    personIds: ["patrick-dean", "bridget-omalley"],
+    isNew: true,
+  },
+  {
+    id: "src-findagrave-michael-dean-loreta",
+    title:
+      "Find a Grave: Michael Dean (1827–1905), St. Patrick's Cemetery, Loreta, Sauk Co., Wisconsin",
+    domain: "findagrave.com",
+    url: "https://www.findagrave.com/memorial/57917898/michael-m-dean",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      'Headstone: "MICHAEL DEAN. / BORN IN CO. MAYO, IRE. / DIED JULY 23, 1905. Æ 78 YRS. / BRIDGET HIS WIFE / 1833 — 1914".',
+    detail:
+      'A lead for the third brother, "residing in Wisconsin" in 1901: Mayo-born, alive in 1901, and the father of a Bartholomew Edward, the two rarer names among Patrick\'s sons. Nothing yet ties him to Andover. The photograph belongs to its Find a Grave contributor and is not reproduced.',
+    personIds: ["patrick-dean"],
+    isNew: true,
+  },
+  {
+    id: "src-pember-hambleton-1935",
+    title: "Buffalo Courier-Express, 25 Apr 1935, p. 22: Pember E. Hambleton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201935/Buffalo%20NY%20Courier%20Express%201935%20-%203813.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"HAMBLETON—At Orchard Park, N. Y., April 23, 1935, Pember E., husband of the late Minerva Atterbury Hambleton; father of Carlton E., Mrs. Alice Kemp, Mrs. Mildred C. Sweet and the late Raymond G. Hambleton; brother of Mrs. Nettie Belknap and Mrs. Olive Pinkel of Buffalo, N. Y. Funeral from the residence of his daughter, Mrs. Charles A. Kemp, 76 North Buffalo Street, Orchard Park, N. Y. … Deceased was a member of Zion Lodge No. 514, F. & A. M."',
+    detail:
+      'Also in the Buffalo Evening News of 23 Apr 1935, p. 28, with the same wording (including the misprint "Charles A." for Charles W. Kemp). NY death index cert. 24935.',
+    personIds: [
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+      "mother-of-lois-kemp",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-minerva-hambleton-1928",
+    title: "Buffalo Evening News, 24 Jan 1928: Minerva Atterbury Hambleton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Evening%20News/Buffalo%20NY%20Evening%20News%201928/Buffalo%20NY%20Evening%20News%201928%20-%203324.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"HAMBLETON—In Orchard Park, N. Y., Jan. 24, 1928, Minerva Atterbury, wife of Pember E. Hambleton, mother of Carlton E. Hambleton, Mrs. Charles W. Kemp and Mrs. Clarence W. Sweet. Funeral from the family residence Thursday afternoon at 2:30 o\'clock."',
+    detail: "Mrs. Charles W. Kemp is Alice M. (Hambleton) Kemp, Lois's mother.",
+    personIds: [
+      "mrs-pember-hambleton",
+      "pember-hambleton",
+      "mother-of-lois-kemp",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-erie-county-independent-1925-kemp",
+    title:
+      "Erie County Independent, Hamburg, 18 Jun 1925: Mrs. Charles Kemp and daughter Lois",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Hamburg%20NY%20Erie%20County%20Independent/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale/Hamburg%20NY%20Erie%20County%20Independent%201923-1925%20Grayscale%20-%200954.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '"Mr. and Mrs. Carleton Hambleton, Mr. and Mrs. Pember Hambleton, Mr. and Mrs. George Wasson and Mrs. Charles Kemp and daughter Lois and Olive were dinner guests Sunday of Mr. and Mrs. Clarence Sweet of Buffalo. Mr. Charles Kemp is spending a month in Cleveland on business."',
+    detail:
+      "Orchard Park news column. It names Lois as Mrs. Charles Kemp's daughter, at a family dinner with Alice's parents and her brother Carlton, and so proves Alice M. (Hambleton) Kemp as Lois's mother.",
+    personIds: [
+      "mother-of-lois-kemp",
+      "lois-m-kemp",
+      "father-of-lois-kemp",
+      "pember-hambleton",
+      "mrs-pember-hambleton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-alice-kemp-deaths-list-1940",
+    title:
+      'Buffalo Courier-Express, 8 Aug 1940: deaths list, "Alice M. Kemp, 59, 317 Abbott"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201940/Buffalo%20NY%20Courier%20Express%201940%20-%205724.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '"Deaths (Filed up to closing time, August 7th; figure indicates date of death). … 5—Alice M. Kemp, 59, 317 Abbott."',
+    detail:
+      "317 Abbott Rd., Buffalo, was Robert and Lois Murdough's home in 1950: Alice died living with her daughter. No paid death notice was found in the Courier-Express of 6–8 Aug 1940, and the Evening News for that month is not on fultonhistory.",
+    personIds: ["mother-of-lois-kemp", "lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-charles-w-kemp-obituary-1937",
+    title:
+      'Buffalo Courier-Express, 30 May 1937: "Will Hold Kemp Rites Tuesday"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%204432.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      '"Funeral services for Charles W. Kemp, 64 years old, wallpaper dealer and salesman, will be held at 2 p. m. Tuesday in the family residence, 12 Harvard Place, Orchard Park. … Born in Buffalo, Mr. Kemp attended public schools here. His first job was with the Adam, Meldrum & Anderson Company. For the last 30 years, he has been connected with the Bailey Wallpaper Company, which has main offices in Cleveland, O. … Burial will be in Woodlawn Cemetery, Orchard Park."',
+    detail:
+      "The news obituary, beside the paid notice already in the tree. He died at Buffalo General Hospital after an operation. Survivors: his wife Alice M. Hambleton, sons Robert H. and Harry U., daughters Lois M., Olive M. and Hazel M. The Rev. Norman J. Irving of Orchard Park Presbyterian Church officiated.",
+    personIds: ["father-of-lois-kemp", "mother-of-lois-kemp", "lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-hambleton-atterbury-notices",
+    title:
+      "Buffalo Courier-Express, 1934 and 1937: Mary E. Atterbury and Carlton E. Hambleton",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201937/Buffalo%20NY%20Courier%20Express%201937%20-%207320.pdf",
+    branch: "murdough-kemp",
+    recordType: "obituary",
+    usedFor:
+      'Carlton E. Hambleton, 10 Sep 1937: "Born in Websters Corners … survived by his wife, Mrs. Mattie Hoag Hambleton, and two sisters, Mrs. Alice Kemp and Mrs. Clarence Sweet, both of Orchard Park." Mary E. Atterbury, 25 Jul 1934: "sister of Mrs. Jennie Boy and the late Matilda Atterbury, Mrs. Minerva Hambleton, Mrs. Harriet Smith and William Atterbury. Funeral services at the home of her niece, Mrs. Charles Kemp".',
+    detail:
+      "Alice's brother (a former mayor of Orchard Park) and her mother's sister. Mary Atterbury's notice: https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201934/Buffalo%20NY%20Courier%20Express%201934%20a%20-%201390.pdf",
+    personIds: [
+      "mother-of-lois-kemp",
+      "mrs-pember-hambleton",
+      "pember-hambleton",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-ophs-class-1926-reunion",
+    title:
+      "Buffalo Courier-Express, 12 Jul 1946: Orchard Park High School Class of '26 reunion",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier%20Express/Buffalo%20NY%20Courier%20Express%201946/Buffalo%20NY%20Courier%20Express%201946%20-%203458.pdf",
+    branch: "murdough-kemp",
+    recordType: "newspaper",
+    usedFor:
+      '"The 20th annual class reunion of the Class of \'26 of Orchard Park High School will be held tomorrow evening … Mrs. Robert Loveland, chairman of activities, will be assisted by Mrs. Robert Murdough and Mrs. Raymond Dunbar."',
+    detail:
+      "Likely Lois's own class: she passed Regents at Orchard Park High School in 1922 and entered the Rochester Dental Dispensary in 1928.",
+    personIds: ["lois-m-kemp"],
+    isNew: true,
+  },
+  {
+    id: "src-murdough-wesley-marriage-1909",
+    title:
+      "Niagara Falls Gazette, 7 Dec 1909, and NY State Marriage Index 1909: Roy Murdough and Ruth Wesley",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%208/Niagara%20Falls%20NY%20Gazette/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale/Niagara%20Falls%20NY%20Gazette%201909%20Aug-1910%20Jan%20Grayscale%20-%200979.pdf",
+    branch: "murdough-kemp",
+    recordType: "marriage-index",
+    usedFor:
+      'Gazette: "Marriage licenses were issued yesterday to … Mr. Roy Murdough of Galeton, Pa., and Miss Ruth Wesley of No. 101 Ferry avenue." Grooms index, p. 6267: "MURDOUCH ROY | NIAGRA F | WESL | 12 6 | 19222".',
+    detail:
+      "Licence and marriage on Monday 6 Dec 1909 at Niagara Falls, NY State certificate no. 19222. Roy then lived at Galeton, Potter Co., Pa.; Ruth's family lived at 101 Ferry Ave., Niagara Falls. Index page: https://archive.org/details/New_York_State_Marriage_Index_1909_Grooms/page/n432/mode/1up",
+    personIds: [
+      "roy-b-murdough-sr",
+      "ruth-murdough",
+      "libern-wesley",
+      "belle-wesley-peffer",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1865-ny-census-willing",
+    title: "1865 New York State census, Town of Willing, Allegany Co., page 13",
+    domain: "gallery2.alleganyhistory.org",
+    url: "http://gallery2.alleganyhistory.org/gallery/Census%20Pages/1865%20Census/1865%20Census-Towns%20P-Z/Willing/Willing_389.jpg",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '"Samuel Green, 40 … Farmer"; "Ruth green, 41, wife"; "William R Green, 18, Son … In the Army"; "Sarah S Green, 16, Daught"; "Oliver M Green, 13, Son"; "Abigal G Green, 12, Daugh, Wis". Next house: "Isaac Dickenson, 28, Steuben, Farmer"; "Harriet M Dickenson, 23, wife"; "Eunice F Dickenson, 11/12, Daugh".',
+    detail:
+      "Enumerated 14 Jun 1865 by Ephraim Rolf (page image in the Allegany County Historical Society's census gallery). The state census has a relationship column: Oliver M. is Samuel and Ruth's son, which proves the link that rested on his sister's obituary. Eunice F. Dickenson, 11 months old, in the next house, is the Eunice F. Dickinson who married Oliver.",
+    personIds: [
+      "oliver-montrose-green",
+      "samuel-green",
+      "ruth-eudy",
+      "eunice-f-dickinson",
+      "isaac-dickinson",
+      "harriet-m-dickinson",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-census-willing-1870-1880",
+    title:
+      "1870 and 1880 censuses, Town of Willing: the Greens and Eunice's mother",
+    domain: "archive.org",
+    url: "https://archive.org/details/10thcensus0810unit/page/n84",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '1880 (ED 29, pp. 8–9, 4 Jun 1880): "Green, Samuel, 55"; "Ruth, 56, Wife"; "Oliver M., [2]9, Son, married" (ticked married within the census year); "Green – Eunice, 16, Daughter in law". Next door: "Rogers, John, 45"; "Harriett, 38, Wife" … "Dickinson, George, 13, Step Son". 1870 (pp. 2 and 12): Samuel, Ruth, Oliver M., 19, and Abigal, 17; and "Dickerson, Harriet, 28, Domestic Servt", with Eunice, 5, and George, 2, at Asa Parkes\'s.',
+    detail:
+      "Oliver and Eunice married between June 1879 and June 1880, when she was about 15. By 1880 Eunice's mother Harriet had remarried John Rogers. Ruth's own line gives her father's birthplace as Vermont and her mother's as Massachusetts. 1870 pages: https://archive.org/details/populationschedu0905unit/page/n464",
+    personIds: [
+      "samuel-green",
+      "ruth-eudy",
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+      "harriet-m-dickinson",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-belmont-dispatch-1890-samuel-green",
+    title: 'Belmont Dispatch, 19 Aug 1890: "A Fiendish Attempt"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Belmont%20NY%20Dispatch/Belmont%20NY%20Weekly%20Dispatch%201889-1913/Belmont%20NY%20Weekly%20Dispatch%201889-1913%20-%200216.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"On Monday morning the attention of Samuel Green who lives on Beach Hill, town of Willing, was called by his wife to a peculiar looking article … a dynamite cartridge filled with three pounds of the fearful explosive."',
+    detail:
+      "Copied from the Wellsville Democrat. The cartridge's cap went off but the charge did not. It shows Samuel with a wife in August 1890, after the 1888 death date the Yorks Corners listing gives Ruth: either he had remarried or the listing's year is wrong.",
+    personIds: ["samuel-green", "ruth-eudy"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1927-windsor",
+    title:
+      "New York State Marriage Index 1927: Eunice Dickinson and William E. Windsor",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1927/page/n396",
+    branch: "green-kieff",
+    recordType: "marriage-index",
+    usedFor:
+      '"Dickinson, Eunice, 15 Jun, W. Union, 13310" and "Windsor, William E., 15 Jun, W. Union, 13310".',
+    detail:
+      "Indexed under her maiden name. The certificate (no. 13310 of 1927) should name her parents.",
+    personIds: ["eunice-f-dickinson"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-death-index-1955-windsor",
+    title: "New York State Death Index 1955: Eunice Windsor, Wellsville",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Death_Index_1955/page/n1762",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      '"WINDSOR | EUNICE | WELLSVILL | 90 | … | 1 11 | 298": died 11 Jan 1955 at Wellsville, aged 90, certificate 298.',
+    detail:
+      "Earlier searches looked under Soundex W536; Windsor is W532. Likely her: the name, the town and an age within a year of her birth in mid-1864.",
+    personIds: ["eunice-f-dickinson"],
+    isNew: true,
+  },
+  {
+    id: "src-1850-census-scio-greens",
+    title:
+      "1850 census, Town of Scio, Allegany Co. (ACHS transcription): Samuel and Ruth Green; Sabine Dickinson",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/images/stories/Research/Research_Pdf/Census_Pdf/1850_Scio/1850_scio02.pdf",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'Page 16, dwelling 113: "Green, Samuel, 25, Farmer, 300, NY; Green, Ruth, 26; Green, Emma, 5; Green, William R, 3; Green, Sarah S, 1". Page 7, dwelling 55: "Dickinson, Sabine, 37, Farmer", with Adelia, 35, and Isaac, 13.',
+    detail:
+      "A transcription; the image was not read. Willing was set off from Scio in 1851. Sabine and Adelia Dickinson are probably Isaac's parents: in 1865 Adelia, a widow of 49, lived in Willing with his younger brothers.",
+    personIds: ["samuel-green", "ruth-eudy", "isaac-dickinson"],
+    isNew: true,
+  },
+  {
+    id: "src-canaseraga-times-1903-clarke-davis-wedding",
+    title: "Canaseraga Times, 24 Apr 1903: the Clarke–Davis wedding",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200417.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      "\"—Married, at St. Mary's church, Wednesday morning, by Rev. Frank Meyer, Miss Kathryn H. Clarke and Mr. Harry Davis, both of Burns. The best man was M. H. Fitzgerald of Hornellsville and Mae Irene Clarke acted as bride's maid.\"",
+    detail:
+      "Wednesday 22 Apr 1903, St. Mary's Catholic church, Canaseraga. Mae Irene Clarke, the bridesmaid, was Kathryn's sister (Mrs. Dorr Swick); Kathryn's daughter Irene was evidently named for her.",
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1903-davis-clarke",
+    title:
+      "New York State Marriage Index 1903, pp. 169 and 227: Kathryn H. Clarke and Harry Davis",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1903/page/n171/mode/1up",
+    branch: "dean",
+    recordType: "marriage-index",
+    usedFor:
+      '"Clarke | Kathryn H. | 22 Apr | Canaseraga | 7091" and "Davis | Harry | 22 Apr | Canaseraga | 7091".',
+    detail:
+      "The same date, place and certificate number. Certificate 7091 of 1903 would name both sets of parents. Davis page: https://archive.org/details/New_York_State_Marriage_Index_1903/page/n230/mode/1up",
+    personIds: ["kathryn-davis", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-corning-leader-1923-davis-separation",
+    title:
+      "Corning Evening Leader, 23 May 1923, p. 10: Kathryn Davis granted a separation",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%2011/Corning%20NY%20Evening%20%20Leader/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale/Corning%20NY%20Evening%20%20Leader%201923%20%20Grayscale%20-%201017.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"In supreme court in Hornell this morning, Kathryn Davis, of Hornell was granted a separation from her husband Harry Davis. They were married at Canaseraga in 1903 and have three children. Davis and his wife have not been living together since 1919 when Mrs. Davis alleged, he had left her. She was awarded $12.50 a week alimony and the custody of her three children."',
+    detail:
+      'The judgment in the suit begun in October 1922. It ties Kathryn Davis of Hornell, her husband Harry Davis and the 1903 Canaseraga marriage together, and explains why Kathryn was "married" with no husband at home in 1930.',
+    personIds: [
+      "kathryn-davis",
+      "father-of-irene-davis",
+      "kathryn-irene-davis",
+      "leo-a-davis",
+      "merlin-j-davis",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-wayland-register-1930-elizabeth-clark",
+    title: 'Wayland Register, 22 May 1930, p. 1: "Mrs. Elizabeth Clark"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Wayland%20NY%20Register/Wayland%20NY%20Register%201928-1931/Wayland%20NY%20Register%201928-1931%20-%200634.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Elizabeth Clark died at her home, 203 East Naples street, Tuesday evening, May 20th, after several months\' illness. She was born in Queens county, Ireland, January 1, 1848. Immigrating to this country at the age of fourteen, she has always lived in New York state. … Mrs. Clark was the mother of twelve children, nine of whom are living. They are James Clark and Mrs. Kathryn Davis of Hornell, Elizabeth Clark and Mrs. Mary Hargrove of Rochester, Mrs. Anna Welch of Buffalo, Michael Clark of Canaseraga, Mrs. Burt Wallace and Mrs. Dorr Swick of Wayland and Francis Clark at home."',
+    detail:
+      "She died on 20 May 1930 at 203 East Naples St., Wayland, and was buried at St. Ann's Cemetery, Hornell. Queens County is today's County Laois.",
+    personIds: ["kathryn-davis", "elizabeth-cleary"],
+    isNew: true,
+  },
+  {
+    id: "src-hornell-tribune-1931-viola-davis",
+    title:
+      'Evening Tribune-Times, Hornell, 28 Sep 1931, p. 5: "Mrs. Viola Davis, 76, Is Claimed by Death"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspaper%205/Hornell%20NY%20Evening%20Tribune%20Times/Hornell%20NY%20Evening%20Tribune%20Times%201931/Hornell%20NY%20Evening%20Tribune%20Times%201931%2001343_2.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Viola Peterson Davis, 76 years old, mother of Ira Davis of Fremont, died there Sunday after a long period of ill health. … Her sons, Ira of Fremont and Harry of Lansing, Mich., six grandchildren; two great grandchildren and a sister, Mrs. Del F[a]ssett of Canaseraga, survive."',
+    detail:
+      "She died on Sunday 27 Sep 1931 at her son Ira's home at Fremont and was buried at Stephens Mills. Harry was living at Lansing, Michigan.",
+    personIds: ["viola-peterson", "father-of-irene-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-canaseraga-times-davis-clark-burns",
+    title: "Canaseraga Times, 1899–1909: the Clarks and Davises of Burns",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201901-1903/Canaseraga%20NY%20Times%201901-1903%20-%200073.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '30 Aug 1901: "Mr. and Mrs. Moses Davis and Harry Davis attended the Davis re-union last week at Glenwood." 27 May 1904: "Mr. and Mrs. Harry Davis have moved to Hornellsville." About 1907–09: "Mr. and Mrs. Harry Davis of Hornell are visiting her sister, Mrs. B. E. Wallace." 17 Nov 1899: "the residence of Mrs. Michael Clark, of Burns, was entirely destroyed by fire".',
+    detail:
+      "Moses Davis and his son Harry lived in the town of Burns (Allegany Co.) in 1901, as did the widowed Mrs. Michael Clark. Files: 1904 https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201903-1905/Canaseraga%20NY%20Times%201903-1905%20-%200234.pdf; 1907–09 https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201907-1909/Canaseraga%20NY%20Times%201907-1909%20sp%20-%200803.pdf; 1899 https://fultonhistory.com/Newspapers%2021/Canaseraga%20NY%20Times/Canaseraga%20NY%20Times%201899-1901/Canaseraga%20NY%20Times%201899-1901%20-%200117.pdf",
+    personIds: [
+      "moses-a-davis",
+      "father-of-irene-davis",
+      "kathryn-davis",
+      "elizabeth-cleary",
+      "michael-clarke",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-steuben-advocate-1907-viola-peterson",
+    title:
+      'Steuben Farmers\' Advocate, 25 Sep 1907, Howard column: "formerly Miss Viola Peterson, of this place"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Farmers%20Advocate%201907-1909/Bath%20NY%20Farmers%20Advocate%201907-1909%20-%200171.pdf",
+    branch: "dean",
+    recordType: "newspaper",
+    usedFor:
+      '"Mr. and Mrs. Moses Davis, of Hornell, was shaking hands with quite a few of his old friends here Saturday. Mrs. Davis was formerly Miss Viola Peterson, of this place but she has not been here for a number of years."',
+    detail:
+      "Viola grew up in the town of Howard, Steuben Co., where her parents should be found in the 1855–75 censuses.",
+    personIds: ["viola-peterson", "moses-a-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-swick-obituary-1975",
+    title:
+      'Genesee Country Express, Dansville, 31 Jul 1975, p. 4: "Mrs. Dorr W. Swick"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Dansville%20NY%20Genesee%20County%20Express/Dansville%20NY%20Genesee%20County%20Express%201975/Dansville%20NY%20Genesee%20County%20Express%201975%20-%200509.pdf",
+    branch: "dean",
+    recordType: "obituary",
+    usedFor:
+      '"Mrs. Dorr (May) Swick, formerly of 7 Water St., in Wayland, died Friday (July 25, 1975) … She was 89. … a sister, Mrs. Kathryn Davis of Hornell".',
+    detail:
+      "Kathryn's sister Mae Irene, her 1903 bridesmaid. Kathryn was alive in July 1975.",
+    personIds: ["kathryn-davis"],
+    isNew: true,
+  },
+  {
+    id: "src-findagrave-clarke-st-anns",
+    title:
+      "Find a Grave: Michael and Elizabeth (Cleary) Clarke, St. Ann's Cemetery, Hornell",
+    domain: "findagrave.com",
+    url: "https://www.findagrave.com/memorial/218609171/elizabeth-clarke",
+    branch: "dean",
+    recordType: "cemetery",
+    usedFor:
+      'Headstone: "CLARKE / MICHAEL / 1840 – 1894 / ELIZABETH / CLEARY / 1848 – 1930".',
+    detail:
+      "A modern marker; it does not say husband or wife. The State death index has a Michael Clark who died at Burns on 6 Nov 1894 (cert. 44604). The contributor's photograph is not reproduced.",
+    personIds: ["michael-clarke", "elizabeth-cleary"],
+    isNew: true,
+  },
+  {
+    id: "src-census-west-union-mcgill",
+    title:
+      "1870, 1880 and 1900 censuses, West Union, Steuben Co.: William and Mary A. McGill",
+    domain: "archive.org",
+    url: "https://archive.org/details/12thcensusofpopu1164unit/page/n630/mode/1up",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '1900 (ED 114, sheet 6A, 13 Jun 1900): "McGill William | Head | … | Nov | 1831 | 68 | Wd | Ireland … 1855 | 45 | Na | Farmer", with William Jr. (Oct 1866) and Rose (Apr 1869). 1880 (ED 199, p. 15): "McGill Wm, 47 … Farmer, Ireland"; Mary, 47, wife, born Ireland, cannot write; John, 20; James, 18; William, 16; Rosetta, 12. 1870 (pp. 20–21): William, 35, farmer, real estate $800; "Mary A.", 34; John, James, William, Rosetta and a girl born in April.',
+    detail:
+      "The 1900 census shows James J. McGill's father alive and widowed six years after the 1894 Hornellsville death once suggested for him, so that death was someone else's. 1880: https://archive.org/details/10thcensus0934unit/page/n469/mode/1up; 1870: https://archive.org/details/populationschedu1096unit/page/n516/mode/1up",
+    personIds: ["william-mcgill", "mary-a-mcgill", "james-j-mcgill"],
+    isNew: true,
+  },
+  {
+    id: "src-1880-census-west-union-hamilton-kieff",
+    title:
+      "1880 census, West Union, ED 199: the Hamiltons and the widowed Mary Kieff",
+    domain: "archive.org",
+    url: "https://archive.org/details/10thcensus0934unit/page/n475/mode/1up",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'p. 21: "Hamilton Denis, 55, Head … Farmer, Ireland"; Margaret, 55, wife, Ireland; Catherine, 19; Rosanna, 16; Francis, 14 (all born New York). p. 5: "Kieff Mary, 70, Head … [widowed] … Ireland", with "John D, 46, Son", farmer, born New York; next door "Kieffe Michael, 37", with Mary, 32, and their children.',
+    detail:
+      "Rose Anne Hamilton, 16, with her parents and her sister and brother. Mary (Dunne) O'Keeffe was a widow by 8 Jun 1880, a month after Dennis's death, and had an elder son John D. at home, so Michael was not the only son. Mary Kieff's page: https://archive.org/details/10thcensus0934unit/page/n459/mode/1up",
+    personIds: [
+      "dennis-hamilton",
+      "margaret-mckendry",
+      "rose-anne-hamilton",
+      "mary-dunne",
+      "dennis-okeeffe",
+      "michael-okieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1860-census-eldred-mcauliffe",
+    title:
+      "1860 census, Eldred Township, McKean Co., Pa., p. 87: Michael and Bridget McAuliff",
+    domain: "archive.org",
+    url: "https://archive.org/details/populationschedu1138unix/page/n99/mode/1up",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'Dwelling 672: "Michael McAuliff, 40, Farmer, 1,000, 500, Ireland"; Bridget, 35, Ireland; Thos. 16, Michael 14, Mary 11, Catherine 9, Jane 7, Rosanna 4, John 3, Eliza 1 and Ellen 17, all born Pa. Two doors away: Michael Doyle, 25, and "Helen", 21, born N.Y.',
+    detail:
+      "Mary, 11, is Mary C. McAuliffe, later Michael O'Kieff's wife. Helen (Ellen) Doyle, two doors away, was Dennis O'Keeffe's daughter: probably how the two families met. Post office Port Allegany.",
+    personIds: ["michael-mcauliffe", "bridget-regan", "mary-c-mcauliffe"],
+    isNew: true,
+  },
+  {
+    id: "src-mcgill-mcauliffe-newspapers-1887-1900",
+    title:
+      "Canisteo Times, Steuben Advocate and Allegany County News, 1887–1900: the McGills and Mrs. McAuliff",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201886-1888/Canisteo%20NY%20Times%201886-1888%20-%200414.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      'Canisteo Times, 29 Dec 1887: "West Union.—Mr. Harden to Mary A. McGill, 10 acres, $344.13." Steuben Advocate, 18 Jul 1892: "J. J. McGill of Rexville, has opened a restaurant in Hornellsville." Allegany County News, about Mar 1900: "J. J. McGill from Rexville has rented the farm of Clark White on West Main street". Allegany County News, about late Aug 1900: "Mrs. Michael McAuliff who resides with her daughter, Mrs. John Ryan of Coudersport, fell down stairs at their residence early last Tuesday morning, and suffered a bad fracture of both arms and her right leg. Dr. O. T. Ellison relieved her sufferings as much as possible but it is doubtful if she recovers as she is 78 years of age."',
+    detail:
+      "Mrs. Michael McAuliff is Bridget (Regan) McAuliffe, who died on 7 Sep 1900 at Coudersport; her daughter Mrs. John Ryan was Mary C. (McAuliffe) O'Kieff's sister. Files: 1892 https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Stuben%20Advocate%201892-1894/Bath%20NY%20Stuben%20Advocate%201892-1894%20-%200105.pdf; Mar 1900 https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201897-1900/Whitesville%20NY%20News%201897-1900%20-%200498.pdf; Aug 1900 https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201900-1902/Whitesville%20NY%20News%201900-1902%20-%200078.pdf",
+    personIds: [
+      "mary-a-mcgill",
+      "james-j-mcgill",
+      "bridget-regan",
+      "michael-mcauliffe",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1851-donato-birth",
+    title: "Accadia births 1851, act no. 37: Donato Maulucci",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua347539/LmqovWa",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '3 Mar 1851: "è comparso Michele Maulucci di anni trentaquattro, di professione pastore … ed ha dichiarato che lo stesso è nato da lui, e da Maria Danza sua moglie legittima, d\'anni trentotto", and named the boy Donato. Margin, in a later hand: "Addì 6 gennaio 96 il controscritto si coniugò con Zannella Rosa".',
+    detail:
+      'Archivio di Stato di Avellino, Stato civile della restaurazione, Accadia, 1851, image 39. Baptised the same day. The margin note ties this birth to Donato\'s 1896 marriage to Rosa Zannella, so he was born on 3 Mar 1851, son of Michele Maulucci, a shepherd, and Maria Danza. Earlier readings of the 1896 act gave "Lanza"; this clerk writes Lanza with a different L.',
+    personIds: [
+      "donato-tony-maulucci",
+      "michele-maulucci",
+      "maria-danza",
+      "rose-maulucci",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1875-donato-maria-teresa-marriage",
+    title:
+      "Accadia marriages 1875, act no. 41: Donato Maulucci and Maria Teresa Marinaccio",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36024979/wXOdOm1",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '6 Nov 1875: "Donato Maulucci, di anni ventiquattro, pastore, nato in Accadia … figlio di Michele … e di Maria Danza" and "Maria Teresa Marinaccio, di anni venti, giornaliera, nata in Accadia … figlia di Giuseppe … e di Concetta Paoletta".',
+    detail:
+      "Archivio di Stato di Foggia, Registro 42, image 24. Banns on 22 and 29 Aug 1875; all four parents were living and consented. The same parents as Donato's 1851 birth act and Maria Teresa's 1893 death act.",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "michele-maulucci",
+      "maria-danza",
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1877-1878-maulucci-births",
+    title:
+      "Accadia births 1877 (act 38) and 1878 (act 178): Maria and Michele Maulucci",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36024949/LN4qyMJ",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '1878, act 178: "è comparso Donato Maulucci, di anni ventisette, vaccaro … nella casa posta in via Palazzo al numero ventisette, da Maria Teresa Marinaccio sua moglie, di anni ventitre … è nato" a boy, Michele, on 16 Oct 1878. 1877, act 38: a girl, Maria, born 16 Feb 1877 to Donato, pastore, and Maria Teresa Marinaccio, 22.',
+    detail:
+      "Paul's full brother Michael (the \"Michael\" of the Buffalo notices, Likely) and an elder sister Maria, who is never named in Buffalo and probably died young. A witness to Michael's birth was Giuseppe Marinaccio, 60, Likely Maria Teresa's father. 1877 act: https://antenati.cultura.gov.it/ark:/12657/an_ua36024948/5xk32jO",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "paul-maulucci",
+      "giuseppe-marinaccio",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-wwii-draft-card-john-cislo",
+    title:
+      "WWII draft registration (Fourth Registration, 1942): John Cislo, Buffalo",
+    domain: "catalog.archives.gov",
+    url: "https://catalog.archives.gov/id/260476290",
+    branch: "cislo",
+    recordType: "military",
+    usedFor:
+      '"JOHN CISLO … 195 Orlando St. Bf Erie N.Y. … AGE IN YEARS 53 … DATE OF BIRTH 4 24 1888 … PLACE OF BIRTH Mielec Poland … Stella wife same address … Lackawanna Steel Co."',
+    detail:
+      "Serial U-2394, Local Board 59, Erie Co., registered April 1942 (National Archives, RG 147). The card names his wife Stella, so it is our John. Mielec was a district town in Austrian Galicia, now in Podkarpackie, Poland: the first record found that names the Cislo family's home.",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-1940-census-buffalo-cislo",
+    title:
+      "1940 census, Buffalo, ED 64-130, sheet 5B: John and Stanislawa Cislo, 100–104 Fillmore Ave.",
+    domain: "catalog.archives.gov",
+    url: "https://catalog.archives.gov/id/133545646",
+    branch: "cislo",
+    recordType: "census",
+    usedFor:
+      '"Cislo, John | head | M | W | 50 | M | … | 7 | Poland | Na" and "Stanislawa | wife | F | W | 49 | M | … | 2 | Poland | Na", in the same house as in 1935, rent $13.',
+    detail:
+      "Both born in Poland and naturalized. Stella's birthplace is Poland here and in the 1950 census's first entry, corrected there to N.Y.; her brother Stanley was born in Buffalo in 1896 and her brother Walter in Poland about 1900, so the family went back and forth. The children's lines are not shown.",
+    personIds: ["john-cislo", "stella-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-buffalo-courier-1920-zacharyasz-cislo-deed",
+    title:
+      "Buffalo Courier, 8 Jun 1920: Michael Zacharyasz to John Cislo, Lovejoy St.",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Buffalo%20NY%20Courier/Buffalo%20Ny%20Courier%201920/Buffalo%20Ny%20Courier%201920%20-%204345.pdf",
+    branch: "cislo",
+    recordType: "newspaper",
+    usedFor:
+      'Deeds: "Michael Zacharyasz to John Cislo, Lovejoy, south side, 100 ft. of Hilton, 33x100." Mortgages: "John Cislo to Michael Zacnaryasz, Lovejoy, e. of Hilton, $2.30" (the amount is cut off in print).',
+    detail:
+      "John bought a lot on the south side of Lovejoy St., east of Hilton St., from his father-in-law and gave him a mortgage back; it was discharged in 1926, when the Cislos bought at Fillmore Ave.",
+    personIds: ["john-cislo", "michael-zacharyasz"],
+    isNew: true,
+  },
+  {
+    id: "src-zacharyasz-buffalo-1896-1902",
+    title:
+      "Buffalo, 1896–1902: Michael Zachariasz's early years (1942 draft card of Stanley M. Zacharyasz; Buffalo Review, 18 Jun 1902)",
+    domain: "catalog.archives.gov",
+    url: "https://catalog.archives.gov/id/260305120",
+    branch: "cislo",
+    recordType: "military",
+    usedFor:
+      'Stanley M. Zacharyasz, 1942: "DATE OF BIRTH Nov. 2 - 1896 | PLACE OF BIRTH BUFFALO N.Y." Buffalo Review, 18 Jun 1902, Discharge of Mortgages: "Mary H. Foster to Michael Zachariasz. May 1902."',
+    detail:
+      "Stella's brother was born in Buffalo in 1896, so Michael was in Buffalo by then, six years before his first directory entry, and owned property by 1902. The Mary Zacharyasz who died in 1926, aged 26, was Stanley's first wife, not Stella's mother. 1902 page: https://fultonhistory.com/Newspaper%2024/Buffalo%20NY%20Review/Buffalo%20NY%20Review1902/Buffalo%20NY%20Review%201902%2008540.pdf",
+    personIds: ["michael-zacharyasz", "stella-zacharyasz"],
+    isNew: true,
   },
 ]
