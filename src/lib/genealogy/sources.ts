@@ -2058,7 +2058,7 @@ const MAULUCCI_RECORDS_2: Array<SnapshotAsset> = [
     {
       id: "snap-1896-accadia-donato-rosa-marriage",
       title: "Accadia, 1896: marriage act of Donato Maulucci and Rosa Zannella",
-      caption: `Comune di Accadia, marriages 1896, act no. 1 ("Numero uno — Maulucci Donato e Zannella Rosa"). On 6 Jan 1896 at 4:30 p.m. "Donato Maulucci, di anni quarantaquattro, contadino … figlio del fu Michele … e della fu Maria Lanza" married "Rosa Zannella, di anni ventuno, contadina … figlia del fu Carmine … e di Carmela Grieco". Donato signed at the foot; Rosa could not write. Likely Paul's father's second marriage: the act doesn't mention his first wife, but the bride is the "Rose (nee Zanelli)" of his 1929 death notice. Image: Antenati, Archivio di Stato di Foggia.`,
+      caption: `Comune di Accadia, marriages 1896, act no. 1 ("Numero uno — Maulucci Donato e Zannella Rosa"). On 6 Jan 1896 at 4:30 p.m. "Donato Maulucci, di anni quarantaquattro, contadino … figlio del fu Michele … e della fu Maria Danza" married "Rosa Zannella, di anni ventuno, contadina … figlia del fu Carmine … e di Carmela Grieco". Donato signed at the foot; Rosa could not write. Likely Paul's father's second marriage: the act doesn't mention his first wife, but the bride is the "Rose (nee Zanelli)" of his 1929 death notice. Image: Antenati, Archivio di Stato di Foggia.`,
       kind: "record",
       year: 1896,
       branch: "maulucci-pelosi",
@@ -2066,7 +2066,7 @@ const MAULUCCI_RECORDS_2: Array<SnapshotAsset> = [
         "donato-tony-maulucci",
         "rose-maulucci",
         "michele-maulucci",
-        "maria-lanza",
+        "maria-danza",
       ],
       originalUrl:
         "https://antenati.cultura.gov.it/ark:/12657/an_ua36025000/022V2Ey",
@@ -2079,7 +2079,7 @@ const MAULUCCI_RECORDS_2: Array<SnapshotAsset> = [
     {
       id: "snap-1896-accadia-donato-rosa-marriage-parents",
       title: "Accadia, 1896: the spouses and their parents (close-up)",
-      caption: `Close-up of the 1896 marriage act: "1° Donato Maulucci, di anni quarantaquattro, contadino, nato in Accadia … figlio del fu Michele … e della fu Maria Lanza … 2° Rosa Zannella, di anni ventuno, contadina … figlia del fu Carmine … e di Carmela Grieco". "Fu" means late: both of Donato's parents were dead by 1896. Image: Antenati, Archivio di Stato di Foggia.`,
+      caption: `Close-up of the 1896 marriage act: "1° Donato Maulucci, di anni quarantaquattro, contadino, nato in Accadia … figlio del fu Michele … e della fu Maria Danza … 2° Rosa Zannella, di anni ventuno, contadina … figlia del fu Carmine … e di Carmela Grieco". "Fu" means late: both of Donato's parents were dead by 1896. Image: Antenati, Archivio di Stato di Foggia.`,
       kind: "record",
       year: 1896,
       branch: "maulucci-pelosi",
@@ -2087,7 +2087,7 @@ const MAULUCCI_RECORDS_2: Array<SnapshotAsset> = [
         "donato-tony-maulucci",
         "rose-maulucci",
         "michele-maulucci",
-        "maria-lanza",
+        "maria-danza",
       ],
       originalUrl:
         "https://antenati.cultura.gov.it/ark:/12657/an_ua36025000/022V2Ey",
@@ -3583,6 +3583,109 @@ const KIEFF_RECORDS_3: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Round three: Donato's birth and first marriage                     */
+/* ------------------------------------------------------------------ */
+
+const MAULUCCI_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1851_Accadia_Nati_act37_Donato_Maulucci_margin_and_parents_closeup.jpg",
+    {
+      id: "snap-1851-accadia-donato-birth-closeup",
+      title:
+        "Accadia, 1851: Donato Maulucci's birth act, with his 1896 marriage in the margin",
+      caption: `Act no. 37, 3 Mar 1851. Margin: "Addì 6 gennaio 96 il controscritto si coniugò con Zannella Rosa" (on 6 Jan 1896 the person named opposite married Rosa Zannella). The act: Michele Maulucci, 34, shepherd, presented a boy born to him and "Maria Danza sua moglie legittima, d'anni trentotto". Image: Antenati, Archivio di Stato di Avellino.`,
+      kind: "record",
+      year: 1851,
+      branch: "maulucci-pelosi",
+      personIds: ["donato-tony-maulucci", "michele-maulucci", "maria-danza"],
+      originalUrl:
+        "https://antenati.cultura.gov.it/ark:/12657/an_ua347539/LmqovWa",
+      sourceIds: ["src-accadia-1851-donato-birth"],
+      alt: "Close-up of a handwritten 1851 birth act with a later marginal note of the 1896 marriage.",
+    }
+  ),
+  record("1851_Accadia_Nati_act37_Donato_Maulucci_birth.jpg", {
+    id: "snap-1851-accadia-donato-birth",
+    title: "Accadia, 1851: birth act of Donato Maulucci (whole act)",
+    caption: `Accadia births 1851, act no. 37 (Fol. 37), on the printed form of the Kingdom of the Two Sicilies, with the baptism notation of the same day in the right column. Image: Antenati, Archivio di Stato di Avellino.`,
+    kind: "record",
+    year: 1851,
+    branch: "maulucci-pelosi",
+    personIds: ["donato-tony-maulucci", "michele-maulucci", "maria-danza"],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua347539/LmqovWa",
+    sourceIds: ["src-accadia-1851-donato-birth"],
+    alt: "Handwritten 1851 Italian civil birth record on a printed form.",
+  }),
+  record("1875_Accadia_Matrimoni_act41_spouses_and_parents_closeup.jpg", {
+    id: "snap-1875-accadia-donato-maria-teresa-marriage-closeup",
+    title: "Accadia, 1875: Donato Maulucci marries Maria Teresa Marinaccio",
+    caption: `Act no. 41, 6 Nov 1875: "Donato Maulucci, di anni ventiquattro, pastore … figlio di Michele … e di Maria Danza" and "Maria Teresa Marinaccio, di anni venti, giornaliera … figlia di Giuseppe … e di Concetta Paoletta". Paul's parents' wedding. Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1875,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "michele-maulucci",
+      "maria-danza",
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024979/wXOdOm1",
+    sourceIds: ["src-accadia-1875-donato-maria-teresa-marriage"],
+    alt: "Close-up of handwritten lines naming Donato Maulucci, Maria Teresa Marinaccio and their parents.",
+  }),
+  record(
+    "1875_Accadia_Matrimoni_act41_Donato_Maulucci_Maria_Teresa_Marinaccio_marriage.jpg",
+    {
+      id: "snap-1875-accadia-donato-maria-teresa-marriage",
+      title: "Accadia, 1875: marriage act no. 41 (whole act)",
+      caption: `The whole marriage act of Donato Maulucci and Maria Teresa Marinaccio, Accadia, 6 Nov 1875; banns on 22 and 29 Aug 1875; the spouses could not write. Image: Antenati, Archivio di Stato di Foggia.`,
+      kind: "record",
+      year: 1875,
+      branch: "maulucci-pelosi",
+      personIds: ["donato-tony-maulucci", "maria-teresa-marinaccio"],
+      originalUrl:
+        "https://antenati.cultura.gov.it/ark:/12657/an_ua36024979/wXOdOm1",
+      sourceIds: ["src-accadia-1875-donato-maria-teresa-marriage"],
+      alt: "Handwritten 1875 Italian civil marriage record on a printed form.",
+    }
+  ),
+  record("1878_Accadia_Nati_act178_Michele_Maulucci_birth.jpg", {
+    id: "snap-1878-accadia-michele-maulucci-birth",
+    title: "Accadia, 1878: birth act of Michele Maulucci, Paul's brother",
+    caption: `Act no. 178, 16 Oct 1878: Donato Maulucci, 27, cowherd, reported that at via Palazzo no. 27 "da Maria Teresa Marinaccio sua moglie, di anni ventitre" a boy, Michele, was born. A witness was Giuseppe Marinaccio, 60. Donato signed. Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1878,
+    branch: "maulucci-pelosi",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "giuseppe-marinaccio",
+    ],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024949/LN4qyMJ",
+    sourceIds: ["src-accadia-1877-1878-maulucci-births"],
+    alt: "Handwritten 1878 Italian civil birth record for Michele Maulucci.",
+  }),
+  record("1877_Accadia_Nati_act38_Maria_Maulucci_birth.jpg", {
+    id: "snap-1877-accadia-maria-maulucci-birth",
+    title: "Accadia, 1877: birth act of Maria Maulucci, Paul's elder sister",
+    caption: `Act no. 38, 16 Feb 1877: Donato Maulucci, pastore, reported the birth of a girl, Maria, to "Maria Teresa Marinaccio sua moglie, di anni ventidue". Image: Antenati, Archivio di Stato di Foggia.`,
+    kind: "record",
+    year: 1877,
+    branch: "maulucci-pelosi",
+    personIds: ["donato-tony-maulucci", "maria-teresa-marinaccio"],
+    originalUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua36024948/5xk32jO",
+    sourceIds: ["src-accadia-1877-1878-maulucci-births"],
+    alt: "Handwritten 1877 Italian civil birth record for Maria Maulucci.",
+  }),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -4169,6 +4272,7 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...GREENE_RECORDS_3,
   ...DAVIS_RECORDS_3,
   ...KIEFF_RECORDS_3,
+  ...MAULUCCI_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -7905,14 +8009,14 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     branch: "maulucci-pelosi",
     recordType: "church",
     usedFor:
-      '6 Jan 1896, 4:30 p.m., Accadia town hall: "Donato Maulucci, di anni quarantaquattro, contadino, nato in Accadia … figlio del fu Michele … e della fu Maria Lanza" married "Rosa Zannella, di anni ventuno, contadina, nata in Accadia … figlia del fu Carmine … e di Carmela Grieco". Banns on 22 and 29 Dec 1895.',
+      '6 Jan 1896, 4:30 p.m., Accadia town hall: "Donato Maulucci, di anni quarantaquattro, contadino, nato in Accadia … figlio del fu Michele … e della fu Maria Danza" married "Rosa Zannella, di anni ventuno, contadina, nata in Accadia … figlia del fu Carmine … e di Carmela Grieco". Banns on 22 and 29 Dec 1895.',
     detail:
-      'Registro 63, stamped page 2. The groom signed; the bride could not write. The capital of "Lanza" could be read as a D ("Danza"). The form has no field for a previous marriage, and the Dec 1895 banns file, which would name his first wife, is not on Antenati, so the tie to Paul\'s father is Likely: the bride matches "Rose (nee Zanelli)", Donato was widowed in 1893, his first son was Michael (after Michele) and Rose\'s son Carmine bears her father\'s name.',
+      'Registro 63, stamped page 2. The groom signed; the bride could not write. The 1851 birth act and the 1875 marriage act both write "Maria Danza" with a clear D. The form has no field for a previous marriage, and the Dec 1895 banns file, which would name his first wife, is not on Antenati, but the tie to Paul\'s father is now proven by his 1851 birth act, whose margin records this marriage, and his 1875 marriage to Maria Teresa Marinaccio, which names the same parents. The bride also matches "Rose (nee Zanelli)", Donato was widowed in 1893, his first son was Michael (after Michele) and Rose\'s son Carmine bears her father\'s name.',
     personIds: [
       "donato-tony-maulucci",
       "rose-maulucci",
       "michele-maulucci",
-      "maria-lanza",
+      "maria-danza",
     ],
     isNew: true,
   },
@@ -8995,6 +9099,67 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
       "james-j-mcgill",
       "bridget-regan",
       "michael-mcauliffe",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1851-donato-birth",
+    title: "Accadia births 1851, act no. 37: Donato Maulucci",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua347539/LmqovWa",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '3 Mar 1851: "è comparso Michele Maulucci di anni trentaquattro, di professione pastore … ed ha dichiarato che lo stesso è nato da lui, e da Maria Danza sua moglie legittima, d\'anni trentotto", and named the boy Donato. Margin, in a later hand: "Addì 6 gennaio 96 il controscritto si coniugò con Zannella Rosa".',
+    detail:
+      'Archivio di Stato di Avellino, Stato civile della restaurazione, Accadia, 1851, image 39. Baptised the same day. The margin note ties this birth to Donato\'s 1896 marriage to Rosa Zannella, so he was born on 3 Mar 1851, son of Michele Maulucci, a shepherd, and Maria Danza. Earlier readings of the 1896 act gave "Lanza"; this clerk writes Lanza with a different L.',
+    personIds: [
+      "donato-tony-maulucci",
+      "michele-maulucci",
+      "maria-danza",
+      "rose-maulucci",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1875-donato-maria-teresa-marriage",
+    title:
+      "Accadia marriages 1875, act no. 41: Donato Maulucci and Maria Teresa Marinaccio",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36024979/wXOdOm1",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '6 Nov 1875: "Donato Maulucci, di anni ventiquattro, pastore, nato in Accadia … figlio di Michele … e di Maria Danza" and "Maria Teresa Marinaccio, di anni venti, giornaliera, nata in Accadia … figlia di Giuseppe … e di Concetta Paoletta".',
+    detail:
+      "Archivio di Stato di Foggia, Registro 42, image 24. Banns on 22 and 29 Aug 1875; all four parents were living and consented. The same parents as Donato's 1851 birth act and Maria Teresa's 1893 death act.",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "michele-maulucci",
+      "maria-danza",
+      "giuseppe-marinaccio",
+      "concetta-paoletta",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-accadia-1877-1878-maulucci-births",
+    title:
+      "Accadia births 1877 (act 38) and 1878 (act 178): Maria and Michele Maulucci",
+    domain: "antenati.cultura.gov.it",
+    url: "https://antenati.cultura.gov.it/ark:/12657/an_ua36024949/LN4qyMJ",
+    branch: "maulucci-pelosi",
+    recordType: "church",
+    usedFor:
+      '1878, act 178: "è comparso Donato Maulucci, di anni ventisette, vaccaro … nella casa posta in via Palazzo al numero ventisette, da Maria Teresa Marinaccio sua moglie, di anni ventitre … è nato" a boy, Michele, on 16 Oct 1878. 1877, act 38: a girl, Maria, born 16 Feb 1877 to Donato, pastore, and Maria Teresa Marinaccio, 22.',
+    detail:
+      "Paul's full brother Michael (the \"Michael\" of the Buffalo notices, Likely) and an elder sister Maria, who is never named in Buffalo and probably died young. A witness to Michael's birth was Giuseppe Marinaccio, 60, Likely Maria Teresa's father. 1877 act: https://antenati.cultura.gov.it/ark:/12657/an_ua36024948/5xk32jO",
+    personIds: [
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+      "paul-maulucci",
+      "giuseppe-marinaccio",
     ],
     isNew: true,
   },

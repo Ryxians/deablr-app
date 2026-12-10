@@ -2197,7 +2197,8 @@ describe("the Dec 2026 deep dive", () => {
     expect(getPersonById("michael-dean")?.datesDisplay).toBe(
       "18 Jul 1842 – 24 Jul 1913"
     )
-    expect(getPersonById("donato-tony-maulucci")?.birthYear).toBe(1845)
+    // Round three found his birth act: 3 Mar 1851, not about 1845.
+    expect(getPersonById("donato-tony-maulucci")?.birthYear).toBe(1851)
     expect(getPersonById("george-dean")?.occupation).toContain(
       "U.S. Marine Corps"
     )
@@ -2260,7 +2261,7 @@ describe("round two of the deep dive (Dec 2026)", () => {
     ])
     expect(parentsOf("donato-tony-maulucci")).toEqual([
       "michele-maulucci",
-      "maria-lanza",
+      "maria-danza",
     ])
     expect(parentsOf("oliver-montrose-green")).toEqual([
       "samuel-green",
@@ -2299,15 +2300,20 @@ describe("round two of the deep dive (Dec 2026)", () => {
       ["pember-hambleton", "mother-of-lois-kemp"],
       // Round three: the 1865 state census calls Oliver M. Samuel's son.
       ["samuel-green", "oliver-montrose-green"],
+      // Round three: Donato's 1851 birth act names Michele and Maria Danza.
+      ["michele-maulucci", "donato-tony-maulucci"],
+      ["maria-danza", "donato-tony-maulucci"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "proven"
       )
     }
-    // A sibling's obituary, an unstated remarriage and an aunt's notice
-    // make these Likely.
+    // A shared headstone, a neighbouring household and a census with no
+    // relationship column still make these Likely.
     for (const [parent, child] of [
-      ["michele-maulucci", "donato-tony-maulucci"],
+      ["michael-clarke", "kathryn-davis"],
+      ["isaac-dickinson", "eunice-f-dickinson"],
+      ["patrick-mccormick", "teresa-m-mccormick"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "likely"

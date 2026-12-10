@@ -343,9 +343,11 @@ export const UNIONS: Array<Union> = [
     id: "u-donato-maria-maulucci",
     partnerIds: ["donato-tony-maulucci", "maria-teresa-marinaccio"],
     type: "marriage",
-    label: "m.",
+    label: "m. 1875",
+    dateDisplay: "6 Nov 1875",
+    place: "Accadia, Italy",
     confidence: "proven",
-    note: 'Paul\'s 1888 Accadia birth act: "Maria Teresa Marinaccio … moglie di Donato Maulucci" (wife of Donato Maulucci).',
+    note: 'Accadia marriages 1875, act no. 41; Paul\'s 1888 birth act calls her "moglie di Donato Maulucci".',
   },
   {
     id: "u-giuseppe-concetta-marinaccio",
@@ -357,11 +359,11 @@ export const UNIONS: Array<Union> = [
   },
   {
     id: "u-michele-maria-maulucci",
-    partnerIds: ["michele-maulucci", "maria-lanza"],
+    partnerIds: ["michele-maulucci", "maria-danza"],
     type: "marriage",
     label: "m.",
-    confidence: "likely",
-    note: "Named as the groom's parents in the 1896 Accadia marriage act of Donato Maulucci and Rosa Zannella.",
+    confidence: "proven",
+    note: '"Michele Maulucci … e da Maria Danza sua moglie legittima" (Donato\'s 1851 birth act).',
   },
   {
     id: "u-donato-rose-maulucci",
@@ -778,7 +780,7 @@ export const PARENT_CHILD_LINKS: Array<ParentChildLink> = [
     confidence: "proven",
   },
   ...fromUnion("u-giuseppe-concetta-marinaccio", ["maria-teresa-marinaccio"]),
-  ...fromUnion("u-michele-maria-maulucci", ["donato-tony-maulucci"], "likely"),
+  ...fromUnion("u-michele-maria-maulucci", ["donato-tony-maulucci"]),
   ...fromUnion("u-legouri-mary", [
     "william-liguori-kieff",
     "francis-leo-kieff",
