@@ -2295,6 +2295,8 @@ describe("round two of the deep dive (Dec 2026)", () => {
       // Round three: the 1925 dinner and the Hambleton death notices.
       ["mother-of-lois-kemp", "lois-m-kemp"],
       ["pember-hambleton", "mother-of-lois-kemp"],
+      // Round three: the 1865 state census calls Oliver M. Samuel's son.
+      ["samuel-green", "oliver-montrose-green"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
         "proven"
@@ -2303,7 +2305,6 @@ describe("round two of the deep dive (Dec 2026)", () => {
     // A sibling's obituary, an unstated remarriage and an aunt's notice
     // make these Likely.
     for (const [parent, child] of [
-      ["samuel-green", "oliver-montrose-green"],
       ["michele-maulucci", "donato-tony-maulucci"],
     ]) {
       expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
@@ -2373,6 +2374,18 @@ describe("round three of the deep dive (Dec 2026)", () => {
     expect(UNIONS.find((u) => u.id === "u-roy-ruth")?.dateDisplay).toBe(
       "6 Dec 1909"
     )
+  })
+
+  it("proves Oliver Green's parents and adds Eunice's Likely parents", () => {
+    expect(getPersonById("samuel-green")?.status).toBe("proven")
+    expect(ids(getParentsOf("eunice-f-dickinson"))).toEqual([
+      "isaac-dickinson",
+      "harriet-m-dickinson",
+    ])
+    expect(linkTo("isaac-dickinson", "eunice-f-dickinson")?.confidence).toBe(
+      "likely"
+    )
+    expect(getPersonById("eunice-f-dickinson")?.deathYear).toBe(1955)
   })
 
   it("keeps the Mayo parish and the Wisconsin brother as leads", () => {

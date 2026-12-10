@@ -3104,6 +3104,132 @@ const MURDOUGH_RECORDS_3: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Round three: the 1865 census proves Oliver's parents               */
+/* ------------------------------------------------------------------ */
+
+const GREENE_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1865_NY_State_Census_Willing_p13_Samuel_Green_household_son_Oliver_M_and_Isaac_Dickenson_daughter_Eunice_F.jpg",
+    {
+      id: "snap-1865-ny-census-willing-greens-dickinsons",
+      title: "1865 NY state census, Willing: the Greens and the Dickinsons",
+      caption: `Page 13, 14 Jun 1865: "Samuel Green, 40 … Farmer"; "Ruth green, 41, wife"; "William R Green, 18, Son … In the Army"; "Sarah S Green, 16, Daught"; "Oliver M Green, 13, Son"; "Abigal G Green, 12, Daugh, Wis". Next house: "Isaac Dickenson, 28, Steuben, Farmer"; "Harriet M Dickenson, 23, wife"; "Eunice F Dickenson, 11/12, Daugh". Oliver's parents, and his future wife as a baby next door.`,
+      kind: "census",
+      year: 1865,
+      branch: "green-kieff",
+      personIds: [
+        "oliver-montrose-green",
+        "samuel-green",
+        "ruth-eudy",
+        "eunice-f-dickinson",
+        "isaac-dickinson",
+        "harriet-m-dickinson",
+      ],
+      originalUrl:
+        "http://gallery2.alleganyhistory.org/gallery/Census%20Pages/1865%20Census/1865%20Census-Towns%20P-Z/Willing/Willing_389.jpg",
+      sourceIds: ["src-1865-ny-census-willing"],
+      credit: "Allegany County Historical Society census gallery.",
+      alt: "Handwritten 1865 state census rows: Samuel Green's household with son Oliver M., and Isaac Dickenson's with daughter Eunice F.",
+    }
+  ),
+  record(
+    "1880_US_Census_Willing_ED29_p8-9_Samuel_Green_son_Oliver_M_daughter-in-law_Eunice_and_Harriet_Rogers_stepson_George_Dickinson.jpg",
+    {
+      id: "snap-1880-census-willing-greens",
+      title:
+        "1880 census, Willing: Oliver M., son, and Eunice, daughter-in-law",
+      caption: `ED 29, 4 Jun 1880: Samuel Green, 55; Ruth, 56, wife; Oliver M., son, married within the year; and Eunice, 16, "Daughter in law". Next door: John and Harriett Rogers, with "Step Son" George Dickinson, 13. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: [
+        "samuel-green",
+        "ruth-eudy",
+        "oliver-montrose-green",
+        "eunice-f-dickinson",
+        "harriet-m-dickinson",
+      ],
+      originalUrl: "https://archive.org/details/10thcensus0810unit/page/n84",
+      sourceIds: ["src-census-willing-1870-1880"],
+      alt: "Handwritten 1880 census rows for Samuel Green's household and the Rogers family next door.",
+    }
+  ),
+  record(
+    "1870_US_Census_Willing_pp2_and_12_Samuel_Green_household_Oliver_M_and_Harriet_Dickerson_with_Eunice.jpg",
+    {
+      id: "snap-1870-census-willing-greens",
+      title:
+        "1870 census, Willing: Samuel Green's household and Harriet Dickerson",
+      caption: `Samuel Green, Ruth, Oliver M., 19, and Abigal, 17 (born Wisconsin); and, on page 12, "Dickerson, Harriet, 28, Domestic Servt", with Eunice, 5, and George, 2. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1870,
+      branch: "green-kieff",
+      personIds: [
+        "samuel-green",
+        "ruth-eudy",
+        "oliver-montrose-green",
+        "eunice-f-dickinson",
+        "harriet-m-dickinson",
+      ],
+      originalUrl:
+        "https://archive.org/details/populationschedu0905unit/page/n464",
+      sourceIds: ["src-census-willing-1870-1880"],
+      alt: "Handwritten 1870 census rows for the Green household and for Harriet Dickerson with Eunice and George.",
+    }
+  ),
+  record(
+    "1890_Belmont_Dispatch_19_Aug_A_Fiendish_Attempt_dynamite_at_Samuel_Green_house_Beach_Hill_Willing.jpg",
+    {
+      id: "snap-1890-belmont-dispatch-samuel-green",
+      title:
+        "Belmont Dispatch, 19 Aug 1890: a dynamite cartridge at Samuel Green's",
+      caption: `"A Fiendish Attempt. On Monday morning the attention of Samuel Green who lives on Beach Hill, town of Willing, was called by his wife to a peculiar looking article … a dynamite cartridge filled with three pounds of the fearful explosive." The fuse had burned and the cap exploded, but the charge failed. ${FULTON}`,
+      kind: "newspaper",
+      year: 1890,
+      branch: "green-kieff",
+      personIds: ["samuel-green"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Belmont%20NY%20Dispatch/Belmont%20NY%20Weekly%20Dispatch%201889-1913/Belmont%20NY%20Weekly%20Dispatch%201889-1913%20-%200216.pdf",
+      sourceIds: ["src-belmont-dispatch-1890-samuel-green"],
+      alt: "Newspaper item about a failed dynamite attack on Samuel Green's house on Beech Hill, Willing.",
+    }
+  ),
+  record(
+    "1927_NY_State_Marriage_Index_Eunice_Dickinson_and_William_E_Windsor_15_Jun_West_Union_cert_13310.jpg",
+    {
+      id: "snap-1927-ny-marriage-index-windsor-dickinson",
+      title:
+        "NY State Marriage Index 1927: Eunice Dickinson and William E. Windsor",
+      caption: `"Dickinson, Eunice, 15 Jun, W. Union, 13310" and "Windsor, William E., 15 Jun, W. Union, 13310": Eunice's second marriage, indexed under her maiden name. Image: Reclaim The Records, via archive.org.`,
+      kind: "marriage-index",
+      year: 1927,
+      branch: "green-kieff",
+      personIds: ["eunice-f-dickinson"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Marriage_Index_1927/page/n396",
+      sourceIds: ["src-ny-marriage-index-1927-windsor"],
+      alt: "Typed marriage index rows for Eunice Dickinson and William E. Windsor, 15 June, West Union, certificate 13310.",
+    }
+  ),
+  record(
+    "1955_NY_State_Death_Index_p2772_Eunice_Windsor_Wellsville_age_90_11_Jan_cert_298.jpg",
+    {
+      id: "snap-1955-death-index-eunice-windsor",
+      title: "NY State Death Index 1955: Eunice Windsor, Wellsville",
+      caption: `"WINDSOR | EUNICE | WELLSVILL | 90 | … | 1 11 | 298": Eunice (Dickinson) Green Windsor died at Wellsville on 11 Jan 1955, aged 90. Image: Reclaim The Records, via archive.org.`,
+      kind: "death-index",
+      year: 1955,
+      branch: "green-kieff",
+      personIds: ["eunice-f-dickinson"],
+      originalUrl:
+        "https://archive.org/details/New_York_State_Death_Index_1955/page/n1762",
+      sourceIds: ["src-ny-death-index-1955-windsor"],
+      alt: "Typed death index row for Eunice Windsor, Wellsville, age 90, certificate 298.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -3687,6 +3813,7 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...KIEFF_RECORDS_2,
   ...DEAN_RECORDS_3,
   ...MURDOUGH_RECORDS_3,
+  ...GREENE_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -8198,6 +8325,106 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
       "libern-wesley",
       "belle-wesley-peffer",
     ],
+    isNew: true,
+  },
+  {
+    id: "src-1865-ny-census-willing",
+    title: "1865 New York State census, Town of Willing, Allegany Co., page 13",
+    domain: "gallery2.alleganyhistory.org",
+    url: "http://gallery2.alleganyhistory.org/gallery/Census%20Pages/1865%20Census/1865%20Census-Towns%20P-Z/Willing/Willing_389.jpg",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '"Samuel Green, 40 … Farmer"; "Ruth green, 41, wife"; "William R Green, 18, Son … In the Army"; "Sarah S Green, 16, Daught"; "Oliver M Green, 13, Son"; "Abigal G Green, 12, Daugh, Wis". Next house: "Isaac Dickenson, 28, Steuben, Farmer"; "Harriet M Dickenson, 23, wife"; "Eunice F Dickenson, 11/12, Daugh".',
+    detail:
+      "Enumerated 14 Jun 1865 by Ephraim Rolf (page image in the Allegany County Historical Society's census gallery). The state census has a relationship column: Oliver M. is Samuel and Ruth's son, which proves the link that rested on his sister's obituary. Eunice F. Dickenson, 11 months old, in the next house, is the Eunice F. Dickinson who married Oliver.",
+    personIds: [
+      "oliver-montrose-green",
+      "samuel-green",
+      "ruth-eudy",
+      "eunice-f-dickinson",
+      "isaac-dickinson",
+      "harriet-m-dickinson",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-census-willing-1870-1880",
+    title:
+      "1870 and 1880 censuses, Town of Willing: the Greens and Eunice's mother",
+    domain: "archive.org",
+    url: "https://archive.org/details/10thcensus0810unit/page/n84",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '1880 (ED 29, pp. 8–9, 4 Jun 1880): "Green, Samuel, 55"; "Ruth, 56, Wife"; "Oliver M., [2]9, Son, married" (ticked married within the census year); "Green – Eunice, 16, Daughter in law". Next door: "Rogers, John, 45"; "Harriett, 38, Wife" … "Dickinson, George, 13, Step Son". 1870 (pp. 2 and 12): Samuel, Ruth, Oliver M., 19, and Abigal, 17; and "Dickerson, Harriet, 28, Domestic Servt", with Eunice, 5, and George, 2, at Asa Parkes\'s.',
+    detail:
+      "Oliver and Eunice married between June 1879 and June 1880, when she was about 15. By 1880 Eunice's mother Harriet had remarried John Rogers. Ruth's own line gives her father's birthplace as Vermont and her mother's as Massachusetts. 1870 pages: https://archive.org/details/populationschedu0905unit/page/n464",
+    personIds: [
+      "samuel-green",
+      "ruth-eudy",
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+      "harriet-m-dickinson",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-belmont-dispatch-1890-samuel-green",
+    title: 'Belmont Dispatch, 19 Aug 1890: "A Fiendish Attempt"',
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2021/Belmont%20NY%20Dispatch/Belmont%20NY%20Weekly%20Dispatch%201889-1913/Belmont%20NY%20Weekly%20Dispatch%201889-1913%20-%200216.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      '"On Monday morning the attention of Samuel Green who lives on Beach Hill, town of Willing, was called by his wife to a peculiar looking article … a dynamite cartridge filled with three pounds of the fearful explosive."',
+    detail:
+      "Copied from the Wellsville Democrat. The cartridge's cap went off but the charge did not. It shows Samuel with a wife in August 1890, after the 1888 death date the Yorks Corners listing gives Ruth: either he had remarried or the listing's year is wrong.",
+    personIds: ["samuel-green", "ruth-eudy"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-marriage-index-1927-windsor",
+    title:
+      "New York State Marriage Index 1927: Eunice Dickinson and William E. Windsor",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Marriage_Index_1927/page/n396",
+    branch: "green-kieff",
+    recordType: "marriage-index",
+    usedFor:
+      '"Dickinson, Eunice, 15 Jun, W. Union, 13310" and "Windsor, William E., 15 Jun, W. Union, 13310".',
+    detail:
+      "Indexed under her maiden name. The certificate (no. 13310 of 1927) should name her parents.",
+    personIds: ["eunice-f-dickinson"],
+    isNew: true,
+  },
+  {
+    id: "src-ny-death-index-1955-windsor",
+    title: "New York State Death Index 1955: Eunice Windsor, Wellsville",
+    domain: "archive.org",
+    url: "https://archive.org/details/New_York_State_Death_Index_1955/page/n1762",
+    branch: "green-kieff",
+    recordType: "vital-index",
+    usedFor:
+      '"WINDSOR | EUNICE | WELLSVILL | 90 | … | 1 11 | 298": died 11 Jan 1955 at Wellsville, aged 90, certificate 298.',
+    detail:
+      "Earlier searches looked under Soundex W536; Windsor is W532. Likely her: the name, the town and an age within a year of her birth in mid-1864.",
+    personIds: ["eunice-f-dickinson"],
+    isNew: true,
+  },
+  {
+    id: "src-1850-census-scio-greens",
+    title:
+      "1850 census, Town of Scio, Allegany Co. (ACHS transcription): Samuel and Ruth Green; Sabine Dickinson",
+    domain: "alleganyhistory.org",
+    url: "https://www.alleganyhistory.org/images/stories/Research/Research_Pdf/Census_Pdf/1850_Scio/1850_scio02.pdf",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'Page 16, dwelling 113: "Green, Samuel, 25, Farmer, 300, NY; Green, Ruth, 26; Green, Emma, 5; Green, William R, 3; Green, Sarah S, 1". Page 7, dwelling 55: "Dickinson, Sabine, 37, Farmer", with Adelia, 35, and Isaac, 13.',
+    detail:
+      "A transcription; the image was not read. Willing was set off from Scio in 1851. Sabine and Adelia Dickinson are probably Isaac's parents: in 1865 Adelia, a widow of 49, lived in Willing with his younger brothers.",
+    personIds: ["samuel-green", "ruth-eudy", "isaac-dickinson"],
     isNew: true,
   },
 ]
