@@ -124,6 +124,9 @@ export type SnapshotKind =
   | "marriage-index"
   | "memorial"
   | "birth-index"
+  | "death-index"
+  | "directory"
+  | "record"
   | "newspaper"
   | "photo"
 

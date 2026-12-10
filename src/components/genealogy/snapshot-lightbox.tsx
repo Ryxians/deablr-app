@@ -23,6 +23,9 @@ const KIND_LABEL: Record<SnapshotAsset["kind"], string> = {
   "marriage-index": "Marriage index",
   memorial: "Memorial",
   "birth-index": "Birth index",
+  "death-index": "Death index",
+  directory: "Directory",
+  record: "Record",
   newspaper: "Newspaper",
   photo: "Family photo",
 }

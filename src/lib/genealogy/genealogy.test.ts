@@ -193,7 +193,8 @@ describe("referential integrity", () => {
     const county = quest("q-bridget-obituary-county")
     expect(county?.status).toBe("open")
     expect(county?.goal).toContain('"She was born in County"')
-    expect(quest("q-teresa-dean-obituary")?.status).toBe("open")
+    // Found on Old Fulton NY Post Cards in the Dec 2026 deep dive.
+    expect(quest("q-teresa-dean-obituary")?.status).toBe("done")
     const bridget = getPersonById("bridget-omalley")
     expect(bridget?.datesDisplay).toBe("c. 1815 – 21 Aug 1897")
     expect(bridget?.bioNotes?.join(" ")).toContain("county name falls")
@@ -446,10 +447,13 @@ describe("graph traversal", () => {
     expect(ids(getChildrenOf("bridget-pelosi"))).toContain(
       "daniel-rocco-maulucci"
     )
+    // Paul's 1888 Accadia birth act names his mother; Rose was his stepmother.
     expect(ids(getParentsOf("paul-maulucci"))).toEqual([
       "donato-tony-maulucci",
-      "rose-maulucci",
+      "maria-teresa-marinaccio",
     ])
+    expect(getPersonById("rose-maulucci")?.isAncestralCore).toBe(false)
+    expect(getPersonById("donato-tony-maulucci")?.status).toBe("proven")
   })
 
   it("treats Dan Cleveland and Valerie as Linda's half-siblings with an unproven father", () => {
@@ -506,7 +510,7 @@ describe("graph traversal", () => {
     expect(ids(searchPeople("Lester Green"))[0]).toBe("lester-green")
   })
 
-  it("gives Lester proven parents and a brother, but only a likely link to Linda", () => {
+  it("gives Lester proven parents, a brother and a proven link to Linda", () => {
     expect(ids(getParentsOf("lester-green"))).toEqual([
       "elmer-r-greene",
       "edythe-cora-wheaton",
@@ -534,26 +538,31 @@ describe("graph traversal", () => {
     const lindaLinks = PARENT_CHILD_LINKS.filter(
       (l) => l.childId === "linda-a-green"
     )
+    // The 1941 wedding report and the 1945–46 "daughter Linda" items prove it.
     expect(
       lindaLinks.find((l) => l.parentId === "lester-green")?.confidence
-    ).toBe("likely")
+    ).toBe("proven")
     expect(
       lindaLinks.find((l) => l.parentId === "margaret-teresa-kieff")?.confidence
     ).toBe("proven")
     const first = UNIONS.find((u) => u.id === "u-lester-margaret")
-    expect(first?.confidence).toBe("likely")
+    expect(first?.confidence).toBe("proven")
     expect(first?.type).toBe("separated")
+    expect(first?.dateDisplay).toBe("17 May 1941")
+    expect(first?.place).toContain("Wellsville")
 
-    // Everyone whose tie to Jared runs through Lester is Likely.
     for (const id of [
       "lester-green",
       "elmer-r-greene",
       "edythe-cora-wheaton",
       "montrose-clinton-greene",
     ]) {
-      expect(getPersonById(id)?.status, id).toBe("likely")
+      expect(getPersonById(id)?.status, id).toBe("proven")
       expect(getPersonById(id)?.isLiving, id).toBe(false)
     }
+    expect(
+      RESEARCH_QUESTS.find((q) => q.id === "q-lester-pa-marriage")?.status
+    ).toBe("done")
   })
 
   it("places Lester's parents as Jared's paternal 2× great-grandparents", () => {
@@ -575,9 +584,18 @@ describe("graph traversal", () => {
     expect(getPersonById("montrose-clinton-greene")?.relationToFocal).toBe(
       "Great-Great-Uncle"
     )
-    // The Wheatons are recorded on Edythe's profile, not as tree nodes.
-    expect(getParentsOf("edythe-cora-wheaton")).toEqual([])
-    expect(getParentsOf("elmer-r-greene")).toEqual([])
+    // Lester's grandparents are now on the tree (Dec 2026 deep dive).
+    expect(ids(getParentsOf("edythe-cora-wheaton"))).toEqual([
+      "clinton-a-wheaton",
+      "susan-e-hawley",
+    ])
+    expect(ids(getParentsOf("elmer-r-greene"))).toEqual([
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+    ])
+    expect(getPersonById("clinton-a-wheaton")?.relationToFocal).toBe(
+      "Paternal 3× Great-Grandfather"
+    )
     expect(getPersonById("edythe-cora-wheaton")?.summary).toContain(
       "Clinton A. Wheaton and Susan E. Hawley"
     )
@@ -992,15 +1010,16 @@ describe("the Dean line", () => {
     expect(getPersonById("patrick-dean")?.relationToFocal).toBe(
       "Paternal 4× Great-Grandfather"
     )
-    // Likely maiden names say so.
-    for (const [id, maiden] of [
-      ["margaret-shine", "Shine"],
-      ["teresa-m-mccormick", "McCormick"],
-      ["bridget-omalley", "O'Malley"],
+    // Maiden names say how firmly they are known: Shine and McCormick are
+    // proven by obituaries; O'Malley rests on a compiled cemetery list.
+    for (const [id, maiden, grade] of [
+      ["margaret-shine", "Shine", "proven"],
+      ["teresa-m-mccormick", "McCormick", "proven"],
+      ["bridget-omalley", "O'Malley", "Likely"],
     ]) {
       const p = getPersonById(id)
       expect(p?.maidenName, id).toBe(maiden)
-      expect(p?.summary, id).toContain(`maiden name, ${maiden}, is Likely`)
+      expect(p?.summary, id).toContain(`maiden name, ${maiden}, is ${grade}`)
     }
   })
 
@@ -1090,7 +1109,14 @@ describe("the Dean line", () => {
       ])
     )
     const newSnaps = SNAPSHOTS.filter((s) =>
-      [1865, 1880, 1900, 1909, 1910, 1937].includes(s.year ?? 0)
+      [
+        "snap-1865-ny-census-patrick-dean",
+        "snap-1880-census-patrick-michael-dean",
+        "snap-1900-census-michael-dean",
+        "snap-1909-birth-index-george-dean",
+        "snap-1910-census-frank-b-dean",
+        "snap-1937-marriage-index-dean-davis",
+      ].includes(s.id)
     )
     expect(newSnaps).toHaveLength(6)
     for (const s of newSnaps) {
@@ -1155,9 +1181,10 @@ describe("the Dean line", () => {
     ]) {
       expect(quest(id)?.priority, id).toBe(2)
     }
+    expect(quest("q-teresa-dean-obituary")?.status).toBe("done")
     for (const id of [
       "q-dean-death-certificates",
-      "q-teresa-dean-obituary",
+      "q-mccormick-parents",
       "q-patrick-dean-origin",
       "q-dean-1850-census",
     ]) {
@@ -1247,7 +1274,7 @@ describe("Lester's death and his second wife", () => {
     )
     expect(lester.placesDisplay).not.toContain("Orange Co., VT")
     expect(lester.deathYear).toBe(1998)
-    expect(lester.status).toBe("likely")
+    expect(lester.status).toBe("proven")
     expect(lester.summary).toContain("Winooski River at Bolton")
     expect(lester.summary).toContain("East Orange Cemetery")
     expect(note("Death date:")).toContain("died at Morrisville on 22 Aug")
@@ -1397,10 +1424,18 @@ describe("Lester's death and his second wife", () => {
         /findagrave\.com|newspapers\.com/
       )
     }
-    expect(getSnapshotsForPerson("lester-green").map((s) => s.id)).toEqual([
-      "snap-1918-birth-index-lester-l-green",
-      "snap-1944-marriage-index-lester-p-green",
-    ])
+    // His images are public records, never the 1998 newspaper pages.
+    const lesterSnaps = getSnapshotsForPerson("lester-green")
+    expect(lesterSnaps.map((s) => s.id)).toEqual(
+      expect.arrayContaining([
+        "snap-1918-birth-index-lester-l-green",
+        "snap-1944-marriage-index-lester-p-green",
+        "snap-1941-andover-news-greene-kieff-wedding",
+      ])
+    )
+    for (const snap of lesterSnaps) {
+      expect(snap.year ?? 0, snap.id).toBeLessThan(1950)
+    }
   })
 
   it("adds the quests that would settle the rest", () => {
@@ -1689,8 +1724,10 @@ describe.each([
     const again = buildFamilyTreeLayout({ includeExtended })
     expect(again.canvasWidth).toBe(layout.canvasWidth)
     // Bounds raised when the Dean line grew by three generations (Frank,
-    // Michael and Patrick, with their siblings in the extended view).
-    expect(layout.canvasWidth).toBeLessThan(includeExtended ? 15000 : 5000)
+    // Michael and Patrick, with their siblings in the extended view), and
+    // again for the Dec 2026 deep dive (the Shines, Greens, Wheatons,
+    // Hawleys, Murdoughs of Tioga Co., Marinaccio and Zacharyasz).
+    expect(layout.canvasWidth).toBeLessThan(includeExtended ? 15000 : 7000)
   })
 
   it("is deterministic", () => {
@@ -1721,12 +1758,12 @@ describe.each([
     expect(byUnion.get("u-george-irene")?.marker?.kind).toBe("separation")
     expect(byUnion.get("u-david-linda")?.stroke).toBe("solid")
     expect(byUnion.get("u-kemp-parents")?.stroke).toBe("dotted")
-    expect(byUnion.get("u-lester-margaret")?.stroke).toBe("dashed")
+    expect(byUnion.get("u-lester-margaret")?.stroke).toBe("solid")
     expect(byUnion.get("u-lester-margaret")?.marker?.kind).toBe("separation")
     expect(byUnion.get("u-elmer-edythe")?.stroke).toBe("solid")
   })
 
-  it("draws Lester's parents above him and his likely link to Linda dashed", () => {
+  it("draws Lester's parents above him and his proven link to Linda solid", () => {
     const node = (id: string) => {
       const n = layout.nodes.find((x) => x.id === id)
       expect(n, id).toBeDefined()
@@ -1758,9 +1795,8 @@ describe.each([
       (c) => c.childId === "linda-a-green"
     )
     expect(toLinda?.unionId).toBe("u-lester-margaret")
-    expect(toLinda?.confidence).toBe("likely")
-    expect(toLinda?.stroke).toBe("dashed")
-    expect(toLinda?.note).toBe("Likely / unproven")
+    expect(toLinda?.confidence).toBe("proven")
+    expect(toLinda?.stroke).toBe("solid")
 
     if (includeExtended) {
       // His second wife sits directly beside him, outward, with a dashed bar.
@@ -2044,6 +2080,148 @@ describe("extended layout specifics", () => {
         const [kb, b] = list[j]
         if (a.row !== b.row || a.y !== b.y) continue
         expect(a.max < b.min || b.max < a.min, `${ka} vs ${kb}`).toBe(true)
+      }
+    }
+  })
+})
+
+describe("the Dec 2026 deep dive", () => {
+  const parentsOf = (id: string) => ids(getParentsOf(id))
+  const linkTo = (parentId: string, childId: string) =>
+    PARENT_CHILD_LINKS.find(
+      (l) => l.parentId === parentId && l.childId === childId
+    )
+
+  it("adds the next generation back on every line", () => {
+    expect(parentsOf("margaret-shine")).toEqual([
+      "dennis-shine",
+      "honora-okeefe",
+    ])
+    expect(parentsOf("elmer-r-greene")).toEqual([
+      "oliver-montrose-green",
+      "eunice-f-dickinson",
+    ])
+    expect(parentsOf("edythe-cora-wheaton")).toEqual([
+      "clinton-a-wheaton",
+      "susan-e-hawley",
+    ])
+    expect(parentsOf("paul-maulucci")).toEqual([
+      "donato-tony-maulucci",
+      "maria-teresa-marinaccio",
+    ])
+    expect(parentsOf("stella-zacharyasz")).toEqual(["michael-zacharyasz"])
+    expect(parentsOf("roy-b-murdough-sr")).toEqual([
+      "chester-p-murdough",
+      "adelaide-l-holden",
+    ])
+    for (const id of [
+      "dennis-shine",
+      "honora-okeefe",
+      "oliver-montrose-green",
+      "clinton-a-wheaton",
+      "maria-teresa-marinaccio",
+      "michael-zacharyasz",
+      "chester-p-murdough",
+    ]) {
+      const p = getPersonById(id)
+      expect(p?.isAncestralCore, id).toBe(true)
+      expect(isDirectAncestor(id), id).toBe(true)
+      expect(p?.generation, id).toBe(5)
+    }
+  })
+
+  it("grades each new link by the strength of its record", () => {
+    // Obituaries, wedding reports, wills and birth acts prove these.
+    for (const [parent, child] of [
+      ["dennis-shine", "margaret-shine"],
+      ["honora-okeefe", "margaret-shine"],
+      ["oliver-montrose-green", "elmer-r-greene"],
+      ["clinton-a-wheaton", "edythe-cora-wheaton"],
+      ["maria-teresa-marinaccio", "paul-maulucci"],
+      ["donato-tony-maulucci", "paul-maulucci"],
+      ["michael-zacharyasz", "stella-zacharyasz"],
+    ]) {
+      expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
+        "proven"
+      )
+    }
+    // Compiled cemetery lists, transcriptions and inferences stay Likely.
+    for (const [parent, child] of [
+      ["patrick-shine", "dennis-shine"],
+      ["jeremiah-okeefe", "honora-okeefe"],
+      ["ambrose-h-wheaton", "clinton-a-wheaton"],
+      ["james-c-hawley", "susan-e-hawley"],
+      ["rufus-wheaton", "ambrose-h-wheaton"],
+      ["chester-p-murdough", "roy-b-murdough-sr"],
+    ]) {
+      expect(linkTo(parent, child)?.confidence, `${parent}>${child}`).toBe(
+        "likely"
+      )
+    }
+  })
+
+  it("makes Rose Paul's stepmother and drops the wrong Maulucci soldier", () => {
+    const rose = getPersonById("rose-maulucci")
+    expect(rose?.isAncestralCore).toBe(false)
+    expect(rose?.branch).toBe("married-in")
+    expect(rose?.relationToFocal).toBe("Step-3× Great-Grandmother")
+    expect(linkTo("rose-maulucci", "paul-maulucci")).toBeUndefined()
+    expect(getPersonById("donald-paul-maulucci")).toBeUndefined()
+    expect(
+      RESEARCH_QUESTS.find((q) => q.id === "q-donald-paul-maulucci")?.status
+    ).toBe("done")
+    expect(
+      SAME_NAME_WARNINGS.find((w) => w.id === "warn-donald-p-maulucci")?.verdict
+    ).toBe("ruled-out")
+  })
+
+  it("corrects dates the records overturned", () => {
+    expect(getPersonById("teresa-m-mccormick")?.datesDisplay).toBe(
+      "23 Apr 1845 – 24 Sep 1900"
+    )
+    expect(getPersonById("michael-dean")?.datesDisplay).toBe(
+      "18 Jul 1842 – 24 Jul 1913"
+    )
+    expect(getPersonById("donato-tony-maulucci")?.birthYear).toBe(1845)
+    expect(getPersonById("george-dean")?.occupation).toContain(
+      "U.S. Marine Corps"
+    )
+    expect(getPersonById("father-of-irene-davis")?.isPlaceholder).toBe(true)
+  })
+
+  it("ships every new record image with a source and an original", () => {
+    const dive = SNAPSHOTS.filter((s) =>
+      [
+        "snap-1897-bolivar-breeze-bridget-dean",
+        "snap-1907-andover-news-dean-shine-wedding",
+        "snap-1937-andover-news-davis-dean-wedding",
+        "snap-1941-andover-news-greene-kieff-wedding",
+        "snap-1888-accadia-paolo-maulucci-birth",
+        "snap-1933-evening-news-zacharyasz-estate",
+        "snap-1895-pa-orphan-schools-murdough",
+      ].includes(s.id)
+    )
+    expect(dive).toHaveLength(7)
+    // Newspaper and record images (not family-shared clippings) link to
+    // their original page.
+    const recordKinds = ["newspaper", "death-index", "directory", "record"]
+    for (const s of SNAPSHOTS.filter(
+      (x) => recordKinds.includes(x.kind) && !x.credit
+    )) {
+      expect(s.originalUrl, s.id).toMatch(/^https:\/\//)
+      expect(s.sourceIds?.length, s.id).toBeGreaterThan(0)
+    }
+  })
+
+  it("keeps living people's birth notices and home addresses out of the images", () => {
+    // A 1938 birth notice and a 1965 engagement give a living person's exact
+    // birth date or family home; neither is published.
+    for (const s of SNAPSHOTS) {
+      expect(s.id).not.toMatch(/1938.*birth|engagement/)
+    }
+    for (const s of SNAPSHOTS) {
+      for (const id of s.personIds) {
+        expect(getPersonById(id), `${s.id} → ${id}`).toBeDefined()
       }
     }
   })
