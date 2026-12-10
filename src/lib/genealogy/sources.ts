@@ -3415,6 +3415,174 @@ const DAVIS_RECORDS_3: Array<SnapshotAsset> = [
 ]
 
 /* ------------------------------------------------------------------ */
+/* Round three: the McGills, Hamiltons and McAuliffes in the census   */
+/* ------------------------------------------------------------------ */
+
+const KIEFF_RECORDS_3: Array<SnapshotAsset> = [
+  record(
+    "1900_US_Census_West_Union_ED114_sheet6A_William_McGill_widower_b1831_Ireland.jpg",
+    {
+      id: "snap-1900-census-west-union-william-mcgill",
+      title: "1900 census, West Union: William McGill, widower, born 1831",
+      caption: `ED 114, sheet 6A, 13 Jun 1900: "McGill William, Head, Nov 1831, 68, Wd, Ireland … 1855, 45, Na, Farmer", with William Jr. and Rose. James McGill's father, alive and widowed in 1900. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1900,
+      branch: "green-kieff",
+      personIds: ["william-mcgill"],
+      originalUrl:
+        "https://archive.org/details/12thcensusofpopu1164unit/page/n630/mode/1up",
+      sourceIds: ["src-census-west-union-mcgill"],
+      alt: "Handwritten 1900 census rows for William McGill, widower, born November 1831 in Ireland, with his son and daughter.",
+    }
+  ),
+  record(
+    "1880_US_Census_West_Union_ED199_p15_McGill_William_Mary_sons_John_James_William_Rosetta.jpg",
+    {
+      id: "snap-1880-census-west-union-mcgill",
+      title: "1880 census, West Union: William and Mary McGill and family",
+      caption: `ED 199, p. 15: William, 47, farmer, and Mary, 47, both born in Ireland, with John, 20, James, 18, William, 16, and Rosetta, 12. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: ["william-mcgill", "mary-a-mcgill", "james-j-mcgill"],
+      originalUrl:
+        "https://archive.org/details/10thcensus0934unit/page/n469/mode/1up",
+      sourceIds: ["src-census-west-union-mcgill"],
+      alt: "Handwritten 1880 census rows for the McGill household of West Union.",
+    }
+  ),
+  record(
+    "1870_US_Census_West_Union_pp20-21_McGill_William_Mary_A_and_children.jpg",
+    {
+      id: "snap-1870-census-west-union-mcgill",
+      title: "1870 census, West Union: William and Mary A. McGill",
+      caption: `pp. 20–21: William McGill, 35, farmer, and "Mary A.", 34, both born in Ireland, with John, James, William, Rosetta and a daughter born in April 1870. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1870,
+      branch: "green-kieff",
+      personIds: ["william-mcgill", "mary-a-mcgill", "james-j-mcgill"],
+      originalUrl:
+        "https://archive.org/details/populationschedu1096unit/page/n516/mode/1up",
+      sourceIds: ["src-census-west-union-mcgill"],
+      alt: "Handwritten 1870 census rows for William and Mary A. McGill and their children, across a page break.",
+    }
+  ),
+  record(
+    "1880_US_Census_West_Union_ED199_p21_Hamilton_Dennis_Margaret_daughter_Rosanna.jpg",
+    {
+      id: "snap-1880-census-west-union-hamilton",
+      title: "1880 census, West Union: Dennis and Margaret Hamilton",
+      caption: `ED 199, p. 21: "Hamilton Denis, 55", farmer, and Margaret, 55, both born in Ireland, with Catherine, 19, Rosanna, 16, and Francis, 14. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: ["dennis-hamilton", "margaret-mckendry", "rose-anne-hamilton"],
+      originalUrl:
+        "https://archive.org/details/10thcensus0934unit/page/n475/mode/1up",
+      sourceIds: ["src-1880-census-west-union-hamilton-kieff"],
+      alt: "Handwritten 1880 census rows for Dennis and Margaret Hamilton with Rosanna.",
+    }
+  ),
+  record(
+    "1880_US_Census_West_Union_ED199_p5_Kieff_Mary_widow_son_John_D_and_Michael_household.jpg",
+    {
+      id: "snap-1880-census-west-union-kieff",
+      title:
+        "1880 census, West Union: the widowed Mary Kieff and Michael's family",
+      caption: `ED 199, p. 5: "Kieff Mary, 70", widowed, born Ireland, with "John D, 46, Son"; next door "Kieffe Michael, 37", Mary, 32, and their children Gertrude, Stephen J., William, Frank and Mary. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1880,
+      branch: "green-kieff",
+      personIds: ["mary-dunne", "michael-okieff", "mary-c-mcauliffe"],
+      originalUrl:
+        "https://archive.org/details/10thcensus0934unit/page/n459/mode/1up",
+      sourceIds: ["src-1880-census-west-union-hamilton-kieff"],
+      alt: "Handwritten 1880 census rows for the widow Mary Kieff with her son John D. and Michael Kieffe's household.",
+    }
+  ),
+  record(
+    "1860_US_Census_Eldred_McKean_PA_p87_McAuliff_Michael_Bridget_daughter_Mary_and_Michael_Doyle_Helen.jpg",
+    {
+      id: "snap-1860-census-eldred-mcauliffe",
+      title: "1860 census, Eldred Twp., Pa.: Michael and Bridget McAuliff",
+      caption: `p. 87: Michael McAuliff, 40, farmer, and Bridget, 35, both born in Ireland, with nine children including Mary, 11; Michael and Helen (O'Keeffe) Doyle two doors away. Image: National Archives, via archive.org.`,
+      kind: "census",
+      year: 1860,
+      branch: "green-kieff",
+      personIds: ["michael-mcauliffe", "bridget-regan", "mary-c-mcauliffe"],
+      originalUrl:
+        "https://archive.org/details/populationschedu1138unix/page/n99/mode/1up",
+      sourceIds: ["src-1860-census-eldred-mcauliffe"],
+      alt: "Handwritten 1860 census rows for the McAuliff and Doyle households in Eldred Township.",
+    }
+  ),
+  record(
+    "1887_12_29_Canisteo_Times_deed_Harden_to_Mary_A_McGill_West_Union_10_acres.jpg",
+    {
+      id: "snap-1887-canisteo-times-mary-a-mcgill-deed",
+      title: "Canisteo Times, 29 Dec 1887: ten acres to Mary A. McGill",
+      caption: `Real-estate transfers: "West Union.—Mr. Harden to Mary A. McGill, 10 acres, $344.13." ${FULTON}`,
+      kind: "newspaper",
+      year: 1887,
+      branch: "green-kieff",
+      personIds: ["mary-a-mcgill"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201886-1888/Canisteo%20NY%20Times%201886-1888%20-%200414.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "Transfers column: Mr. Harden to Mary A. McGill, 10 acres.",
+    }
+  ),
+  record(
+    "1892_07_18_Bath_Steuben_Advocate_JJ_McGill_of_Rexville_opens_restaurant_in_Hornellsville.jpg",
+    {
+      id: "snap-1892-steuben-advocate-jj-mcgill-restaurant",
+      title: "Steuben Advocate, 18 Jul 1892: J. J. McGill opens a restaurant",
+      caption: `"J. J. McGill of Rexville, has opened a restaurant in Hornellsville." ${FULTON}`,
+      kind: "newspaper",
+      year: 1892,
+      branch: "green-kieff",
+      personIds: ["james-j-mcgill"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Stuben%20Advocate%201892-1894/Bath%20NY%20Stuben%20Advocate%201892-1894%20-%200105.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "Local item: J. J. McGill of Rexville has opened a restaurant in Hornellsville.",
+    }
+  ),
+  record(
+    "c1900_03_Whitesville_Allegany_County_News_JJ_McGill_from_Rexville_rents_Clark_White_farm.jpg",
+    {
+      id: "snap-1900-allegany-news-jj-mcgill-farm",
+      title: "Allegany County News, about Mar 1900: J. J. McGill rents a farm",
+      caption: `"J. J. McGill from Rexville has rented the farm of Clark White on West Main street and has moved into the house vacated by Lee Tucker." ${FULTON}`,
+      kind: "newspaper",
+      year: 1900,
+      branch: "green-kieff",
+      personIds: ["james-j-mcgill"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201897-1900/Whitesville%20NY%20News%201897-1900%20-%200498.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "Local item: J. J. McGill from Rexville has rented the farm of Clark White.",
+    }
+  ),
+  record(
+    "c1900_08_Whitesville_Allegany_County_News_Mrs_Michael_McAuliff_falls_at_daughter_Mrs_John_Ryans_Coudersport.jpg",
+    {
+      id: "snap-1900-allegany-news-mrs-mcauliff-fall",
+      title: "Allegany County News, Aug 1900: Mrs. Michael McAuliff's fall",
+      caption: `"Mrs. Michael McAuliff who resides with her daughter, Mrs. John Ryan of Coudersport, fell down stairs at their residence early last Tuesday morning, and suffered a bad fracture of both arms and her right leg. Dr. O. T. Ellison relieved her sufferings as much as possible but it is doubtful if she recovers as she is 78 years of age." She died on 7 Sep 1900. ${FULTON}`,
+      kind: "newspaper",
+      year: 1900,
+      branch: "green-kieff",
+      personIds: ["bridget-regan"],
+      originalUrl:
+        "https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201900-1902/Whitesville%20NY%20News%201900-1902%20-%200078.pdf",
+      sourceIds: ["src-mcgill-mcauliffe-newspapers-1887-1900"],
+      alt: "News item: Mrs. Michael McAuliff, 78, badly hurt in a fall at her daughter's home in Coudersport.",
+    }
+  ),
+]
+
+/* ------------------------------------------------------------------ */
 /* Snapshots (public records captured as images)                       */
 /* ------------------------------------------------------------------ */
 
@@ -4000,6 +4168,7 @@ export const SNAPSHOTS: Array<SnapshotAsset> = [
   ...MURDOUGH_RECORDS_3,
   ...GREENE_RECORDS_3,
   ...DAVIS_RECORDS_3,
+  ...KIEFF_RECORDS_3,
 ]
 
 /* ------------------------------------------------------------------ */
@@ -8755,6 +8924,78 @@ export const ONLINE_SOURCES: Array<SourceEntry> = [
     detail:
       "A modern marker; it does not say husband or wife. The State death index has a Michael Clark who died at Burns on 6 Nov 1894 (cert. 44604). The contributor's photograph is not reproduced.",
     personIds: ["michael-clarke", "elizabeth-cleary"],
+    isNew: true,
+  },
+  {
+    id: "src-census-west-union-mcgill",
+    title:
+      "1870, 1880 and 1900 censuses, West Union, Steuben Co.: William and Mary A. McGill",
+    domain: "archive.org",
+    url: "https://archive.org/details/12thcensusofpopu1164unit/page/n630/mode/1up",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      '1900 (ED 114, sheet 6A, 13 Jun 1900): "McGill William | Head | … | Nov | 1831 | 68 | Wd | Ireland … 1855 | 45 | Na | Farmer", with William Jr. (Oct 1866) and Rose (Apr 1869). 1880 (ED 199, p. 15): "McGill Wm, 47 … Farmer, Ireland"; Mary, 47, wife, born Ireland, cannot write; John, 20; James, 18; William, 16; Rosetta, 12. 1870 (pp. 20–21): William, 35, farmer, real estate $800; "Mary A.", 34; John, James, William, Rosetta and a girl born in April.',
+    detail:
+      "The 1900 census shows James J. McGill's father alive and widowed six years after the 1894 Hornellsville death once suggested for him, so that death was someone else's. 1880: https://archive.org/details/10thcensus0934unit/page/n469/mode/1up; 1870: https://archive.org/details/populationschedu1096unit/page/n516/mode/1up",
+    personIds: ["william-mcgill", "mary-a-mcgill", "james-j-mcgill"],
+    isNew: true,
+  },
+  {
+    id: "src-1880-census-west-union-hamilton-kieff",
+    title:
+      "1880 census, West Union, ED 199: the Hamiltons and the widowed Mary Kieff",
+    domain: "archive.org",
+    url: "https://archive.org/details/10thcensus0934unit/page/n475/mode/1up",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'p. 21: "Hamilton Denis, 55, Head … Farmer, Ireland"; Margaret, 55, wife, Ireland; Catherine, 19; Rosanna, 16; Francis, 14 (all born New York). p. 5: "Kieff Mary, 70, Head … [widowed] … Ireland", with "John D, 46, Son", farmer, born New York; next door "Kieffe Michael, 37", with Mary, 32, and their children.',
+    detail:
+      "Rose Anne Hamilton, 16, with her parents and her sister and brother. Mary (Dunne) O'Keeffe was a widow by 8 Jun 1880, a month after Dennis's death, and had an elder son John D. at home, so Michael was not the only son. Mary Kieff's page: https://archive.org/details/10thcensus0934unit/page/n459/mode/1up",
+    personIds: [
+      "dennis-hamilton",
+      "margaret-mckendry",
+      "rose-anne-hamilton",
+      "mary-dunne",
+      "dennis-okeeffe",
+      "michael-okieff",
+    ],
+    isNew: true,
+  },
+  {
+    id: "src-1860-census-eldred-mcauliffe",
+    title:
+      "1860 census, Eldred Township, McKean Co., Pa., p. 87: Michael and Bridget McAuliff",
+    domain: "archive.org",
+    url: "https://archive.org/details/populationschedu1138unix/page/n99/mode/1up",
+    branch: "green-kieff",
+    recordType: "census",
+    usedFor:
+      'Dwelling 672: "Michael McAuliff, 40, Farmer, 1,000, 500, Ireland"; Bridget, 35, Ireland; Thos. 16, Michael 14, Mary 11, Catherine 9, Jane 7, Rosanna 4, John 3, Eliza 1 and Ellen 17, all born Pa. Two doors away: Michael Doyle, 25, and "Helen", 21, born N.Y.',
+    detail:
+      "Mary, 11, is Mary C. McAuliffe, later Michael O'Kieff's wife. Helen (Ellen) Doyle, two doors away, was Dennis O'Keeffe's daughter: probably how the two families met. Post office Port Allegany.",
+    personIds: ["michael-mcauliffe", "bridget-regan", "mary-c-mcauliffe"],
+    isNew: true,
+  },
+  {
+    id: "src-mcgill-mcauliffe-newspapers-1887-1900",
+    title:
+      "Canisteo Times, Steuben Advocate and Allegany County News, 1887–1900: the McGills and Mrs. McAuliff",
+    domain: "fultonhistory.com",
+    url: "https://fultonhistory.com/Newspapers%2023/Canisteo%20NY%20Times/Canisteo%20NY%20Times%201886-1888/Canisteo%20NY%20Times%201886-1888%20-%200414.pdf",
+    branch: "green-kieff",
+    recordType: "newspaper",
+    usedFor:
+      'Canisteo Times, 29 Dec 1887: "West Union.—Mr. Harden to Mary A. McGill, 10 acres, $344.13." Steuben Advocate, 18 Jul 1892: "J. J. McGill of Rexville, has opened a restaurant in Hornellsville." Allegany County News, about Mar 1900: "J. J. McGill from Rexville has rented the farm of Clark White on West Main street". Allegany County News, about late Aug 1900: "Mrs. Michael McAuliff who resides with her daughter, Mrs. John Ryan of Coudersport, fell down stairs at their residence early last Tuesday morning, and suffered a bad fracture of both arms and her right leg. Dr. O. T. Ellison relieved her sufferings as much as possible but it is doubtful if she recovers as she is 78 years of age."',
+    detail:
+      "Mrs. Michael McAuliff is Bridget (Regan) McAuliffe, who died on 7 Sep 1900 at Coudersport; her daughter Mrs. John Ryan was Mary C. (McAuliffe) O'Kieff's sister. Files: 1892 https://fultonhistory.com/Newspapers%2023/Bath%20NY%20Stuben%20Advocate/Bath%20NY%20Stuben%20Advocate%201892-1894/Bath%20NY%20Stuben%20Advocate%201892-1894%20-%200105.pdf; Mar 1900 https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201897-1900/Whitesville%20NY%20News%201897-1900%20-%200498.pdf; Aug 1900 https://fultonhistory.com/Newspapers%2021/Whitesville%20NY%20News/Whitesville%20NY%20News%201900-1902/Whitesville%20NY%20News%201900-1902%20-%200078.pdf",
+    personIds: [
+      "mary-a-mcgill",
+      "james-j-mcgill",
+      "bridget-regan",
+      "michael-mcauliffe",
+    ],
     isNew: true,
   },
 ]

@@ -4280,7 +4280,7 @@ export const PEOPLE: Array<Person> = [
     placesDisplay: "b. Ogdensburg, NY · d. Rexville, NY",
     occupation: "Farmer, Irish Hill",
     summary:
-      "Legouri's father (NY Death Index #59968; St. Mary's Old Catholic Cemetery, Rexville; Streeter, citing Legouri's baptism and Michael's death certificate and will). Married Mary McAuliffe at St. Mary's, Annin Township, McKean Co., PA on 28 Sep 1870. The only son of Dennis and Mary (Dunne) O'Keeffe, he inherited the Irish Hill farm.",
+      "Legouri's father (NY Death Index #59968; St. Mary's Old Catholic Cemetery, Rexville; Streeter, citing Legouri's baptism and Michael's death certificate and will). Married Mary McAuliffe at St. Mary's, Annin Township, McKean Co., PA on 28 Sep 1870. The son of Dennis and Mary (Dunne) O'Keeffe (Streeter calls him the only son, but in 1880 his widowed mother lived next door with an elder son, John D., 46), he inherited the Irish Hill farm.",
     bioNotes: [
       "His will calls him \"Michael O'Kieff, sometimes used Kieff\": he always signed O'Kieff while the rest of the family wrote Kieff.",
       "Family story: daughters seeking work in New York City met discrimination and dropped the \"O'\"; their brothers followed. Every child dropped it except Harry O'Kieff (1885–1955).",
@@ -4298,6 +4298,7 @@ export const PEOPLE: Array<Person> = [
       "snap-1879-clayton-west-union-kieffe-place",
       "snap-1908-canisteo-times-william-e-kieff",
       "snap-1873-beers-atlas-west-union-map",
+      "snap-1880-census-west-union-kieff",
     ],
     sourceIds: [
       "src-perry-streeter",
@@ -4309,6 +4310,7 @@ export const PEOPLE: Array<Person> = [
       "src-clayton-1879-west-union",
       "src-canisteo-times-1908-william-e-kieff",
       "src-beers-atlas-1873-west-union",
+      "src-1880-census-west-union-hamilton-kieff",
     ],
   },
   {
@@ -4343,6 +4345,8 @@ export const PEOPLE: Array<Person> = [
       "snap-1934-canisteo-times-mary-okieff-funeral",
       "snap-1934-canisteo-times-mary-okieff-will",
       "snap-1920-canisteo-times-okieff-golden-wedding",
+      "snap-1860-census-eldred-mcauliffe",
+      "snap-1880-census-west-union-kieff",
     ],
     sourceIds: [
       "src-perry-streeter",
@@ -4351,6 +4355,8 @@ export const PEOPLE: Array<Person> = [
       "src-canisteo-times-1934-mary-okieff-will",
       "src-canisteo-times-1920-okieff-golden-wedding",
       "src-st-marys-old-catholic-west-union",
+      "src-1860-census-eldred-mcauliffe",
+      "src-1880-census-west-union-hamilton-kieff",
     ],
   },
   {
@@ -4373,6 +4379,7 @@ export const PEOPLE: Array<Person> = [
       "His brother and sister at Rexville were William B. McGill (c. 1866–1945) and Rosetta McGill (c. 1867–1956), both buried at St. Mary's, Rexville. Rosetta's 1956 obituary names \"Mrs. Ligouri Kieff\" as her niece, and William's 1945 obituary names \"a brother, John McGill of Hornell; a sister, Miss Rosetta McGill of Rexville\". Rosetta nursed James's widow in 1930.",
       "His brother John married about September 1881 and kept his golden wedding in 1931 at Rexville; William and Rosetta had been at the 1881 wedding (Canisteo Times, 24 Sep 1931).",
       'His only daughter Mary married Legouri Kieff in 1912 with "a large wedding … at the home of the bride\'s parents, Mr. and Mrs. Jas. McGill".',
+      'In July 1892 "J. J. McGill of Rexville" opened a restaurant in Hornellsville, and about March 1900 he rented Clark White\'s farm on West Main Street, Whitesville; by 1910 he was farming in West Union again.',
     ],
     snapshotIds: [
       "snap-1927-hornell-tribune-james-mcgill",
@@ -4381,6 +4388,9 @@ export const PEOPLE: Array<Person> = [
       "snap-1956-canisteo-times-rosetta-mcgill",
       "snap-1945-canisteo-times-william-mcgill",
       "snap-1931-canisteo-times-john-mcgill-golden-wedding",
+      "snap-1880-census-west-union-mcgill",
+      "snap-1892-steuben-advocate-jj-mcgill-restaurant",
+      "snap-1900-allegany-news-jj-mcgill-farm",
     ],
     sourceIds: [
       "src-perry-streeter",
@@ -4390,6 +4400,8 @@ export const PEOPLE: Array<Person> = [
       "src-canisteo-times-1956-rosetta-mcgill",
       "src-canisteo-times-1945-william-mcgill",
       "src-canisteo-times-1931-john-mcgill-golden-wedding",
+      "src-census-west-union-mcgill",
+      "src-mcgill-mcauliffe-newspapers-1887-1900",
     ],
   },
   {
@@ -4417,12 +4429,14 @@ export const PEOPLE: Array<Person> = [
       "snap-1930-death-index-rose-a-mcgill",
       "snap-1930-canisteo-times-rose-ann-mcgill-ill",
       "snap-1912-canisteo-times-kieff-mcgill-wedding",
+      "snap-1880-census-west-union-hamilton",
     ],
     sourceIds: [
       "src-perry-streeter",
       "src-canisteo-times-1930-rose-ann-mcgill",
       "src-st-marys-old-catholic-west-union",
       "src-ny-death-index-mcgill-hamilton",
+      "src-1880-census-west-union-hamilton-kieff",
     ],
   },
   {
@@ -5794,6 +5808,7 @@ export const PEOPLE: Array<Person> = [
       'Michael\'s father, per Perry Streeter. Emigrated in 1832; naturalized as "Dennis Kiff" in St. Lawrence Co. in 1844; settled on Irish Hill, West Union in 1853 (Streeter, citing naturalization, census and deed records).',
     bioNotes: [
       'Likely the "D. Kieff" of the 1873 Beers atlas, farming in School District No. 4 west of Rexville beside J. D. Hamilton ("Kieff D., Farmer, Dist. No. 4, P. O. Rexville"). A "D. O. Keefe" also farmed in that district, so the label is not certain.',
+      "His widow Mary was head of her household by 8 Jun 1880, with an elder son John D. Kieff, 46, born in New York about 1834 (1880 census): the family was in New York by then, earlier than Streeter's guess of a marriage about 1837. His 1880 death should be in the federal mortality schedule for West Union.",
     ],
     sameNameWarnings: ["warn-kieff-spellings"],
     snapshotIds: [
@@ -5804,6 +5819,7 @@ export const PEOPLE: Array<Person> = [
       "src-perry-streeter",
       "src-beers-atlas-1873-west-union",
       "src-clayton-1879-west-union",
+      "src-1880-census-west-union-hamilton-kieff",
     ],
     relatedQuestIds: ["q-irish-parish-registers"],
   },
@@ -5825,7 +5841,14 @@ export const PEOPLE: Array<Person> = [
     placesDisplay: "b. Ireland · d. West Union, NY",
     summary:
       "Dennis's wife, named as mother in her children's baptism records at St. Mary's Cathedral, Ogdensburg (Streeter).",
-    sourceIds: ["src-perry-streeter"],
+    bioNotes: [
+      'A widow by 8 Jun 1880: "Kieff Mary", 70, born in Ireland, unable to write, head of her own household in West Union with her son "John D", 46, a farmer born in New York, next door to Michael\'s family.',
+    ],
+    snapshotIds: ["snap-1880-census-west-union-kieff"],
+    sourceIds: [
+      "src-perry-streeter",
+      "src-1880-census-west-union-hamilton-kieff",
+    ],
   },
   {
     id: "william-mcgill",
@@ -5837,21 +5860,29 @@ export const PEOPLE: Array<Person> = [
     isAncestralCore: true,
     isLiving: false,
     relationToFocal: rel("paternal", 6, "male"),
-    datesDisplay: "d. 2 Jun 1914 (likely)",
+    datesDisplay: "Nov 1831 – 2 Jun 1914 (likely)",
+    birthYear: 1831,
     deathYear: 1914,
-    placesDisplay: "West Union, Steuben Co., NY",
+    placesDisplay: "b. Ireland · West Union, Steuben Co., NY",
+    occupation: "Farmer, West Union",
     summary:
-      "James J. McGill's father (Streeter's William1-A McGill line), husband of Mary A. McGill. Probably the William McGill who died at West Union on 2 Jun 1914 (NY State death index, cert. 36551): in October 1894, after Mary's death, \"Wm. McGill to Wm. McGill, jr., land, $2000\" shows him alive and handing the farm to his son William. A William McGill who died at Hornellsville on 28 Aug 1894 is not shown to be him.",
+      'James J. McGill\'s father (Streeter\'s William1-A McGill line), husband of Mary A. McGill. Probably the William McGill who died at West Union on 2 Jun 1914 (NY State death index, cert. 36551): in October 1894, after Mary\'s death, "Wm. McGill to Wm. McGill, jr., land, $2000" shows him alive and handing the farm to his son William. The 1900 census proves he outlived Mary: "McGill William, Head … Nov 1831, 68, Wd, Ireland", who came over in 1855 and was naturalized.',
     bioNotes: [
       "His children, from their obituaries: John (c. 1858–1954) of Hornell, James J. (1861–1926), William B. (c. 1866–1945) and Rosetta (c. 1867–1956). None of the obituaries names the parents; Streeter does.",
+      'Censuses: in 1870 a farmer of 35 with "Mary A.", 34, and real estate worth $800; in 1880, 47, with Mary and John, James, William and Rosetta; in 1900 a widower of 68 with William Jr. and Rose. He could not read or write. The 1910 census, badly blurred, very probably still shows him, aged about 77, as "father" in his son William\'s house.',
+      'A lead only: WikiTree and Find a Grave give him and Mary Ann "Loughan" an origin at Prolusk, Ballintoy, Co. Antrim, with a father John McGill (b. about 1810). No source is cited and the profile notes competing theories, so it is not used.',
     ],
     snapshotIds: [
+      "snap-1900-census-west-union-william-mcgill",
+      "snap-1880-census-west-union-mcgill",
+      "snap-1870-census-west-union-mcgill",
       "snap-1914-death-index-william-mcgill",
       "snap-1894-canisteo-times-mcgill-jr-deed",
       "snap-1894-canisteo-times-mary-a-mcgill-deed",
       "snap-1894-death-index-mcgill",
     ],
     sourceIds: [
+      "src-census-west-union-mcgill",
       "src-perry-streeter",
       "src-ny-death-index-mcgill-hamilton",
       "src-canisteo-times-1894-mcgill-deeds",
@@ -5871,13 +5902,17 @@ export const PEOPLE: Array<Person> = [
     datesDisplay: "1829 – 2 Sep 1894",
     birthYear: 1829,
     deathYear: 1894,
-    placesDisplay: "West Union, Steuben Co., NY",
+    placesDisplay: "b. Ireland · West Union, Steuben Co., NY",
     summary:
       "James J. McGill's mother, wife of William McGill. Her stone in St. Mary's Old Catholic Cemetery, West Union, reads (Painted Hills): \"MCGILL Mary A, Spouse William, Born 1829, Died Sept 2 1894, Age 65y Wife Of\".",
     bioNotes: [
       'Ten days before her death: "West Union—… Mary A. McGill to Wm. McGill, land, $1" (Canisteo Times, 23 Aug 1894). Her death is in the State index: "McGill, Mary A., 2 Sep, W. Union", cert. 35844.',
+      'Born in Ireland, of Irish parents, and unable to write (1880 census); "Mary A." in 1870. In December 1887 she bought ten acres in West Union in her own name ("Mr. Harden to Mary A. McGill, 10 acres, $344.13").',
+      "Her maiden name is unproven: Find a Grave titles her \"Mary Ann Loughan McGill\" without a source, and her stone gives none. James's or Rosetta's death certificate should name it.",
     ],
     snapshotIds: [
+      "snap-1880-census-west-union-mcgill",
+      "snap-1887-canisteo-times-mary-a-mcgill-deed",
       "snap-1894-death-index-mcgill",
       "snap-1894-canisteo-times-mary-a-mcgill-deed",
     ],
@@ -5886,6 +5921,8 @@ export const PEOPLE: Array<Person> = [
       "src-st-marys-old-catholic-west-union",
       "src-ny-death-index-mcgill-hamilton",
       "src-canisteo-times-1894-mcgill-deeds",
+      "src-census-west-union-mcgill",
+      "src-mcgill-mcauliffe-newspapers-1887-1900",
     ],
   },
   {
@@ -5902,17 +5939,22 @@ export const PEOPLE: Array<Person> = [
     birthYear: 1819,
     birthYearApprox: true,
     deathYear: 1899,
-    placesDisplay: "West Union, Steuben Co., NY",
+    placesDisplay: "b. Ireland · West Union, Steuben Co., NY",
     summary:
       'Rose Anne Hamilton\'s father, named by Streeter, who places "Dennis and M. Hamilton" in West Union in 1855, next to the O\'Keeffes. Likely his stone in St. Mary\'s Old Catholic Cemetery, West Union: "HAMILTON Dennis, Spouse Margaret, Born 1819, Died Apr 26 1899, Age 80y" (Painted Hills).',
     bioNotes: [
       'Two namesakes make the stone Likely rather than proven: Denis A. Hamilton (1849–1930), probably his son and an ex-supervisor of West Union, and a Dennis Hamilton of Rexville, "about 40", sent to the Willard asylum around 1899–1900.',
+      '1880 census of West Union: "Hamilton Denis", 55, farmer, born in Ireland of Irish parents, with Margaret, 55, and Catherine, 19, Rosanna, 16, and Francis, 14, all born in New York.',
     ],
-    snapshotIds: ["snap-1873-beers-atlas-west-union-map"],
+    snapshotIds: [
+      "snap-1880-census-west-union-hamilton",
+      "snap-1873-beers-atlas-west-union-map",
+    ],
     sourceIds: [
       "src-perry-streeter",
       "src-st-marys-old-catholic-west-union",
       "src-beers-atlas-1873-west-union",
+      "src-1880-census-west-union-hamilton-kieff",
     ],
   },
   {
@@ -5937,8 +5979,15 @@ export const PEOPLE: Array<Person> = [
     bioNotes: [
       'Likely the "Margret" Hamilton who died at Rexville on 27 Jan 1907 (NY State death index, cert. 4490). The entry gives no age or husband.',
     ],
-    snapshotIds: ["snap-1907-death-index-margret-hamilton"],
-    sourceIds: ["src-perry-streeter", "src-ny-death-index-mcgill-hamilton"],
+    snapshotIds: [
+      "snap-1907-death-index-margret-hamilton",
+      "snap-1880-census-west-union-hamilton",
+    ],
+    sourceIds: [
+      "src-perry-streeter",
+      "src-ny-death-index-mcgill-hamilton",
+      "src-1880-census-west-union-hamilton-kieff",
+    ],
   },
   {
     id: "michael-mcauliffe",
@@ -5959,11 +6008,14 @@ export const PEOPLE: Array<Person> = [
       "Mary McAuliffe's father, of Sartwell, Eldred Township, McKean Co., PA. He and Bridget were godparents at Legouri's 1884 baptism (Streeter). The 1890 history of McKean County names Michael McAuliffe among the \"old families\" of Newell Creek, settled about 1840, where St. Mary's Church was founded in 1847.",
     bioNotes: [
       'Two independent transcriptions of St. Mary\'s RC Cemetery, Sartwell, read his stone as "McAuliff | Michael | 9/26/1885 | 72y", that is 26 Sep 1885, aged 72; Streeter has 26 Dec 1885. A photograph of the stone would settle it. A daughter, "Catherine, dau. of M & B McAuliff", is buried near him.',
+      "1860 census, Eldred Twp., McKean Co., Pa.: \"Michael McAuliff, 40, Farmer\", born Ireland, farm worth $1,000, with Bridget, 35, and nine children, among them Mary, 11. Their son Thomas, born in Pennsylvania about 1844, puts the family there by then. Two doors away lived Michael Doyle and his wife Helen (Ellen), Dennis O'Keeffe's daughter.",
     ],
+    snapshotIds: ["snap-1860-census-eldred-mcauliffe"],
     sourceIds: [
       "src-perry-streeter",
       "src-st-marys-sartwell-cemetery",
       "src-mckean-history-1890-annin",
+      "src-1860-census-eldred-mcauliffe",
     ],
   },
   {
@@ -5984,7 +6036,18 @@ export const PEOPLE: Array<Person> = [
     placesDisplay: "b. Co. Cork, Ireland · d. Coudersport, PA",
     summary:
       "Mary McAuliffe's mother (Streeter). Buried at St. Mary's, Sartwell, PA.",
-    sourceIds: ["src-perry-streeter"],
+    bioNotes: [
+      'In late August 1900, living with her daughter Mrs. John Ryan at Coudersport, she fell downstairs and broke both arms and her right leg: "Mrs. Michael McAuliff who resides with her daughter, Mrs. John Ryan of Coudersport, fell down stairs at their residence early last Tuesday morning, and suffered a bad fracture of both arms and her right leg. Dr. O. T. Ellison relieved her sufferings as much as possible but it is doubtful if she recovers as she is 78 years of age." (Allegany County News). She died on 7 Sep 1900.',
+    ],
+    snapshotIds: [
+      "snap-1900-allegany-news-mrs-mcauliff-fall",
+      "snap-1860-census-eldred-mcauliffe",
+    ],
+    sourceIds: [
+      "src-perry-streeter",
+      "src-mcgill-mcauliffe-newspapers-1887-1900",
+      "src-1860-census-eldred-mcauliffe",
+    ],
   },
 
   /* ================================================================ */
